@@ -1,0 +1,18 @@
+# Large PyTorch checkpoints & cached embeddings (>100 MB GitHub limit)
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.zip
+*.tar
+*.gz
+
+# Python / Jupyter / OS clutter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+*.tmp
+*.partial

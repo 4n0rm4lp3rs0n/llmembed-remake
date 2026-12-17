@@ -1,0 +1,3 @@
+dataset,epochs,stage,seconds,hardware,source
+r8,50,cached embeddings load + train + final evaluation,36.520494984999914,,run_metadata.json
+r8,100,cached embeddings load + train + final evaluation,69.3998235030001,,run_metadata.json

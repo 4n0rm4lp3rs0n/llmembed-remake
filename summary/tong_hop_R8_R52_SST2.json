@@ -1,0 +1,80 @@
+[
+  {
+    "dataset":"r8",
+    "epochs":50,
+    "paper_accuracy":0.9822,
+    "accuracy":0.9593421654,
+    "macro_f1":0.6962136088,
+    "weighted_f1":0.951048805,
+    "train_eval_seconds":36.520494985,
+    "delta_pp":-2.2857834628,
+    "status":"Đã đánh giá",
+    "f1_score_log":null,
+    "nguon_chi_so":"chạy lại checkpoint + test embeddings"
+  },
+  {
+    "dataset":"r8",
+    "epochs":100,
+    "paper_accuracy":0.9822,
+    "accuracy":0.9730470534,
+    "macro_f1":0.8048710991,
+    "weighted_f1":0.9708514349,
+    "train_eval_seconds":69.399823503,
+    "delta_pp":-0.9152946551,
+    "status":"Đã đánh giá",
+    "f1_score_log":null,
+    "nguon_chi_so":"chạy lại checkpoint + test embeddings"
+  },
+  {
+    "dataset":"r52",
+    "epochs":50,
+    "paper_accuracy":0.9568,
+    "accuracy":0.7429906542,
+    "macro_f1":0.0504357992,
+    "weighted_f1":0.6823819936,
+    "train_eval_seconds":37.958857618,
+    "delta_pp":-21.3809345794,
+    "status":"Đã đánh giá",
+    "f1_score_log":null,
+    "nguon_chi_so":"chạy lại checkpoint + test embeddings"
+  },
+  {
+    "dataset":"r52",
+    "epochs":100,
+    "paper_accuracy":0.9568,
+    "accuracy":0.8177570093,
+    "macro_f1":0.0847168235,
+    "weighted_f1":0.7620343343,
+    "train_eval_seconds":69.601297213,
+    "delta_pp":-13.9042990654,
+    "status":"Đã đánh giá",
+    "f1_score_log":null,
+    "nguon_chi_so":"chạy lại checkpoint + test embeddings"
+  },
+  {
+    "dataset":"sst2",
+    "epochs":50,
+    "paper_accuracy":0.9576,
+    "accuracy":0.9461009174,
+    "macro_f1":0.9460991453,
+    "weighted_f1":0.9461048162,
+    "train_eval_seconds":210.699166575,
+    "delta_pp":-1.1499082569,
+    "status":"Đã đánh giá",
+    "f1_score_log":null,
+    "nguon_chi_so":"chạy lại checkpoint + test embeddings"
+  },
+  {
+    "dataset":"sst2",
+    "epochs":100,
+    "paper_accuracy":0.9576,
+    "accuracy":0.9415137615,
+    "macro_f1":0.9415075306,
+    "weighted_f1":0.9415186077,
+    "train_eval_seconds":414.556662202,
+    "delta_pp":-1.6086238532,
+    "status":"Đã đánh giá",
+    "f1_score_log":null,
+    "nguon_chi_so":"chạy lại checkpoint + test embeddings"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "project": "LLMEmbed Strategy 15 R8 reproduction",
+  "git_commit": "996c2c9d8425d4be7953c2c0257de0217a2edac7",
+  "dataset": "R8 public reconstructed split",
+  "train_json_sha256": "30308b22400aef7d35818a705354753374a61f5ba3512eaf50759f2ed8ba4ae7",
+  "test_json_sha256": "0628b71348f437310fe43c51f081c3af1965d2174590e5e8a8e9b6f153ee2214",
+  "expected_train": 5485,
+  "expected_test": 2189,
+  "num_classes": 8,
+  "torch": "2.11.0+cu130",
+  "cuda_available": true,
+  "gpus": [
+    "Tesla T4",
+    "Tesla T4"
+  ],
+  "packages": {
+    "transformers": "5.20.2",
+    "accelerate": "1.15.0",
+    "huggingface_hub": "1.33.0"
+  }
+}

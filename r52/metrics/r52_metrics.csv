@@ -1,0 +1,3 @@
+dataset,epochs,paper_accuracy,accuracy,macro_f1,weighted_f1,train_eval_seconds,delta_pp,status,f1_score_log,nguon_chi_so
+r52,50,0.9568,0.7429906542056075,0.05043579918161857,0.6823819935613922,37.958857617999456,-21.38093457943925,Đã đánh giá,,chạy lại checkpoint + test embeddings
+r52,100,0.9568,0.8177570093457944,0.08471682346079532,0.7620343343049436,69.60129721299927,-13.904299065420556,Đã đánh giá,,chạy lại checkpoint + test embeddings

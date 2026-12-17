@@ -1,0 +1,255 @@
+11.5s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+11.5s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+11.5s 3 0.00s - to python to disable frozen modules.
+11.5s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+12.3s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+12.3s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+12.3s 7 0.00s - to python to disable frozen modules.
+12.3s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+30.9s 9 Đã mount Kaggle Input: True Đã có mã nguồn: False
+30.9s 10 GPU: ['Tesla T4', 'Tesla T4']
+31.0s 11 Cloning into '/kaggle/working/LLMEmbed-ACL2024'...
+31.2s 12 Cloning into '/kaggle/working/LLMEmbed-ACL2024'...
+31.2s 13 
+31.2s 14 Cloning into '/kaggle/working/LLMEmbed-ACL2024'...
+32.1s 15 Note: switching to '996c2c9d8425d4be7953c2c0257de0217a2edac7'.
+32.1s 16 
+32.1s 17 You are in 'detached HEAD' state. You can look around, make experimental
+32.1s 18 changes and commit them, and you can discard any commits you make in this
+32.1s 19 state without impacting any branches by switching back to a branch.
+32.1s 20 
+32.1s 21 If you want to create a new branch to retain commits you create, you may
+32.1s 22 do so (now or later) by using -c with the switch command. Example:
+32.1s 23 
+32.1s 24 git switch -c <new-branch-name>
+32.1s 25 
+32.1s 26 Or undo this operation with:
+32.1s 27 
+32.1s 28 git switch -
+32.1s 29 
+32.1s 30 Turn off this advice by setting config variable advice.detachedHead to false
+32.1s 31 
+32.1s 32 HEAD is now at 996c2c9 Update README.md
+32.3s 33 Note: switching to '996c2c9d8425d4be7953c2c0257de0217a2edac7'.
+32.3s 34 
+32.3s 35 You are in 'detached HEAD' state. You can look around, make experimental
+32.3s 36 changes and commit them, and you can discard any commits you make in this
+32.3s 37 state without impacting any branches by switching back to a branch.
+32.3s 38 
+32.3s 39 If you want to create a new branch to retain commits you create, you may
+32.3s 40 do so (now or later) by using -c with the switch command. Example:
+32.3s 41 
+32.3s 42 git switch -c <new-branch-name>
+32.3s 43 
+32.3s 44 Or undo this operation with:
+32.3s 45 
+32.3s 46 git switch -
+32.3s 47 
+32.3s 48 Turn off this advice by setting config variable advice.detachedHead to false
+32.3s 49 
+32.3s 50 HEAD is now at 996c2c9 Update README.md
+32.3s 51 
+32.3s 52 Note: switching to '996c2c9d8425d4be7953c2c0257de0217a2edac7'.
+32.3s 53 
+32.3s 54 You are in 'detached HEAD' state. You can look around, make experimental
+32.3s 55 changes and commit them, and you can discard any commits you make in this
+32.3s 56 state without impacting any branches by switching back to a branch.
+32.3s 57 
+32.3s 58 If you want to create a new branch to retain commits you create, you may
+32.3s 59 do so (now or later) by using -c with the switch command. Example:
+32.3s 60 
+32.3s 61 git switch -c <new-branch-name>
+32.3s 62 
+32.3s 63 Or undo this operation with:
+32.3s 64 
+32.3s 65 git switch -
+32.3s 66 
+32.3s 67 Turn off this advice by setting config variable advice.detachedHead to false
+32.3s 68 
+32.3s 69 HEAD is now at 996c2c9 Update README.md
+1058.1s 70 Số file được khôi phục: 6122
+1058.1s 71 Checkpoint E 50 True
+1058.1s 72 Checkpoint E 100 True
+1059.3s 73 llama2 train (5485, 5, 4096) torch.float16
+1059.3s 74 bert train (5485, 1024) torch.float32
+1059.3s 75 roberta train (5485, 1024) torch.float32
+1059.5s 76 llama2 test (2189, 5, 4096) torch.float16
+1059.5s 77 bert test (2189, 1024) torch.float32
+1059.5s 78 roberta test (2189, 1024) torch.float32
+1059.5s 79 SHA256 dữ liệu: {'train': '30308b22400aef7d35818a705354753374a61f5ba3512eaf50759f2ed8ba4ae7', 'test': '0628b71348f437310fe43c51f081c3af1965d2174590e5e8a8e9b6f153ee2214'}
+1059.6s 80 Ước lượng điện năng R8 (Bảng 4 paper): CARP 7,44 kWh; LLMEmbed 0,06 kWh.
+1059.6s 81 Chi phí R8 (Bảng 5 paper): CARP ~71,74 USD API; LLMEmbed ~0,0039 USD tiền điện. Phương pháp tính khác nhau.
+1061.9s 82 E50: Accuracy=0.9593, Macro-F1=0.6962, thời gian đánh giá=0.85 giây
+1062.9s 83 E100: Accuracy=0.9730, Macro-F1=0.8049, thời gian đánh giá=0.12 giây
+1063.0s 84 Đã đọc 50 epochs từ log E 50
+1063.0s 85 Đã đọc 100 epochs từ log E 100
+1065.5s 86 Đã xuất PNG/SVG/PDF: r8_training_curves
+1066.1s 87 Đã xuất PNG/SVG/PDF: r8_accuracy_comparison
+1067.4s 88 Đã xuất PNG/SVG/PDF: r8_e50_confusion
+1067.4s 89 E 50 các cặp nhãn nhầm lẫn nhiều nhất: [(28, 6, 1), (13, 4, 5), (8, 0, 2), (5, 5, 0), (5, 3, 7), (4, 5, 4), (4, 1, 0), (3, 6, 7), (3, 5, 7), (3, 3, 1)]
+1068.6s 90 Đã xuất PNG/SVG/PDF: r8_e100_confusion
+1068.7s 91 E 100 các cặp nhãn nhầm lẫn nhiều nhất: [(12, 4, 5), (8, 0, 2), (5, 5, 4), (5, 1, 6), (4, 6, 1), (4, 5, 0), (4, 3, 7), (3, 3, 6), (3, 2, 0), (2, 5, 7)]
+1068.7s 92 Không có metadata thời gian trích xuất: llama2 train
+1068.7s 93 Không có metadata thời gian trích xuất: llama2 test
+1068.7s 94 Không có metadata thời gian trích xuất: bert train
+1068.7s 95 Không có metadata thời gian trích xuất: bert test
+1068.7s 96 Không có metadata thời gian trích xuất: roberta train
+1068.7s 97 Không có metadata thời gian trích xuất: roberta test
+1068.7s 98 Theo paper (A100, không phải Kaggle): CARP 40:08:47  / LLMEmbed 00:15:54
+1068.7s 99 E50: Chưa có đủ dữ liệu đo thời gian toàn pipeline
+1068.7s 100 E100: Chưa có đủ dữ liệu đo thời gian toàn pipeline
+1069.4s 101 Đã xuất PNG/SVG/PDF: r8_class_distribution
+1069.5s 102 Đã xuất báo cáo tiếng Việt: /kaggle/working/llmembed_slide_artifacts/r8_slide_summary.md
+1069.5s 103 # BÁO CÁO THỰC NGHIỆM — LLMEmbed Strategy 15 trên R8
+1069.5s 104 
+1069.5s 105 ## 1. Mục tiêu và thiết lập
+1069.5s 106 - Tái hiện Strategy 15 sử dụng embeddings từ LLaMA2-7B-Chat, BERT-large và RoBERTa-large.
+1069.5s 107 - Bộ dữ liệu R8: 5,485 mẫu huấn luyện, 2,189 mẫu đánh giá, 8 lớp.
+1069.5s 108 - Nguồn dữ liệu: Reuters công khai đã tiền xử lý; chưa xác minh giống hoàn toàn dữ liệu trong paper.
+1069.5s 109 - Phiên bản mã nguồn tác giả: commit 996c2c9d8425d4be7953c2c0257de0217a2edac7.
+1069.5s 110 - Thông số của nhóm: seed=42, sigma=0.2, các run [50, 100] epochs.
+1069.5s 111 - Đánh giá trên checkpoint cuối run; không sử dụng test để lựa chọn siêu tham số.
+1069.5s 112 
+1069.5s 113 ## 2. Accuracy và các chỉ số chất lượng (Bảng 2 của paper)
+1069.5s 114 - Accuracy Strategy 15 trong paper: **98.22%**.
+1069.5s 115 - Kết quả do nhóm đo trên Kaggle:
+1069.5s 116 
+1069.5s 117 | Run | Accuracy | Micro-F1 | Macro-F1 | Weighted-F1 | Balanced Accuracy | Chênh lệch so với paper |
+1069.5s 118 |---|---:|---:|---:|---:|---:|---:|
+1069.5s 119 | E50 | 95.93% | 0.9593 | 0.6962 | 0.9510 | 0.7083 | -2.29 điểm % |
+1069.5s 120 | E100 | 97.30% | 0.9730 | 0.8049 | 0.9709 | 0.8128 | -0.92 điểm % |
+1069.5s 121 
+1069.5s 122 **Nhận xét:** Run E100 đạt Accuracy **97.30%** và Macro-F1 **0.8049**. Cần phân tích những nhãn có F1 thấp và ảnh hưởng của mất cân bằng dữ liệu.
+1069.5s 123 
+1069.5s 124 ## 3. Thời gian thực nghiệm và CARP (Bảng 3 của paper)
+1069.5s 125 - Tổng runtime LLMEmbed tác giả công bố trên A100: **00:15:54**.
+1069.5s 126 - Tổng runtime CARP tác giả công bố trên A100: **40:08:47**.
+1069.5s 127 - CARP **không được chạy trên Kaggle**; đây là đối chiếu số liệu tài liệu, không phải speedup đo trên cùng hai T4.
+1069.5s 128 
+1069.5s 129 | Giai đoạn đo trên Kaggle | Thời gian (giây) | Nguồn đo |
+1069.5s 130 |---|---:|---|
+1069.5s 131 | train_eval_e50 | 36.52 | wrapper timer |
+1069.5s 132 | train_eval_e100 | 69.40 | wrapper timer |
+1069.5s 133 
+1069.5s 134 ## 4. Phân tích bổ sung ngoài Accuracy
+1069.5s 135 - **Macro-F1 / Weighted-F1 / Micro-F1 / Balanced Accuracy:** đo hiệu quả trên dữ liệu mất cân bằng.
+1069.5s 136 - **Precision, Recall, F1 và số mẫu theo lớp:** xác định những lớp hiếm và khó.
+1069.5s 137 - **Ma trận nhầm lẫn:** tìm các cặp nhãn dễ bị dự đoán sai.
+1069.5s 138 - **Đường cong training loss, Accuracy và Macro-F1:** đây là số liệu train từng epoch, không phải test từng epoch.
+1069.5s 139 - **Thời gian/throughput từng giai đoạn:** chỉ tổng hợp các phép đo có metadata.
+1069.5s 140 
+1069.5s 141 ## 5. Điện năng và chi phí (Bảng 4–5 của paper)
+1069.5s 142 - Điện năng paper ước lượng trên R8: CARP 7,44 kWh và LLMEmbed 0,06 kWh.
+1069.5s 143 - Chi phí paper nêu cho R8: CARP khoảng 71,74 USD (API lịch sử), LLMEmbed khoảng 0,0039 USD (chi phí điện).
+1069.5s 144 - Các giá trị trong paper không phải điện năng/chi phí thực tế được đo tại Kaggle.
+1069.5s 145 - Phương pháp hạch toán chi phí API và điện không giống nhau; không diễn giải thành so sánh chi phí toàn diện.
+1069.5s 146 
+1069.5s 147 ## 6. Giới hạn và tính tái lập
+1069.5s 148 - Dữ liệu công khai có thể không hoàn toàn trùng dữ liệu/preprocessing của tác giả.
+1069.5s 149 - GPU, phiên bản thư viện và quy trình tải model trên Kaggle khác môi trường paper.
+1069.5s 150 - Sigma và seed là thiết lập của nhóm, không khẳng định giống tác giả.
+1069.5s 151 - Chỉ kết luận từ các run đã đo; chưa có độ lệch chuẩn từ nhiều seeds.
+1069.5s 152 - Source giữ Softmax trước CrossEntropyLoss nên cần thận trọng khi so sánh giá trị loss.
+1069.5s 153 - Không chọn hyperparameters dựa trên tập test.
+1069.5s 154 
+1069.5s 155 ## 7. Các bảng và biểu đồ đề xuất cho slide
+1069.5s 156 1. Bảng Accuracy paper/Kaggle E50/E100 và Macro-F1.
+1069.5s 157 2. Biểu đồ train loss, train Accuracy, train Macro-F1 theo epoch.
+1069.5s 158 3. Confusion matrix, bảng per-class F1 và các nhãn thường nhầm.
+1069.5s 159 4. Phân bố số mẫu theo nhãn train/test.
+1069.5s 160 5. Bảng runtime theo giai đoạn; CARP trình bày riêng như đối chứng tài liệu.
+1069.5s 161 
+1069.5s 162 ## 8. Nguồn tham khảo
+1069.5s 163 - Paper LLMEmbed (ACL 2024): https://aclanthology.org/2024.acl-long.433/
+1069.5s 164 - Git commit: 996c2c9d8425d4be7953c2c0257de0217a2edac7.
+1069.5s 165 - Số liệu Kaggle từ checkpoint, log, dữ liệu nguồn và metadata thực tế.
+1069.5s 166 
+1069.5s 167 
+1069.5s 168 Các file kết quả:
+1069.5s 169 paper_reference_table2_table3.csv 0.5 KiB
+1069.5s 170 r8_accuracy_comparison.pdf 14.7 KiB
+1069.5s 171 r8_accuracy_comparison.png 87.3 KiB
+1069.5s 172 r8_accuracy_comparison.svg 7.5 KiB
+1069.5s 173 r8_class_distribution.pdf 16.7 KiB
+1069.5s 174 r8_class_distribution.png 71.3 KiB
+1069.5s 175 r8_class_distribution.svg 12.7 KiB
+1069.5s 176 r8_e100_confusion.csv 0.2 KiB
+1069.5s 177 r8_e100_confusion.pdf 19.9 KiB
+1069.5s 178 r8_e100_confusion.png 92.1 KiB
+1069.5s 179 r8_e100_confusion.svg 38.9 KiB
+1069.5s 180 r8_e100_per_class.csv 0.4 KiB
+1069.5s 181 r8_e100_predictions.csv 19.3 KiB
+1069.5s 182 r8_e100_training_history.csv 3.0 KiB
+1069.5s 183 r8_e50_confusion.csv 0.2 KiB
+1069.5s 184 r8_e50_confusion.pdf 19.9 KiB
+1069.5s 185 r8_e50_confusion.png 92.1 KiB
+1069.5s 186 r8_e50_confusion.svg 38.9 KiB
+1069.5s 187 r8_e50_per_class.csv 0.5 KiB
+1069.5s 188 r8_e50_predictions.csv 19.3 KiB
+1069.5s 189 r8_e50_training_history.csv 1.5 KiB
+1069.5s 190 r8_metrics.csv 0.5 KiB
+1069.5s 191 r8_metrics.json 0.8 KiB
+1069.5s 192 r8_repro_manifest.json 0.8 KiB
+1069.5s 193 r8_runtime_components.csv 0.1 KiB
+1069.5s 194 r8_slide_summary.md 4.1 KiB
+1069.5s 195 r8_test_label_counts.csv 0.1 KiB
+1069.5s 196 r8_train_label_counts.csv 0.1 KiB
+1069.5s 197 r8_training_curves.pdf 18.2 KiB
+1069.5s 198 r8_training_curves.png 179.6 KiB
+1069.5s 199 r8_training_curves.svg 45.9 KiB
+1071.5s 200 R8: 2 checkpoint đã đánh giá
+1074.2s 201 R52: 2 checkpoint đã đánh giá
+1077.3s 202 SST2: 2 checkpoint đã đánh giá
+1077.3s 203 Đã lưu bảng tổng hợp. Kết quả từ log được phân biệt với đánh giá lại checkpoint; F1 Score SST-2 KHÔNG coi là Macro-F1.
+1078.0s 204 Đã xuất PNG/SVG/PDF: do_lech_accuracy_3_dataset
+1078.6s 205 Đã xuất PNG/SVG/PDF: r8_e50_f1_tat_ca
+1079.1s 206 Đã xuất PNG/SVG/PDF: r8_e50_f1_15_lop_f1_thap
+1079.2s 207 R8 E50: 8/8 lớp có mẫu test; lớp không có mẫu đã loại khỏi biểu đồ.
+1079.6s 208 Đã xuất PNG/SVG/PDF: r8_e100_f1_tat_ca
+1080.1s 209 Đã xuất PNG/SVG/PDF: r8_e100_f1_15_lop_f1_thap
+1080.3s 210 R8 E100: 8/8 lớp có mẫu test; lớp không có mẫu đã loại khỏi biểu đồ.
+1082.0s 211 Đã xuất PNG/SVG/PDF: r52_e50_f1_tat_ca
+1082.8s 212 Đã xuất PNG/SVG/PDF: r52_e50_f1_15_lop_f1_thap
+1082.9s 213 R52 E50: 52/52 lớp có mẫu test; lớp không có mẫu đã loại khỏi biểu đồ.
+1084.6s 214 Đã xuất PNG/SVG/PDF: r52_e100_f1_tat_ca
+1085.4s 215 Đã xuất PNG/SVG/PDF: r52_e100_f1_15_lop_f1_thap
+1085.5s 216 R52 E100: 52/52 lớp có mẫu test; lớp không có mẫu đã loại khỏi biểu đồ.
+1085.8s 217 Đã xuất PNG/SVG/PDF: sst2_e50_f1_tat_ca
+1086.2s 218 Đã xuất PNG/SVG/PDF: sst2_e50_f1_15_lop_f1_thap
+1086.3s 219 SST2 E50: 2/2 lớp có mẫu test; lớp không có mẫu đã loại khỏi biểu đồ.
+1086.5s 220 Đã xuất PNG/SVG/PDF: sst2_e100_f1_tat_ca
+1086.9s 221 Đã xuất PNG/SVG/PDF: sst2_e100_f1_15_lop_f1_thap
+1086.9s 222 SST2 E100: 2/2 lớp có mẫu test; lớp không có mẫu đã loại khỏi biểu đồ.
+1088.0s 223 Đã xuất PNG/SVG/PDF: paper_carp_llmembed_runtime
+1088.6s 224 Đã xuất PNG/SVG/PDF: kaggle_train_eval_runtime
+1088.9s 225 ZIP hình + bảng + báo cáo: /kaggle/working/LLMEmbed_slide_artifacts.zip
+1088.9s 226 Số file đã xuất: 83
+1095.2s 227 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+1095.2s 228 cells[i][c] = re.sub('\\\\\|', '|', cell)
+1095.4s 229 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+1095.4s 230 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+1096.3s 231 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+1096.5s 232 [NbConvertApp] Writing 881075 bytes to __notebook__.ipynb
+1099.1s 233 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+1099.9s 234 [NbConvertApp] Support files will be in __results___files/
+1099.9s 235 [NbConvertApp] Making directory __results___files
+1099.9s 236 [NbConvertApp] Making directory __results___files
+1099.9s 237 [NbConvertApp] Making directory __results___files
+1099.9s 238 [NbConvertApp] Making directory __results___files
+1099.9s 239 [NbConvertApp] Making directory __results___files
+1099.9s 240 [NbConvertApp] Making directory __results___files
+1099.9s 241 [NbConvertApp] Making directory __results___files
+1099.9s 242 [NbConvertApp] Making directory __results___files
+1099.9s 243 [NbConvertApp] Making directory __results___files
+1099.9s 244 [NbConvertApp] Making directory __results___files
+1099.9s 245 [NbConvertApp] Making directory __results___files
+1099.9s 246 [NbConvertApp] Making directory __results___files
+1099.9s 247 [NbConvertApp] Making directory __results___files
+1099.9s 248 [NbConvertApp] Making directory __results___files
+1099.9s 249 [NbConvertApp] Making directory __results___files
+1099.9s 250 [NbConvertApp] Making directory __results___files
+1099.9s 251 [NbConvertApp] Making directory __results___files
+1099.9s 252 [NbConvertApp] Making directory __results___files
+1099.9s 253 [NbConvertApp] Making directory __results___files
+1099.9s 254 [NbConvertApp] Making directory __results___files
+1099.9s 255 [NbConvertApp] Writing 529867 bytes to __results__.html

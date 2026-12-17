@@ -1,0 +1,10 @@
+{
+  "run_id": "r8_e1_s0.2_seed42",
+  "epochs": 1,
+  "sigma": 0.2,
+  "batch_size": 1024,
+  "learning_rate": 0.0001,
+  "seed": 42,
+  "elapsed_seconds": 4.782068002000187,
+  "hardware": "Tesla T4"
+}

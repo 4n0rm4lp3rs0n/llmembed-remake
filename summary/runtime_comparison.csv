@@ -1,0 +1,7 @@
+﻿dataset,epochs,train_extraction_s,test_extraction_s,train_eval_s,training_only_s,inference_only_s,measured_stage_sum_s,paper_train_extraction_s,paper_test_extraction_s,paper_training_s,paper_inference_s,paper_total_s,paper_carp_total_s,classifier_source,previous_backup_train_eval_s
+sst2,50,20280.44,263.65,210.7,,,20754.79,810,10,510,1,1331,286269,LLMEmbed_SST2_TRAIN_CP_backup/kaggle_runs/sst2_e50_s0.2_seed42/run_metadata.json,210.69916657499925
+sst2,100,20280.44,263.65,414.56,,,20958.65,810,10,,,,286269,LLMEmbed_SST2_TRAIN_CP_backup/kaggle_runs/sst2_e100_s0.2_seed42/run_metadata.json,414.55666220200146
+r8,50,5847.87,2343.39,35.77,,,8227.03,630,255,68,1,954,144527,log-trainer/r8/llmembed-trainer.log,36.520494984999914
+r8,100,5847.87,2343.39,66.22,,,8257.48,630,255,,,,144527,log-trainer/r8/llmembed-trainer.log,69.3998235030001
+r52,50,6933.71,2726.17,37.96,,,9697.84,759,297,69,1,1125,161783,log-trainer/r52/llmembed-trainer.log,37.958857617999456
+r52,100,6933.71,2726.17,69.6,,,9729.48,759,297,,,,161783,log-trainer/r52/llmembed-trainer.log,69.60129721299927

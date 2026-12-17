@@ -1,0 +1,2572 @@
+6.4s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+6.4s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+6.4s 3 0.00s - to python to disable frozen modules.
+6.4s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+7.0s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+7.0s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+7.0s 7 0.00s - to python to disable frozen modules.
+7.0s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+13.0s 9 Dataset: r52 {'train': 6532, 'test': 2568, 'classes': 52, 'llama_max_len': 1024}
+13.0s 10 GPU: ['Tesla T4', 'Tesla T4']
+13.0s 11 Free /kaggle/working GiB: 19.5
+13.0s 12 Enabled: {'DO_PREPARE_DATA': True, 'DO_EXTRACT_BERT': True, 'DO_EXTRACT_ROBERTA': True, 'DO_EXTRACT_LLAMA2': True, 'DO_TRAIN': True, 'DO_BACKUP': True}
+13.1s 13 Cloning into '/kaggle/working/LLMEmbed-ACL2024'...
+13.3s 14 Cloning into '/kaggle/working/LLMEmbed-ACL2024'...
+13.3s 15 
+13.3s 16 Cloning into '/kaggle/working/LLMEmbed-ACL2024'...
+14.2s 17 Note: switching to '996c2c9d8425d4be7953c2c0257de0217a2edac7'.
+14.2s 18 
+14.2s 19 You are in 'detached HEAD' state. You can look around, make experimental
+14.2s 20 changes and commit them, and you can discard any commits you make in this
+14.2s 21 state without impacting any branches by switching back to a branch.
+14.2s 22 
+14.2s 23 If you want to create a new branch to retain commits you create, you may
+14.2s 24 do so (now or later) by using -c with the switch command. Example:
+14.2s 25 
+14.2s 26 git switch -c <new-branch-name>
+14.2s 27 
+14.2s 28 Or undo this operation with:
+14.2s 29 
+14.2s 30 git switch -
+14.2s 31 
+14.2s 32 Turn off this advice by setting config variable advice.detachedHead to false
+14.2s 33 
+14.2s 34 HEAD is now at 996c2c9 Update README.md
+14.2s 35 Source verified: 996c2c9d8425d4be7953c2c0257de0217a2edac7
+14.2s 36 PyTorch 2.11.0+cu130 CUDA 13.0
+14.2s 37 Note: switching to '996c2c9d8425d4be7953c2c0257de0217a2edac7'.
+14.2s 38 
+14.2s 39 You are in 'detached HEAD' state. You can look around, make experimental
+14.2s 40 changes and commit them, and you can discard any commits you make in this
+14.2s 41 state without impacting any branches by switching back to a branch.
+14.2s 42 
+14.2s 43 If you want to create a new branch to retain commits you create, you may
+14.2s 44 do so (now or later) by using -c with the switch command. Example:
+14.2s 45 
+14.2s 46 git switch -c <new-branch-name>
+14.2s 47 
+14.2s 48 Or undo this operation with:
+14.2s 49 
+14.2s 50 git switch -
+14.2s 51 
+14.2s 52 Turn off this advice by setting config variable advice.detachedHead to false
+14.2s 53 
+14.2s 54 HEAD is now at 996c2c9 Update README.md
+14.2s 55 
+14.2s 56 Note: switching to '996c2c9d8425d4be7953c2c0257de0217a2edac7'.
+14.2s 57 
+14.2s 58 You are in 'detached HEAD' state. You can look around, make experimental
+14.2s 59 changes and commit them, and you can discard any commits you make in this
+14.2s 60 state without impacting any branches by switching back to a branch.
+14.2s 61 
+14.2s 62 If you want to create a new branch to retain commits you create, you may
+14.2s 63 do so (now or later) by using -c with the switch command. Example:
+14.2s 64 
+14.2s 65 git switch -c <new-branch-name>
+14.2s 66 
+14.2s 67 Or undo this operation with:
+14.2s 68 
+14.2s 69 git switch -
+14.2s 70 
+14.2s 71 Turn off this advice by setting config variable advice.detachedHead to false
+14.2s 72 
+14.2s 73 HEAD is now at 996c2c9 Update README.md
+20.0s 74 Restore: 28 files copied, 28 preserved.
+21.4s 75 r52 train 6532 52 present labels
+21.4s 76 r52 test 2568 52 present labels
+21.4s 77 MISSING EMBEDDING: llama2 train
+21.4s 78 MISSING EMBEDDING: bert train
+21.4s 79 MISSING EMBEDDING: roberta train
+21.4s 80 MISSING EMBEDDING: llama2 test
+21.4s 81 MISSING EMBEDDING: bert test
+21.4s 82 MISSING EMBEDDING: roberta test
+21.4s 83 
+21.4s 84 Trạng thái ba encoder cho R52 :
+21.4s 85 LLAMA2: CẦN khôi phục hoặc trích xuất
+21.4s 86 BERT: CẦN khôi phục hoặc trích xuất
+21.4s 87 ROBERTA: CẦN khôi phục hoặc trích xuất
+21.4s 88 Tất cả embeddings hợp lệ: False
+41.7s 89 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+41.7s 90 
+41.7s 91 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+55.5s 92 [transformers] [1mBertModel LOAD REPORT[0m from: /kaggle/temp/bert
+55.5s 93 Key                                        | Status     |  |
+55.5s 94 -------------------------------------------+------------+--+-
+55.5s 95 cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  |
+55.5s 96 cls.predictions.transform.dense.weight     | UNEXPECTED |  |
+55.5s 97 cls.seq_relationship.bias                  | UNEXPECTED |  |
+55.5s 98 cls.predictions.bias                       | UNEXPECTED |  |
+55.5s 99 cls.predictions.transform.dense.bias       | UNEXPECTED |  |
+55.5s 100 cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  |
+55.5s 101 cls.seq_relationship.weight                | UNEXPECTED |  |
+55.5s 102 
+55.5s 103 Notes:
+55.5s 104 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+55.5s 105 
+55.5s 106 [transformers] [1mBertModel LOAD REPORT[0m from: /kaggle/temp/bert
+55.5s 107 Key                                        | Status     |  |
+55.5s 108 -------------------------------------------+------------+--+-
+55.5s 109 cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  |
+55.5s 110 cls.predictions.transform.dense.weight     | UNEXPECTED |  |
+55.5s 111 cls.seq_relationship.bias                  | UNEXPECTED |  |
+55.5s 112 cls.predictions.bias                       | UNEXPECTED |  |
+55.5s 113 cls.predictions.transform.dense.bias       | UNEXPECTED |  |
+55.5s 114 cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  |
+55.5s 115 cls.seq_relationship.weight                | UNEXPECTED |  |
+55.5s 116 
+55.5s 117 Notes:
+55.5s 118 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+68.8s 119 SAVED bert train 0 128 seconds 12.64
+80.6s 120 SAVED bert train 128 256 seconds 11.83
+92.8s 121 SAVED bert train 256 384 seconds 12.23
+105.6s 122 SAVED bert train 384 512 seconds 12.78
+119.1s 123 SAVED bert train 512 640 seconds 13.45
+133.2s 124 SAVED bert train 640 768 seconds 14.09
+147.2s 125 SAVED bert train 768 896 seconds 14.05
+160.6s 126 SAVED bert train 896 1024 seconds 13.44
+173.8s 127 SAVED bert train 1024 1152 seconds 13.15
+186.8s 128 SAVED bert train 1152 1280 seconds 13.05
+200.0s 129 SAVED bert train 1280 1408 seconds 13.17
+213.4s 130 SAVED bert train 1408 1536 seconds 13.39
+227.0s 131 SAVED bert train 1536 1664 seconds 13.56
+240.5s 132 SAVED bert train 1664 1792 seconds 13.49
+253.9s 133 SAVED bert train 1792 1920 seconds 13.39
+267.2s 134 SAVED bert train 1920 2048 seconds 13.33
+280.5s 135 SAVED bert train 2048 2176 seconds 13.29
+293.8s 136 SAVED bert train 2176 2304 seconds 13.31
+307.2s 137 SAVED bert train 2304 2432 seconds 13.37
+320.6s 138 SAVED bert train 2432 2560 seconds 13.46
+334.1s 139 SAVED bert train 2560 2688 seconds 13.44
+347.6s 140 SAVED bert train 2688 2816 seconds 13.51
+361.1s 141 SAVED bert train 2816 2944 seconds 13.5
+374.6s 142 SAVED bert train 2944 3072 seconds 13.49
+388.1s 143 SAVED bert train 3072 3200 seconds 13.49
+401.5s 144 SAVED bert train 3200 3328 seconds 13.47
+415.0s 145 SAVED bert train 3328 3456 seconds 13.47
+428.5s 146 SAVED bert train 3456 3584 seconds 13.46
+441.9s 147 SAVED bert train 3584 3712 seconds 13.45
+455.4s 148 SAVED bert train 3712 3840 seconds 13.45
+468.9s 149 SAVED bert train 3840 3968 seconds 13.49
+482.3s 150 SAVED bert train 3968 4096 seconds 13.47
+495.8s 151 SAVED bert train 4096 4224 seconds 13.48
+509.3s 152 SAVED bert train 4224 4352 seconds 13.47
+522.8s 153 SAVED bert train 4352 4480 seconds 13.46
+536.2s 154 SAVED bert train 4480 4608 seconds 13.46
+549.7s 155 SAVED bert train 4608 4736 seconds 13.47
+563.2s 156 SAVED bert train 4736 4864 seconds 13.48
+576.6s 157 SAVED bert train 4864 4992 seconds 13.44
+590.1s 158 SAVED bert train 4992 5120 seconds 13.47
+603.6s 159 SAVED bert train 5120 5248 seconds 13.47
+617.0s 160 SAVED bert train 5248 5376 seconds 13.45
+630.5s 161 SAVED bert train 5376 5504 seconds 13.48
+644.0s 162 SAVED bert train 5504 5632 seconds 13.46
+657.4s 163 SAVED bert train 5632 5760 seconds 13.47
+670.9s 164 SAVED bert train 5760 5888 seconds 13.46
+684.4s 165 SAVED bert train 5888 6016 seconds 13.45
+697.8s 166 SAVED bert train 6016 6144 seconds 13.48
+711.3s 167 SAVED bert train 6144 6272 seconds 13.47
+724.8s 168 SAVED bert train 6272 6400 seconds 13.49
+738.3s 169 SAVED bert train 6400 6528 seconds 13.45
+738.7s 170 SAVED bert train 6528 6532 seconds 0.46
+738.9s 171 COMPLETE bert train (6532, 1024)
+752.3s 172 SAVED bert test 0 128 seconds 13.44
+765.7s 173 SAVED bert test 128 256 seconds 13.47
+779.2s 174 SAVED bert test 256 384 seconds 13.45
+792.6s 175 SAVED bert test 384 512 seconds 13.44
+806.1s 176 SAVED bert test 512 640 seconds 13.48
+819.6s 177 SAVED bert test 640 768 seconds 13.45
+833.0s 178 SAVED bert test 768 896 seconds 13.44
+846.5s 179 SAVED bert test 896 1024 seconds 13.45
+859.9s 180 SAVED bert test 1024 1152 seconds 13.46
+873.4s 181 SAVED bert test 1152 1280 seconds 13.47
+886.9s 182 SAVED bert test 1280 1408 seconds 13.46
+900.3s 183 SAVED bert test 1408 1536 seconds 13.45
+913.8s 184 SAVED bert test 1536 1664 seconds 13.47
+927.2s 185 SAVED bert test 1664 1792 seconds 13.45
+940.7s 186 SAVED bert test 1792 1920 seconds 13.44
+954.1s 187 SAVED bert test 1920 2048 seconds 13.43
+967.6s 188 SAVED bert test 2048 2176 seconds 13.43
+981.0s 189 SAVED bert test 2176 2304 seconds 13.45
+994.4s 190 SAVED bert test 2304 2432 seconds 13.43
+1007.9s 191 SAVED bert test 2432 2560 seconds 13.44
+1008.7s 192 SAVED bert test 2560 2568 seconds 0.84
+1009.0s 193 COMPLETE bert test (2568, 1024)
+1020.5s 194 [transformers] [1mRobertaModel LOAD REPORT[0m from: /kaggle/temp/roberta
+1020.5s 195 Key                       | Status     |
+1020.5s 196 --------------------------+------------+-
+1020.5s 197 lm_head.dense.weight      | UNEXPECTED |
+1020.5s 198 lm_head.layer_norm.bias   | UNEXPECTED |
+1020.5s 199 lm_head.layer_norm.weight | UNEXPECTED |
+1020.5s 200 lm_head.bias              | UNEXPECTED |
+1020.5s 201 lm_head.dense.bias        | UNEXPECTED |
+1020.5s 202 pooler.dense.bias         | MISSING    |
+1020.5s 203 pooler.dense.weight       | MISSING    |
+1020.5s 204 
+1020.5s 205 Notes:
+1020.5s 206 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+1020.5s 207 - MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+1020.5s 208 
+1020.5s 209 [transformers] [1mRobertaModel LOAD REPORT[0m from: /kaggle/temp/roberta
+1020.5s 210 Key                       | Status     |
+1020.5s 211 --------------------------+------------+-
+1020.5s 212 lm_head.dense.weight      | UNEXPECTED |
+1020.5s 213 lm_head.layer_norm.bias   | UNEXPECTED |
+1020.5s 214 lm_head.layer_norm.weight | UNEXPECTED |
+1020.5s 215 lm_head.bias              | UNEXPECTED |
+1020.5s 216 lm_head.dense.bias        | UNEXPECTED |
+1020.5s 217 pooler.dense.bias         | MISSING    |
+1020.5s 218 pooler.dense.weight       | MISSING    |
+1020.5s 219 
+1020.5s 220 Notes:
+1020.5s 221 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+1020.5s 222 - MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+1031.0s 223 SAVED roberta train 0 128 seconds 10.1
+1041.1s 224 SAVED roberta train 128 256 seconds 10.07
+1051.3s 225 SAVED roberta train 256 384 seconds 10.21
+1061.8s 226 SAVED roberta train 384 512 seconds 10.47
+1072.5s 227 SAVED roberta train 512 640 seconds 10.69
+1083.4s 228 SAVED roberta train 640 768 seconds 10.89
+1094.5s 229 SAVED roberta train 768 896 seconds 11.17
+1106.0s 230 SAVED roberta train 896 1024 seconds 11.45
+1117.8s 231 SAVED roberta train 1024 1152 seconds 11.81
+1129.4s 232 SAVED roberta train 1152 1280 seconds 11.61
+1140.7s 233 SAVED roberta train 1280 1408 seconds 11.29
+1151.8s 234 SAVED roberta train 1408 1536 seconds 11.08
+1162.9s 235 SAVED roberta train 1536 1664 seconds 11.12
+1174.0s 236 SAVED roberta train 1664 1792 seconds 11.05
+1185.2s 237 SAVED roberta train 1792 1920 seconds 11.26
+1196.5s 238 SAVED roberta train 1920 2048 seconds 11.32
+1207.9s 239 SAVED roberta train 2048 2176 seconds 11.33
+1219.2s 240 SAVED roberta train 2176 2304 seconds 11.28
+1230.4s 241 SAVED roberta train 2304 2432 seconds 11.27
+1241.6s 242 SAVED roberta train 2432 2560 seconds 11.21
+1252.9s 243 SAVED roberta train 2560 2688 seconds 11.11
+1264.0s 244 SAVED roberta train 2688 2816 seconds 11.26
+1275.2s 245 SAVED roberta train 2816 2944 seconds 11.19
+1286.4s 246 SAVED roberta train 2944 3072 seconds 11.21
+1297.6s 247 SAVED roberta train 3072 3200 seconds 11.19
+1308.8s 248 SAVED roberta train 3200 3328 seconds 11.19
+1320.1s 249 SAVED roberta train 3328 3456 seconds 11.28
+1331.3s 250 SAVED roberta train 3456 3584 seconds 11.23
+1342.5s 251 SAVED roberta train 3584 3712 seconds 11.22
+1353.7s 252 SAVED roberta train 3712 3840 seconds 11.19
+1365.1s 253 SAVED roberta train 3840 3968 seconds 11.36
+1376.3s 254 SAVED roberta train 3968 4096 seconds 11.24
+1387.7s 255 SAVED roberta train 4096 4224 seconds 11.33
+1399.0s 256 SAVED roberta train 4224 4352 seconds 11.28
+1410.2s 257 SAVED roberta train 4352 4480 seconds 11.27
+1421.4s 258 SAVED roberta train 4480 4608 seconds 11.18
+1432.7s 259 SAVED roberta train 4608 4736 seconds 11.24
+1443.9s 260 SAVED roberta train 4736 4864 seconds 11.26
+1455.1s 261 SAVED roberta train 4864 4992 seconds 11.18
+1466.4s 262 SAVED roberta train 4992 5120 seconds 11.3
+1477.8s 263 SAVED roberta train 5120 5248 seconds 11.37
+1489.0s 264 SAVED roberta train 5248 5376 seconds 11.2
+1500.3s 265 SAVED roberta train 5376 5504 seconds 11.34
+1511.6s 266 SAVED roberta train 5504 5632 seconds 11.22
+1522.8s 267 SAVED roberta train 5632 5760 seconds 11.28
+1534.0s 268 SAVED roberta train 5760 5888 seconds 11.15
+1545.2s 269 SAVED roberta train 5888 6016 seconds 11.19
+1556.5s 270 SAVED roberta train 6016 6144 seconds 11.3
+1567.8s 271 SAVED roberta train 6144 6272 seconds 11.3
+1579.1s 272 SAVED roberta train 6272 6400 seconds 11.28
+1590.3s 273 SAVED roberta train 6400 6528 seconds 11.19
+1590.7s 274 SAVED roberta train 6528 6532 seconds 0.38
+1590.9s 275 COMPLETE roberta train (6532, 1024)
+1602.0s 276 SAVED roberta test 0 128 seconds 11.22
+1613.2s 277 SAVED roberta test 128 256 seconds 11.25
+1624.5s 278 SAVED roberta test 256 384 seconds 11.21
+1635.6s 279 SAVED roberta test 384 512 seconds 11.15
+1647.0s 280 SAVED roberta test 512 640 seconds 11.34
+1658.1s 281 SAVED roberta test 640 768 seconds 11.15
+1669.3s 282 SAVED roberta test 768 896 seconds 11.19
+1680.6s 283 SAVED roberta test 896 1024 seconds 11.24
+1691.8s 284 SAVED roberta test 1024 1152 seconds 11.24
+1703.2s 285 SAVED roberta test 1152 1280 seconds 11.37
+1714.4s 286 SAVED roberta test 1280 1408 seconds 11.25
+1725.7s 287 SAVED roberta test 1408 1536 seconds 11.22
+1736.9s 288 SAVED roberta test 1536 1664 seconds 11.25
+1748.1s 289 SAVED roberta test 1664 1792 seconds 11.24
+1759.4s 290 SAVED roberta test 1792 1920 seconds 11.23
+1770.6s 291 SAVED roberta test 1920 2048 seconds 11.16
+1781.7s 292 SAVED roberta test 2048 2176 seconds 11.14
+1792.9s 293 SAVED roberta test 2176 2304 seconds 11.15
+1804.0s 294 SAVED roberta test 2304 2432 seconds 11.13
+1815.2s 295 SAVED roberta test 2432 2560 seconds 11.19
+1815.9s 296 SAVED roberta test 2560 2568 seconds 0.72
+1816.2s 297 COMPLETE roberta test (2568, 1024)
+1917.7s 298 SAVED llama2 train 0 16 seconds 13.01
+1930.7s 299 SAVED llama2 train 16 32 seconds 12.96
+1944.1s 300 SAVED llama2 train 32 48 seconds 13.41
+1957.8s 301 SAVED llama2 train 48 64 seconds 13.64
+1971.2s 302 SAVED llama2 train 64 80 seconds 13.42
+1984.4s 303 SAVED llama2 train 80 96 seconds 13.2
+1997.6s 304 SAVED llama2 train 96 112 seconds 13.2
+2011.0s 305 SAVED llama2 train 112 128 seconds 13.36
+2024.4s 306 SAVED llama2 train 128 144 seconds 13.44
+2038.0s 307 SAVED llama2 train 144 160 seconds 13.58
+2051.5s 308 SAVED llama2 train 160 176 seconds 13.54
+2065.0s 309 SAVED llama2 train 176 192 seconds 13.48
+2078.5s 310 SAVED llama2 train 192 208 seconds 13.51
+2092.2s 311 SAVED llama2 train 208 224 seconds 13.64
+2105.9s 312 SAVED llama2 train 224 240 seconds 13.74
+2119.7s 313 SAVED llama2 train 240 256 seconds 13.78
+2133.4s 314 SAVED llama2 train 256 272 seconds 13.68
+2147.1s 315 SAVED llama2 train 272 288 seconds 13.67
+2160.8s 316 SAVED llama2 train 288 304 seconds 13.72
+2174.6s 317 SAVED llama2 train 304 320 seconds 13.76
+2188.4s 318 SAVED llama2 train 320 336 seconds 13.8
+2202.2s 319 SAVED llama2 train 336 352 seconds 13.81
+2215.9s 320 SAVED llama2 train 352 368 seconds 13.76
+2229.8s 321 SAVED llama2 train 368 384 seconds 13.83
+2243.6s 322 SAVED llama2 train 384 400 seconds 13.84
+2257.4s 323 SAVED llama2 train 400 416 seconds 13.78
+2271.2s 324 SAVED llama2 train 416 432 seconds 13.83
+2285.1s 325 SAVED llama2 train 432 448 seconds 13.83
+2298.9s 326 SAVED llama2 train 448 464 seconds 13.85
+2312.8s 327 SAVED llama2 train 464 480 seconds 13.86
+2326.8s 328 SAVED llama2 train 480 496 seconds 13.97
+2340.7s 329 SAVED llama2 train 496 512 seconds 13.9
+2354.5s 330 SAVED llama2 train 512 528 seconds 13.88
+2368.4s 331 SAVED llama2 train 528 544 seconds 13.86
+2382.4s 332 SAVED llama2 train 544 560 seconds 13.97
+2396.3s 333 SAVED llama2 train 560 576 seconds 13.91
+2410.2s 334 SAVED llama2 train 576 592 seconds 13.93
+2424.1s 335 SAVED llama2 train 592 608 seconds 13.91
+2438.0s 336 SAVED llama2 train 608 624 seconds 13.9
+2452.0s 337 SAVED llama2 train 624 640 seconds 13.91
+2466.0s 338 SAVED llama2 train 640 656 seconds 14.02
+2480.0s 339 SAVED llama2 train 656 672 seconds 13.98
+2493.9s 340 SAVED llama2 train 672 688 seconds 13.97
+2507.9s 341 SAVED llama2 train 688 704 seconds 13.98
+2521.9s 342 SAVED llama2 train 704 720 seconds 13.98
+2535.9s 343 SAVED llama2 train 720 736 seconds 14.0
+2549.9s 344 SAVED llama2 train 736 752 seconds 13.95
+2563.8s 345 SAVED llama2 train 752 768 seconds 13.93
+2577.8s 346 SAVED llama2 train 768 784 seconds 13.98
+2591.8s 347 SAVED llama2 train 784 800 seconds 14.02
+2605.7s 348 SAVED llama2 train 800 816 seconds 13.93
+2619.7s 349 SAVED llama2 train 816 832 seconds 13.94
+2633.6s 350 SAVED llama2 train 832 848 seconds 13.95
+2647.6s 351 SAVED llama2 train 848 864 seconds 13.93
+2661.6s 352 SAVED llama2 train 864 880 seconds 14.03
+2675.6s 353 SAVED llama2 train 880 896 seconds 14.01
+2689.6s 354 SAVED llama2 train 896 912 seconds 13.97
+2703.6s 355 SAVED llama2 train 912 928 seconds 14.0
+2717.6s 356 SAVED llama2 train 928 944 seconds 14.04
+2731.7s 357 SAVED llama2 train 944 960 seconds 14.03
+2745.7s 358 SAVED llama2 train 960 976 seconds 13.99
+2759.6s 359 SAVED llama2 train 976 992 seconds 13.97
+2773.7s 360 SAVED llama2 train 992 1008 seconds 14.01
+2787.7s 361 SAVED llama2 train 1008 1024 seconds 14.05
+2801.7s 362 SAVED llama2 train 1024 1040 seconds 13.98
+2815.7s 363 SAVED llama2 train 1040 1056 seconds 14.02
+2829.8s 364 SAVED llama2 train 1056 1072 seconds 14.01
+2843.8s 365 SAVED llama2 train 1072 1088 seconds 14.03
+2857.8s 366 SAVED llama2 train 1088 1104 seconds 14.01
+2871.7s 367 SAVED llama2 train 1104 1120 seconds 13.91
+2885.7s 368 SAVED llama2 train 1120 1136 seconds 13.96
+2899.7s 369 SAVED llama2 train 1136 1152 seconds 14.02
+2913.7s 370 SAVED llama2 train 1152 1168 seconds 14.01
+2927.7s 371 SAVED llama2 train 1168 1184 seconds 13.95
+2941.6s 372 SAVED llama2 train 1184 1200 seconds 13.96
+2955.6s 373 SAVED llama2 train 1200 1216 seconds 13.97
+2969.6s 374 SAVED llama2 train 1216 1232 seconds 14.01
+2983.6s 375 SAVED llama2 train 1232 1248 seconds 13.98
+2997.6s 376 SAVED llama2 train 1248 1264 seconds 13.97
+3011.6s 377 SAVED llama2 train 1264 1280 seconds 14.04
+3025.6s 378 SAVED llama2 train 1280 1296 seconds 14.02
+3039.6s 379 SAVED llama2 train 1296 1312 seconds 13.98
+3053.5s 380 SAVED llama2 train 1312 1328 seconds 13.91
+3067.5s 381 SAVED llama2 train 1328 1344 seconds 13.95
+3081.5s 382 SAVED llama2 train 1344 1360 seconds 13.97
+3095.4s 383 SAVED llama2 train 1360 1376 seconds 13.95
+3109.3s 384 SAVED llama2 train 1376 1392 seconds 13.91
+3123.4s 385 SAVED llama2 train 1392 1408 seconds 14.03
+3137.4s 386 SAVED llama2 train 1408 1424 seconds 14.0
+3151.3s 387 SAVED llama2 train 1424 1440 seconds 13.9
+3165.2s 388 SAVED llama2 train 1440 1456 seconds 13.9
+3179.2s 389 SAVED llama2 train 1456 1472 seconds 14.0
+3193.2s 390 SAVED llama2 train 1472 1488 seconds 14.01
+3207.1s 391 SAVED llama2 train 1488 1504 seconds 13.92
+3221.1s 392 SAVED llama2 train 1504 1520 seconds 13.93
+3235.1s 393 SAVED llama2 train 1520 1536 seconds 13.99
+3249.1s 394 SAVED llama2 train 1536 1552 seconds 13.98
+3263.0s 395 SAVED llama2 train 1552 1568 seconds 13.92
+3276.9s 396 SAVED llama2 train 1568 1584 seconds 13.95
+3290.9s 397 SAVED llama2 train 1584 1600 seconds 13.98
+3304.8s 398 SAVED llama2 train 1600 1616 seconds 13.94
+3318.8s 399 SAVED llama2 train 1616 1632 seconds 13.96
+3332.8s 400 SAVED llama2 train 1632 1648 seconds 13.98
+3346.8s 401 SAVED llama2 train 1648 1664 seconds 13.99
+3360.7s 402 SAVED llama2 train 1664 1680 seconds 13.95
+3374.7s 403 SAVED llama2 train 1680 1696 seconds 13.98
+3388.7s 404 SAVED llama2 train 1696 1712 seconds 13.97
+3402.7s 405 SAVED llama2 train 1712 1728 seconds 13.98
+3416.7s 406 SAVED llama2 train 1728 1744 seconds 13.97
+3430.6s 407 SAVED llama2 train 1744 1760 seconds 13.97
+3444.7s 408 SAVED llama2 train 1760 1776 seconds 14.02
+3458.6s 409 SAVED llama2 train 1776 1792 seconds 13.96
+3472.5s 410 SAVED llama2 train 1792 1808 seconds 13.93
+3486.5s 411 SAVED llama2 train 1808 1824 seconds 13.98
+3500.6s 412 SAVED llama2 train 1824 1840 seconds 14.03
+3514.5s 413 SAVED llama2 train 1840 1856 seconds 13.96
+3528.4s 414 SAVED llama2 train 1856 1872 seconds 13.84
+3542.3s 415 SAVED llama2 train 1872 1888 seconds 13.89
+3556.3s 416 SAVED llama2 train 1888 1904 seconds 14.03
+3570.4s 417 SAVED llama2 train 1904 1920 seconds 14.05
+3584.4s 418 SAVED llama2 train 1920 1936 seconds 14.01
+3598.4s 419 SAVED llama2 train 1936 1952 seconds 14.0
+3612.3s 420 SAVED llama2 train 1952 1968 seconds 13.93
+3626.3s 421 SAVED llama2 train 1968 1984 seconds 14.02
+3640.4s 422 SAVED llama2 train 1984 2000 seconds 14.08
+3654.4s 423 SAVED llama2 train 2000 2016 seconds 13.93
+3668.3s 424 SAVED llama2 train 2016 2032 seconds 13.93
+3682.3s 425 SAVED llama2 train 2032 2048 seconds 13.96
+3696.3s 426 SAVED llama2 train 2048 2064 seconds 14.01
+3710.3s 427 SAVED llama2 train 2064 2080 seconds 14.01
+3724.3s 428 SAVED llama2 train 2080 2096 seconds 13.98
+3738.3s 429 SAVED llama2 train 2096 2112 seconds 14.0
+3752.4s 430 SAVED llama2 train 2112 2128 seconds 14.06
+3766.3s 431 SAVED llama2 train 2128 2144 seconds 13.98
+3780.2s 432 SAVED llama2 train 2144 2160 seconds 13.88
+3794.2s 433 SAVED llama2 train 2160 2176 seconds 13.94
+3808.2s 434 SAVED llama2 train 2176 2192 seconds 13.99
+3822.2s 435 SAVED llama2 train 2192 2208 seconds 14.0
+3836.1s 436 SAVED llama2 train 2208 2224 seconds 13.97
+3850.1s 437 SAVED llama2 train 2224 2240 seconds 13.98
+3864.1s 438 SAVED llama2 train 2240 2256 seconds 13.98
+3878.1s 439 SAVED llama2 train 2256 2272 seconds 13.99
+3892.0s 440 SAVED llama2 train 2272 2288 seconds 13.93
+3906.0s 441 SAVED llama2 train 2288 2304 seconds 13.97
+3920.0s 442 SAVED llama2 train 2304 2320 seconds 13.96
+3934.0s 443 SAVED llama2 train 2320 2336 seconds 14.04
+3948.0s 444 SAVED llama2 train 2336 2352 seconds 14.02
+3962.1s 445 SAVED llama2 train 2352 2368 seconds 14.04
+3976.1s 446 SAVED llama2 train 2368 2384 seconds 13.99
+3990.1s 447 SAVED llama2 train 2384 2400 seconds 13.97
+4004.1s 448 SAVED llama2 train 2400 2416 seconds 13.98
+4018.0s 449 SAVED llama2 train 2416 2432 seconds 13.91
+4031.9s 450 SAVED llama2 train 2432 2448 seconds 13.9
+4045.9s 451 SAVED llama2 train 2448 2464 seconds 14.02
+4059.9s 452 SAVED llama2 train 2464 2480 seconds 13.98
+4073.9s 453 SAVED llama2 train 2480 2496 seconds 14.01
+4087.9s 454 SAVED llama2 train 2496 2512 seconds 13.95
+4101.9s 455 SAVED llama2 train 2512 2528 seconds 14.01
+4115.8s 456 SAVED llama2 train 2528 2544 seconds 13.97
+4129.8s 457 SAVED llama2 train 2544 2560 seconds 13.98
+4143.8s 458 SAVED llama2 train 2560 2576 seconds 13.96
+4157.8s 459 SAVED llama2 train 2576 2592 seconds 13.98
+4171.8s 460 SAVED llama2 train 2592 2608 seconds 13.98
+4185.8s 461 SAVED llama2 train 2608 2624 seconds 14.02
+4199.8s 462 SAVED llama2 train 2624 2640 seconds 13.99
+4213.8s 463 SAVED llama2 train 2640 2656 seconds 14.05
+4227.8s 464 SAVED llama2 train 2656 2672 seconds 13.98
+4241.8s 465 SAVED llama2 train 2672 2688 seconds 14.02
+4255.8s 466 SAVED llama2 train 2688 2704 seconds 13.99
+4269.8s 467 SAVED llama2 train 2704 2720 seconds 14.0
+4283.8s 468 SAVED llama2 train 2720 2736 seconds 13.94
+4297.7s 469 SAVED llama2 train 2736 2752 seconds 13.96
+4311.8s 470 SAVED llama2 train 2752 2768 seconds 14.03
+4325.7s 471 SAVED llama2 train 2768 2784 seconds 13.94
+4339.7s 472 SAVED llama2 train 2784 2800 seconds 13.97
+4353.7s 473 SAVED llama2 train 2800 2816 seconds 14.04
+4367.6s 474 SAVED llama2 train 2816 2832 seconds 13.9
+4381.7s 475 SAVED llama2 train 2832 2848 seconds 14.0
+4395.7s 476 SAVED llama2 train 2848 2864 seconds 14.03
+4409.7s 477 SAVED llama2 train 2864 2880 seconds 14.0
+4423.6s 478 SAVED llama2 train 2880 2896 seconds 13.92
+4437.6s 479 SAVED llama2 train 2896 2912 seconds 13.97
+4451.6s 480 SAVED llama2 train 2912 2928 seconds 13.99
+4465.6s 481 SAVED llama2 train 2928 2944 seconds 14.01
+4479.6s 482 SAVED llama2 train 2944 2960 seconds 13.99
+4493.6s 483 SAVED llama2 train 2960 2976 seconds 13.99
+4507.6s 484 SAVED llama2 train 2976 2992 seconds 13.96
+4521.5s 485 SAVED llama2 train 2992 3008 seconds 14.01
+4535.5s 486 SAVED llama2 train 3008 3024 seconds 13.99
+4549.6s 487 SAVED llama2 train 3024 3040 seconds 14.08
+4563.6s 488 SAVED llama2 train 3040 3056 seconds 14.01
+4577.6s 489 SAVED llama2 train 3056 3072 seconds 13.92
+4591.6s 490 SAVED llama2 train 3072 3088 seconds 13.98
+4605.5s 491 SAVED llama2 train 3088 3104 seconds 13.99
+4619.5s 492 SAVED llama2 train 3104 3120 seconds 13.98
+4633.6s 493 SAVED llama2 train 3120 3136 seconds 14.06
+4647.5s 494 SAVED llama2 train 3136 3152 seconds 13.96
+4661.5s 495 SAVED llama2 train 3152 3168 seconds 13.96
+4675.5s 496 SAVED llama2 train 3168 3184 seconds 13.99
+4689.5s 497 SAVED llama2 train 3184 3200 seconds 14.0
+4703.5s 498 SAVED llama2 train 3200 3216 seconds 14.01
+4717.5s 499 SAVED llama2 train 3216 3232 seconds 13.94
+4731.4s 500 SAVED llama2 train 3232 3248 seconds 13.92
+4745.3s 501 SAVED llama2 train 3248 3264 seconds 13.94
+4759.4s 502 SAVED llama2 train 3264 3280 seconds 14.02
+4773.3s 503 SAVED llama2 train 3280 3296 seconds 13.95
+4787.2s 504 SAVED llama2 train 3296 3312 seconds 13.89
+4801.2s 505 SAVED llama2 train 3312 3328 seconds 13.97
+4815.2s 506 SAVED llama2 train 3328 3344 seconds 13.99
+4829.1s 507 SAVED llama2 train 3344 3360 seconds 13.97
+4843.0s 508 SAVED llama2 train 3360 3376 seconds 13.87
+4857.0s 509 SAVED llama2 train 3376 3392 seconds 13.98
+4871.0s 510 SAVED llama2 train 3392 3408 seconds 13.97
+4884.9s 511 SAVED llama2 train 3408 3424 seconds 13.94
+4898.9s 512 SAVED llama2 train 3424 3440 seconds 13.95
+4912.9s 513 SAVED llama2 train 3440 3456 seconds 13.99
+4926.9s 514 SAVED llama2 train 3456 3472 seconds 13.96
+4940.8s 515 SAVED llama2 train 3472 3488 seconds 13.99
+4954.8s 516 SAVED llama2 train 3488 3504 seconds 13.99
+4968.8s 517 SAVED llama2 train 3504 3520 seconds 13.95
+4982.8s 518 SAVED llama2 train 3520 3536 seconds 13.99
+4996.8s 519 SAVED llama2 train 3536 3552 seconds 13.97
+5010.8s 520 SAVED llama2 train 3552 3568 seconds 13.98
+5024.7s 521 SAVED llama2 train 3568 3584 seconds 13.97
+5038.7s 522 SAVED llama2 train 3584 3600 seconds 13.99
+5052.7s 523 SAVED llama2 train 3600 3616 seconds 13.97
+5066.6s 524 SAVED llama2 train 3616 3632 seconds 13.97
+5080.6s 525 SAVED llama2 train 3632 3648 seconds 13.99
+5094.6s 526 SAVED llama2 train 3648 3664 seconds 13.94
+5108.5s 527 SAVED llama2 train 3664 3680 seconds 13.88
+5122.4s 528 SAVED llama2 train 3680 3696 seconds 13.94
+5136.5s 529 SAVED llama2 train 3696 3712 seconds 14.06
+5150.5s 530 SAVED llama2 train 3712 3728 seconds 13.99
+5164.3s 531 SAVED llama2 train 3728 3744 seconds 13.87
+5178.3s 532 SAVED llama2 train 3744 3760 seconds 13.92
+5192.3s 533 SAVED llama2 train 3760 3776 seconds 13.99
+5206.3s 534 SAVED llama2 train 3776 3792 seconds 13.98
+5220.3s 535 SAVED llama2 train 3792 3808 seconds 14.04
+5234.3s 536 SAVED llama2 train 3808 3824 seconds 13.96
+5248.2s 537 SAVED llama2 train 3824 3840 seconds 13.98
+5262.3s 538 SAVED llama2 train 3840 3856 seconds 14.0
+5276.2s 539 SAVED llama2 train 3856 3872 seconds 13.98
+5290.1s 540 SAVED llama2 train 3872 3888 seconds 13.91
+5304.1s 541 SAVED llama2 train 3888 3904 seconds 13.97
+5318.1s 542 SAVED llama2 train 3904 3920 seconds 14.0
+5332.1s 543 SAVED llama2 train 3920 3936 seconds 14.04
+5346.1s 544 SAVED llama2 train 3936 3952 seconds 13.91
+5360.0s 545 SAVED llama2 train 3952 3968 seconds 13.95
+5374.0s 546 SAVED llama2 train 3968 3984 seconds 13.94
+5387.9s 547 SAVED llama2 train 3984 4000 seconds 13.93
+5401.9s 548 SAVED llama2 train 4000 4016 seconds 14.0
+5415.9s 549 SAVED llama2 train 4016 4032 seconds 14.03
+5429.9s 550 SAVED llama2 train 4032 4048 seconds 13.98
+5443.9s 551 SAVED llama2 train 4048 4064 seconds 13.96
+5457.9s 552 SAVED llama2 train 4064 4080 seconds 14.03
+5471.9s 553 SAVED llama2 train 4080 4096 seconds 13.99
+5485.9s 554 SAVED llama2 train 4096 4112 seconds 13.99
+5499.9s 555 SAVED llama2 train 4112 4128 seconds 14.0
+5513.9s 556 SAVED llama2 train 4128 4144 seconds 13.95
+5527.9s 557 SAVED llama2 train 4144 4160 seconds 14.0
+5541.8s 558 SAVED llama2 train 4160 4176 seconds 13.98
+5555.8s 559 SAVED llama2 train 4176 4192 seconds 13.93
+5569.7s 560 SAVED llama2 train 4192 4208 seconds 13.94
+5583.7s 561 SAVED llama2 train 4208 4224 seconds 13.98
+5597.6s 562 SAVED llama2 train 4224 4240 seconds 13.87
+5611.5s 563 SAVED llama2 train 4240 4256 seconds 13.89
+5625.5s 564 SAVED llama2 train 4256 4272 seconds 14.02
+5639.5s 565 SAVED llama2 train 4272 4288 seconds 13.96
+5653.4s 566 SAVED llama2 train 4288 4304 seconds 13.98
+5667.4s 567 SAVED llama2 train 4304 4320 seconds 13.95
+5681.4s 568 SAVED llama2 train 4320 4336 seconds 13.97
+5695.4s 569 SAVED llama2 train 4336 4352 seconds 14.03
+5709.4s 570 SAVED llama2 train 4352 4368 seconds 14.0
+5723.4s 571 SAVED llama2 train 4368 4384 seconds 13.97
+5737.3s 572 SAVED llama2 train 4384 4400 seconds 13.97
+5751.3s 573 SAVED llama2 train 4400 4416 seconds 13.97
+5765.3s 574 SAVED llama2 train 4416 4432 seconds 14.0
+5779.3s 575 SAVED llama2 train 4432 4448 seconds 14.03
+5793.3s 576 SAVED llama2 train 4448 4464 seconds 13.91
+5807.2s 577 SAVED llama2 train 4464 4480 seconds 13.96
+5821.2s 578 SAVED llama2 train 4480 4496 seconds 13.99
+5835.2s 579 SAVED llama2 train 4496 4512 seconds 14.0
+5849.2s 580 SAVED llama2 train 4512 4528 seconds 13.96
+5863.2s 581 SAVED llama2 train 4528 4544 seconds 13.99
+5877.2s 582 SAVED llama2 train 4544 4560 seconds 14.0
+5891.2s 583 SAVED llama2 train 4560 4576 seconds 14.0
+5905.2s 584 SAVED llama2 train 4576 4592 seconds 13.95
+5919.1s 585 SAVED llama2 train 4592 4608 seconds 13.96
+5933.1s 586 SAVED llama2 train 4608 4624 seconds 14.0
+5947.1s 587 SAVED llama2 train 4624 4640 seconds 14.0
+5961.0s 588 SAVED llama2 train 4640 4656 seconds 13.9
+5975.0s 589 SAVED llama2 train 4656 4672 seconds 13.95
+5989.0s 590 SAVED llama2 train 4672 4688 seconds 14.01
+6003.0s 591 SAVED llama2 train 4688 4704 seconds 14.01
+6016.9s 592 SAVED llama2 train 4704 4720 seconds 13.91
+6030.9s 593 SAVED llama2 train 4720 4736 seconds 13.98
+6044.9s 594 SAVED llama2 train 4736 4752 seconds 14.0
+6058.9s 595 SAVED llama2 train 4752 4768 seconds 13.97
+6072.9s 596 SAVED llama2 train 4768 4784 seconds 14.02
+6086.9s 597 SAVED llama2 train 4784 4800 seconds 13.95
+6100.8s 598 SAVED llama2 train 4800 4816 seconds 13.93
+6114.7s 599 SAVED llama2 train 4816 4832 seconds 13.87
+6128.6s 600 SAVED llama2 train 4832 4848 seconds 13.93
+6142.6s 601 SAVED llama2 train 4848 4864 seconds 13.95
+6156.5s 602 SAVED llama2 train 4864 4880 seconds 13.9
+6170.4s 603 SAVED llama2 train 4880 4896 seconds 13.9
+6184.3s 604 SAVED llama2 train 4896 4912 seconds 13.94
+6198.2s 605 SAVED llama2 train 4912 4928 seconds 13.9
+6212.1s 606 SAVED llama2 train 4928 4944 seconds 13.87
+6226.0s 607 SAVED llama2 train 4944 4960 seconds 13.9
+6239.9s 608 SAVED llama2 train 4960 4976 seconds 13.9
+6253.7s 609 SAVED llama2 train 4976 4992 seconds 13.81
+6267.5s 610 SAVED llama2 train 4992 5008 seconds 13.79
+6281.3s 611 SAVED llama2 train 5008 5024 seconds 13.82
+6295.1s 612 SAVED llama2 train 5024 5040 seconds 13.77
+6309.0s 613 SAVED llama2 train 5040 5056 seconds 13.83
+6322.8s 614 SAVED llama2 train 5056 5072 seconds 13.83
+6336.7s 615 SAVED llama2 train 5072 5088 seconds 13.9
+6350.6s 616 SAVED llama2 train 5088 5104 seconds 13.9
+6364.4s 617 SAVED llama2 train 5104 5120 seconds 13.83
+6378.3s 618 SAVED llama2 train 5120 5136 seconds 13.84
+6392.1s 619 SAVED llama2 train 5136 5152 seconds 13.84
+6405.9s 620 SAVED llama2 train 5152 5168 seconds 13.8
+6419.7s 621 SAVED llama2 train 5168 5184 seconds 13.81
+6433.6s 622 SAVED llama2 train 5184 5200 seconds 13.83
+6447.4s 623 SAVED llama2 train 5200 5216 seconds 13.85
+6461.3s 624 SAVED llama2 train 5216 5232 seconds 13.88
+6475.1s 625 SAVED llama2 train 5232 5248 seconds 13.81
+6488.9s 626 SAVED llama2 train 5248 5264 seconds 13.83
+6502.8s 627 SAVED llama2 train 5264 5280 seconds 13.87
+6516.7s 628 SAVED llama2 train 5280 5296 seconds 13.86
+6530.6s 629 SAVED llama2 train 5296 5312 seconds 13.92
+6544.5s 630 SAVED llama2 train 5312 5328 seconds 13.86
+6558.3s 631 SAVED llama2 train 5328 5344 seconds 13.8
+6572.1s 632 SAVED llama2 train 5344 5360 seconds 13.82
+6585.9s 633 SAVED llama2 train 5360 5376 seconds 13.82
+6599.8s 634 SAVED llama2 train 5376 5392 seconds 13.9
+6613.7s 635 SAVED llama2 train 5392 5408 seconds 13.89
+6627.6s 636 SAVED llama2 train 5408 5424 seconds 13.85
+6641.5s 637 SAVED llama2 train 5424 5440 seconds 13.86
+6655.2s 638 SAVED llama2 train 5440 5456 seconds 13.78
+6669.0s 639 SAVED llama2 train 5456 5472 seconds 13.83
+6683.0s 640 SAVED llama2 train 5472 5488 seconds 13.89
+6696.8s 641 SAVED llama2 train 5488 5504 seconds 13.88
+6710.7s 642 SAVED llama2 train 5504 5520 seconds 13.89
+6724.6s 643 SAVED llama2 train 5520 5536 seconds 13.83
+6738.4s 644 SAVED llama2 train 5536 5552 seconds 13.81
+6752.2s 645 SAVED llama2 train 5552 5568 seconds 13.8
+6766.1s 646 SAVED llama2 train 5568 5584 seconds 13.94
+6780.0s 647 SAVED llama2 train 5584 5600 seconds 13.88
+6793.9s 648 SAVED llama2 train 5600 5616 seconds 13.87
+6807.7s 649 SAVED llama2 train 5616 5632 seconds 13.85
+6821.6s 650 SAVED llama2 train 5632 5648 seconds 13.88
+6835.5s 651 SAVED llama2 train 5648 5664 seconds 13.87
+6849.4s 652 SAVED llama2 train 5664 5680 seconds 13.9
+6863.2s 653 SAVED llama2 train 5680 5696 seconds 13.81
+6877.1s 654 SAVED llama2 train 5696 5712 seconds 13.94
+6891.1s 655 SAVED llama2 train 5712 5728 seconds 13.91
+6904.9s 656 SAVED llama2 train 5728 5744 seconds 13.85
+6918.7s 657 SAVED llama2 train 5744 5760 seconds 13.81
+6932.6s 658 SAVED llama2 train 5760 5776 seconds 13.85
+6946.5s 659 SAVED llama2 train 5776 5792 seconds 13.9
+6960.4s 660 SAVED llama2 train 5792 5808 seconds 13.89
+6974.3s 661 SAVED llama2 train 5808 5824 seconds 13.9
+6988.2s 662 SAVED llama2 train 5824 5840 seconds 13.92
+7002.1s 663 SAVED llama2 train 5840 5856 seconds 13.87
+7016.0s 664 SAVED llama2 train 5856 5872 seconds 13.86
+7029.8s 665 SAVED llama2 train 5872 5888 seconds 13.9
+7043.7s 666 SAVED llama2 train 5888 5904 seconds 13.88
+7057.6s 667 SAVED llama2 train 5904 5920 seconds 13.86
+7071.4s 668 SAVED llama2 train 5920 5936 seconds 13.83
+7085.3s 669 SAVED llama2 train 5936 5952 seconds 13.87
+7099.2s 670 SAVED llama2 train 5952 5968 seconds 13.88
+7113.1s 671 SAVED llama2 train 5968 5984 seconds 13.96
+7127.0s 672 SAVED llama2 train 5984 6000 seconds 13.83
+7140.9s 673 SAVED llama2 train 6000 6016 seconds 13.89
+7154.7s 674 SAVED llama2 train 6016 6032 seconds 13.84
+7168.5s 675 SAVED llama2 train 6032 6048 seconds 13.82
+7182.4s 676 SAVED llama2 train 6048 6064 seconds 13.85
+7196.2s 677 SAVED llama2 train 6064 6080 seconds 13.86
+7210.2s 678 SAVED llama2 train 6080 6096 seconds 13.92
+7224.0s 679 SAVED llama2 train 6096 6112 seconds 13.85
+7237.8s 680 SAVED llama2 train 6112 6128 seconds 13.8
+7251.6s 681 SAVED llama2 train 6128 6144 seconds 13.81
+7265.5s 682 SAVED llama2 train 6144 6160 seconds 13.87
+7279.4s 683 SAVED llama2 train 6160 6176 seconds 13.87
+7293.2s 684 SAVED llama2 train 6176 6192 seconds 13.83
+7307.1s 685 SAVED llama2 train 6192 6208 seconds 13.89
+7321.0s 686 SAVED llama2 train 6208 6224 seconds 13.88
+7334.9s 687 SAVED llama2 train 6224 6240 seconds 13.89
+7348.8s 688 SAVED llama2 train 6240 6256 seconds 13.85
+7362.6s 689 SAVED llama2 train 6256 6272 seconds 13.88
+7376.5s 690 SAVED llama2 train 6272 6288 seconds 13.88
+7390.4s 691 SAVED llama2 train 6288 6304 seconds 13.83
+7404.1s 692 SAVED llama2 train 6304 6320 seconds 13.8
+7418.0s 693 SAVED llama2 train 6320 6336 seconds 13.88
+7432.0s 694 SAVED llama2 train 6336 6352 seconds 13.91
+7445.8s 695 SAVED llama2 train 6352 6368 seconds 13.87
+7459.7s 696 SAVED llama2 train 6368 6384 seconds 13.85
+7473.6s 697 SAVED llama2 train 6384 6400 seconds 13.87
+7487.4s 698 SAVED llama2 train 6400 6416 seconds 13.83
+7501.2s 699 SAVED llama2 train 6416 6432 seconds 13.85
+7515.1s 700 SAVED llama2 train 6432 6448 seconds 13.83
+7528.9s 701 SAVED llama2 train 6448 6464 seconds 13.83
+7542.8s 702 SAVED llama2 train 6464 6480 seconds 13.93
+7556.8s 703 SAVED llama2 train 6480 6496 seconds 13.96
+7570.7s 704 SAVED llama2 train 6496 6512 seconds 13.89
+7584.5s 705 SAVED llama2 train 6512 6528 seconds 13.81
+7588.0s 706 SAVED llama2 train 6528 6532 seconds 3.46
+7589.4s 707 COMPLETE llama2 train (6532, 5, 4096)
+7603.1s 708 SAVED llama2 test 0 16 seconds 13.79
+7617.0s 709 SAVED llama2 test 16 32 seconds 13.91
+7630.9s 710 SAVED llama2 test 32 48 seconds 13.93
+7644.9s 711 SAVED llama2 test 48 64 seconds 13.94
+7658.7s 712 SAVED llama2 test 64 80 seconds 13.87
+7672.6s 713 SAVED llama2 test 80 96 seconds 13.84
+7686.5s 714 SAVED llama2 test 96 112 seconds 13.89
+7700.3s 715 SAVED llama2 test 112 128 seconds 13.86
+7714.3s 716 SAVED llama2 test 128 144 seconds 13.9
+7728.1s 717 SAVED llama2 test 144 160 seconds 13.88
+7742.0s 718 SAVED llama2 test 160 176 seconds 13.84
+7755.9s 719 SAVED llama2 test 176 192 seconds 13.85
+7769.6s 720 SAVED llama2 test 192 208 seconds 13.8
+7783.5s 721 SAVED llama2 test 208 224 seconds 13.84
+7797.4s 722 SAVED llama2 test 224 240 seconds 13.9
+7811.2s 723 SAVED llama2 test 240 256 seconds 13.83
+7825.0s 724 SAVED llama2 test 256 272 seconds 13.83
+7838.9s 725 SAVED llama2 test 272 288 seconds 13.81
+7852.7s 726 SAVED llama2 test 288 304 seconds 13.85
+7866.6s 727 SAVED llama2 test 304 320 seconds 13.9
+7880.5s 728 SAVED llama2 test 320 336 seconds 13.9
+7894.4s 729 SAVED llama2 test 336 352 seconds 13.91
+7908.3s 730 SAVED llama2 test 352 368 seconds 13.9
+7922.2s 731 SAVED llama2 test 368 384 seconds 13.85
+7936.1s 732 SAVED llama2 test 384 400 seconds 13.87
+7950.0s 733 SAVED llama2 test 400 416 seconds 13.93
+7964.0s 734 SAVED llama2 test 416 432 seconds 13.93
+7977.8s 735 SAVED llama2 test 432 448 seconds 13.85
+7991.7s 736 SAVED llama2 test 448 464 seconds 13.86
+8005.6s 737 SAVED llama2 test 464 480 seconds 13.94
+8019.5s 738 SAVED llama2 test 480 496 seconds 13.88
+8033.4s 739 SAVED llama2 test 496 512 seconds 13.88
+8047.3s 740 SAVED llama2 test 512 528 seconds 13.86
+8061.1s 741 SAVED llama2 test 528 544 seconds 13.84
+8074.9s 742 SAVED llama2 test 544 560 seconds 13.83
+8088.8s 743 SAVED llama2 test 560 576 seconds 13.83
+8102.6s 744 SAVED llama2 test 576 592 seconds 13.8
+8116.4s 745 SAVED llama2 test 592 608 seconds 13.85
+8130.3s 746 SAVED llama2 test 608 624 seconds 13.89
+8144.2s 747 SAVED llama2 test 624 640 seconds 13.88
+8158.1s 748 SAVED llama2 test 640 656 seconds 13.89
+8172.0s 749 SAVED llama2 test 656 672 seconds 13.94
+8185.9s 750 SAVED llama2 test 672 688 seconds 13.84
+8199.7s 751 SAVED llama2 test 688 704 seconds 13.85
+8213.7s 752 SAVED llama2 test 704 720 seconds 13.95
+8227.6s 753 SAVED llama2 test 720 736 seconds 13.89
+8241.4s 754 SAVED llama2 test 736 752 seconds 13.84
+8255.3s 755 SAVED llama2 test 752 768 seconds 13.88
+8269.2s 756 SAVED llama2 test 768 784 seconds 13.89
+8283.1s 757 SAVED llama2 test 784 800 seconds 13.94
+8297.0s 758 SAVED llama2 test 800 816 seconds 13.85
+8310.9s 759 SAVED llama2 test 816 832 seconds 13.9
+8324.8s 760 SAVED llama2 test 832 848 seconds 13.96
+8338.7s 761 SAVED llama2 test 848 864 seconds 13.86
+8352.6s 762 SAVED llama2 test 864 880 seconds 13.87
+8366.5s 763 SAVED llama2 test 880 896 seconds 13.93
+8380.5s 764 SAVED llama2 test 896 912 seconds 13.9
+8394.3s 765 SAVED llama2 test 912 928 seconds 13.85
+8408.2s 766 SAVED llama2 test 928 944 seconds 13.92
+8422.1s 767 SAVED llama2 test 944 960 seconds 13.91
+8436.0s 768 SAVED llama2 test 960 976 seconds 13.9
+8449.9s 769 SAVED llama2 test 976 992 seconds 13.92
+8463.8s 770 SAVED llama2 test 992 1008 seconds 13.87
+8477.6s 771 SAVED llama2 test 1008 1024 seconds 13.79
+8491.5s 772 SAVED llama2 test 1024 1040 seconds 13.87
+8505.4s 773 SAVED llama2 test 1040 1056 seconds 13.89
+8519.2s 774 SAVED llama2 test 1056 1072 seconds 13.86
+8533.1s 775 SAVED llama2 test 1072 1088 seconds 13.86
+8546.9s 776 SAVED llama2 test 1088 1104 seconds 13.83
+8560.8s 777 SAVED llama2 test 1104 1120 seconds 13.86
+8574.7s 778 SAVED llama2 test 1120 1136 seconds 13.93
+8588.6s 779 SAVED llama2 test 1136 1152 seconds 13.86
+8602.5s 780 SAVED llama2 test 1152 1168 seconds 13.87
+8616.3s 781 SAVED llama2 test 1168 1184 seconds 13.83
+8630.2s 782 SAVED llama2 test 1184 1200 seconds 13.85
+8644.0s 783 SAVED llama2 test 1200 1216 seconds 13.89
+8658.0s 784 SAVED llama2 test 1216 1232 seconds 13.92
+8671.9s 785 SAVED llama2 test 1232 1248 seconds 13.89
+8685.7s 786 SAVED llama2 test 1248 1264 seconds 13.84
+8699.5s 787 SAVED llama2 test 1264 1280 seconds 13.82
+8713.4s 788 SAVED llama2 test 1280 1296 seconds 13.84
+8727.2s 789 SAVED llama2 test 1296 1312 seconds 13.87
+8741.1s 790 SAVED llama2 test 1312 1328 seconds 13.86
+8755.0s 791 SAVED llama2 test 1328 1344 seconds 13.82
+8768.8s 792 SAVED llama2 test 1344 1360 seconds 13.9
+8782.8s 793 SAVED llama2 test 1360 1376 seconds 13.96
+8796.6s 794 SAVED llama2 test 1376 1392 seconds 13.8
+8810.5s 795 SAVED llama2 test 1392 1408 seconds 13.9
+8824.5s 796 SAVED llama2 test 1408 1424 seconds 13.94
+8838.5s 797 SAVED llama2 test 1424 1440 seconds 13.99
+8852.4s 798 SAVED llama2 test 1440 1456 seconds 13.96
+8866.3s 799 SAVED llama2 test 1456 1472 seconds 13.88
+8880.2s 800 SAVED llama2 test 1472 1488 seconds 13.89
+8894.1s 801 SAVED llama2 test 1488 1504 seconds 13.87
+8908.1s 802 SAVED llama2 test 1504 1520 seconds 14.01
+8922.0s 803 SAVED llama2 test 1520 1536 seconds 13.91
+8935.9s 804 SAVED llama2 test 1536 1552 seconds 13.9
+8949.8s 805 SAVED llama2 test 1552 1568 seconds 13.87
+8963.7s 806 SAVED llama2 test 1568 1584 seconds 13.9
+8977.6s 807 SAVED llama2 test 1584 1600 seconds 13.87
+8991.5s 808 SAVED llama2 test 1600 1616 seconds 13.98
+9005.6s 809 SAVED llama2 test 1616 1632 seconds 14.01
+9019.5s 810 SAVED llama2 test 1632 1648 seconds 13.96
+9033.5s 811 SAVED llama2 test 1648 1664 seconds 13.95
+9047.4s 812 SAVED llama2 test 1664 1680 seconds 13.88
+9061.2s 813 SAVED llama2 test 1680 1696 seconds 13.87
+9075.1s 814 SAVED llama2 test 1696 1712 seconds 13.86
+9089.0s 815 SAVED llama2 test 1712 1728 seconds 13.92
+9102.9s 816 SAVED llama2 test 1728 1744 seconds 13.85
+9116.8s 817 SAVED llama2 test 1744 1760 seconds 13.89
+9130.7s 818 SAVED llama2 test 1760 1776 seconds 13.91
+9144.5s 819 SAVED llama2 test 1776 1792 seconds 13.86
+9158.4s 820 SAVED llama2 test 1792 1808 seconds 13.83
+9172.3s 821 SAVED llama2 test 1808 1824 seconds 13.86
+9186.0s 822 SAVED llama2 test 1824 1840 seconds 13.81
+9199.8s 823 SAVED llama2 test 1840 1856 seconds 13.8
+9213.7s 824 SAVED llama2 test 1856 1872 seconds 13.81
+9227.5s 825 SAVED llama2 test 1872 1888 seconds 13.84
+9241.3s 826 SAVED llama2 test 1888 1904 seconds 13.81
+9255.2s 827 SAVED llama2 test 1904 1920 seconds 13.9
+9269.3s 828 SAVED llama2 test 1920 1936 seconds 14.11
+9283.4s 829 SAVED llama2 test 1936 1952 seconds 14.1
+9297.4s 830 SAVED llama2 test 1952 1968 seconds 13.97
+9311.3s 831 SAVED llama2 test 1968 1984 seconds 13.89
+9325.2s 832 SAVED llama2 test 1984 2000 seconds 13.93
+9339.3s 833 SAVED llama2 test 2000 2016 seconds 14.01
+9353.3s 834 SAVED llama2 test 2016 2032 seconds 14.0
+9367.3s 835 SAVED llama2 test 2032 2048 seconds 14.06
+9381.3s 836 SAVED llama2 test 2048 2064 seconds 13.98
+9395.3s 837 SAVED llama2 test 2064 2080 seconds 13.95
+9409.2s 838 SAVED llama2 test 2080 2096 seconds 13.94
+9423.3s 839 SAVED llama2 test 2096 2112 seconds 14.05
+9437.2s 840 SAVED llama2 test 2112 2128 seconds 13.98
+9451.3s 841 SAVED llama2 test 2128 2144 seconds 14.01
+9465.2s 842 SAVED llama2 test 2144 2160 seconds 13.91
+9479.2s 843 SAVED llama2 test 2160 2176 seconds 13.98
+9493.1s 844 SAVED llama2 test 2176 2192 seconds 13.99
+9507.2s 845 SAVED llama2 test 2192 2208 seconds 14.04
+9521.1s 846 SAVED llama2 test 2208 2224 seconds 13.94
+9535.1s 847 SAVED llama2 test 2224 2240 seconds 13.93
+9549.1s 848 SAVED llama2 test 2240 2256 seconds 14.05
+9563.2s 849 SAVED llama2 test 2256 2272 seconds 14.05
+9577.1s 850 SAVED llama2 test 2272 2288 seconds 13.96
+9591.1s 851 SAVED llama2 test 2288 2304 seconds 13.94
+9605.1s 852 SAVED llama2 test 2304 2320 seconds 14.0
+9619.1s 853 SAVED llama2 test 2320 2336 seconds 13.99
+9633.0s 854 SAVED llama2 test 2336 2352 seconds 13.93
+9647.0s 855 SAVED llama2 test 2352 2368 seconds 13.98
+9661.0s 856 SAVED llama2 test 2368 2384 seconds 14.0
+9675.0s 857 SAVED llama2 test 2384 2400 seconds 14.02
+9689.1s 858 SAVED llama2 test 2400 2416 seconds 14.04
+9703.0s 859 SAVED llama2 test 2416 2432 seconds 13.98
+9717.0s 860 SAVED llama2 test 2432 2448 seconds 13.89
+9730.8s 861 SAVED llama2 test 2448 2464 seconds 13.87
+9744.8s 862 SAVED llama2 test 2464 2480 seconds 13.96
+9758.7s 863 SAVED llama2 test 2480 2496 seconds 13.95
+9772.7s 864 SAVED llama2 test 2496 2512 seconds 13.94
+9786.5s 865 SAVED llama2 test 2512 2528 seconds 13.88
+9800.4s 866 SAVED llama2 test 2528 2544 seconds 13.85
+9814.2s 867 SAVED llama2 test 2544 2560 seconds 13.82
+9821.1s 868 SAVED llama2 test 2560 2568 seconds 6.93
+9821.9s 869 COMPLETE llama2 test (2568, 5, 4096)
+9822.0s 870 Wrapper written: /kaggle/working/LLMEmbed-ACL2024/kaggle_runs/train_strategy15_seeded.py
+9822.0s 871 DO_TRAIN: True
+9823.1s 872 OK llama2 train torch.Size([6532, 5, 4096]) torch.float16
+9823.1s 873 OK bert train torch.Size([6532, 1024]) torch.float32
+9823.4s 874 OK roberta train torch.Size([6532, 1024]) torch.float32
+9823.5s 875 OK llama2 test torch.Size([2568, 5, 4096]) torch.float16
+9823.5s 876 OK bert test torch.Size([2568, 1024]) torch.float32
+9823.5s 877 OK roberta test torch.Size([2568, 1024]) torch.float32
+9823.5s 878 START r52_e50_s0.2_seed42
+9826.2s 879 RUN r52_e50_s0.2_seed42 COMMIT 996c2c9d8425d4be7953c2c0257de0217a2edac7
+9829.9s 880 training ...
+9829.9s 881 --------------------------- epoch 0 ---------------------------
+9829.9s 882 
+9831.0s 883 0%|          | 0/7 [00:00<?, ?it/s]
+9831.0s 884 14%|█▍        | 1/7 [00:01<00:06,  1.14s/it]
+9831.3s 885 43%|████▎     | 3/7 [00:01<00:01,  2.91it/s]
+9831.3s 886 86%|████████▌ | 6/7 [00:01<00:00,  6.15it/s]
+9831.3s 887 100%|██████████| 7/7 [00:01<00:00,  4.74it/s]
+9831.3s 888 loss: 3.8710
+9831.3s 889 acc: 0.3071
+9831.3s 890 micro_f1: 0.3071
+9831.3s 891 macro_f1: 0.0216
+9831.3s 892 --------------------------- epoch 1 ---------------------------
+9831.3s 893 
+9831.7s 894 0%|          | 0/7 [00:00<?, ?it/s]
+9831.7s 895 14%|█▍        | 1/7 [00:00<00:02,  2.81it/s]
+9832.0s 896 57%|█████▋    | 4/7 [00:00<00:00,  9.46it/s]
+9832.0s 897 100%|██████████| 7/7 [00:00<00:00, 14.12it/s]
+9832.0s 898 100%|██████████| 7/7 [00:00<00:00, 10.57it/s]
+9832.0s 899 loss: 3.5840
+9832.0s 900 acc: 0.4654
+9832.0s 901 micro_f1: 0.4654
+9832.0s 902 macro_f1: 0.0268
+9832.0s 903 --------------------------- epoch 2 ---------------------------
+9832.0s 904 
+9832.4s 905 0%|          | 0/7 [00:00<?, ?it/s]
+9832.4s 906 14%|█▍        | 1/7 [00:00<00:02,  2.74it/s]
+9832.7s 907 57%|█████▋    | 4/7 [00:00<00:00,  9.31it/s]
+9832.7s 908 100%|██████████| 7/7 [00:00<00:00, 14.11it/s]
+9832.7s 909 100%|██████████| 7/7 [00:00<00:00, 10.51it/s]
+9832.7s 910 loss: 3.4750
+9832.7s 911 acc: 0.5144
+9832.7s 912 micro_f1: 0.5144
+9832.7s 913 macro_f1: 0.0274
+9832.7s 914 --------------------------- epoch 3 ---------------------------
+9832.7s 915 
+9833.1s 916 0%|          | 0/7 [00:00<?, ?it/s]
+9833.1s 917 14%|█▍        | 1/7 [00:00<00:02,  2.57it/s]
+9833.3s 918 57%|█████▋    | 4/7 [00:00<00:00,  9.08it/s]
+9833.3s 919 100%|██████████| 7/7 [00:00<00:00, 13.80it/s]
+9833.3s 920 100%|██████████| 7/7 [00:00<00:00, 10.25it/s]
+9833.3s 921 loss: 3.4368
+9833.3s 922 acc: 0.5523
+9833.3s 923 micro_f1: 0.5523
+9833.3s 924 macro_f1: 0.0314
+9833.3s 925 --------------------------- epoch 4 ---------------------------
+9833.3s 926 
+9833.8s 927 0%|          | 0/7 [00:00<?, ?it/s]
+9833.8s 928 14%|█▍        | 1/7 [00:00<00:02,  2.57it/s]
+9834.0s 929 57%|█████▋    | 4/7 [00:00<00:00,  8.86it/s]
+9834.0s 930 100%|██████████| 7/7 [00:00<00:00, 13.63it/s]
+9834.0s 931 100%|██████████| 7/7 [00:00<00:00, 10.13it/s]
+9834.0s 932 loss: 3.4193
+9834.0s 933 acc: 0.5681
+9834.0s 934 micro_f1: 0.5681
+9834.0s 935 macro_f1: 0.0331
+9834.0s 936 --------------------------- epoch 5 ---------------------------
+9834.0s 937 
+9834.5s 938 0%|          | 0/7 [00:00<?, ?it/s]
+9834.5s 939 14%|█▍        | 1/7 [00:00<00:02,  2.49it/s]
+9834.7s 940 57%|█████▋    | 4/7 [00:00<00:00,  8.84it/s]
+9834.7s 941 100%|██████████| 7/7 [00:00<00:00, 13.52it/s]
+9834.7s 942 100%|██████████| 7/7 [00:00<00:00, 10.01it/s]
+9834.7s 943 loss: 3.3964
+9834.7s 944 acc: 0.5913
+9834.7s 945 micro_f1: 0.5913
+9834.7s 946 macro_f1: 0.0337
+9834.7s 947 --------------------------- epoch 6 ---------------------------
+9834.7s 948 
+9835.2s 949 0%|          | 0/7 [00:00<?, ?it/s]
+9835.2s 950 14%|█▍        | 1/7 [00:00<00:02,  2.63it/s]
+9835.4s 951 57%|█████▋    | 4/7 [00:00<00:00,  9.10it/s]
+9835.4s 952 100%|██████████| 7/7 [00:00<00:00, 13.84it/s]
+9835.4s 953 100%|██████████| 7/7 [00:00<00:00, 10.27it/s]
+9835.4s 954 loss: 3.3785
+9835.4s 955 acc: 0.6097
+9835.4s 956 micro_f1: 0.6097
+9835.4s 957 macro_f1: 0.0360
+9835.4s 958 --------------------------- epoch 7 ---------------------------
+9835.4s 959 
+9835.8s 960 0%|          | 0/7 [00:00<?, ?it/s]
+9835.8s 961 14%|█▍        | 1/7 [00:00<00:02,  2.69it/s]
+9836.1s 962 57%|█████▋    | 4/7 [00:00<00:00,  9.26it/s]
+9836.1s 963 100%|██████████| 7/7 [00:00<00:00, 13.95it/s]
+9836.1s 964 100%|██████████| 7/7 [00:00<00:00, 10.44it/s]
+9836.1s 965 loss: 3.3672
+9836.1s 966 acc: 0.6212
+9836.1s 967 micro_f1: 0.6212
+9836.1s 968 macro_f1: 0.0365
+9836.1s 969 --------------------------- epoch 8 ---------------------------
+9836.1s 970 
+9836.5s 971 0%|          | 0/7 [00:00<?, ?it/s]
+9836.5s 972 14%|█▍        | 1/7 [00:00<00:02,  2.61it/s]
+9836.8s 973 57%|█████▋    | 4/7 [00:00<00:00,  9.13it/s]
+9836.8s 974 100%|██████████| 7/7 [00:00<00:00, 13.83it/s]
+9836.8s 975 100%|██████████| 7/7 [00:00<00:00, 10.29it/s]
+9836.8s 976 loss: 3.3564
+9836.8s 977 acc: 0.6298
+9836.8s 978 micro_f1: 0.6298
+9836.8s 979 macro_f1: 0.0364
+9836.8s 980 --------------------------- epoch 9 ---------------------------
+9836.8s 981 
+9837.2s 982 0%|          | 0/7 [00:00<?, ?it/s]
+9837.2s 983 14%|█▍        | 1/7 [00:00<00:02,  2.60it/s]
+9837.5s 984 57%|█████▋    | 4/7 [00:00<00:00,  9.11it/s]
+9837.5s 985 100%|██████████| 7/7 [00:00<00:00, 13.93it/s]
+9837.5s 986 100%|██████████| 7/7 [00:00<00:00, 10.29it/s]
+9837.5s 987 loss: 3.3471
+9837.5s 988 acc: 0.6396
+9837.5s 989 micro_f1: 0.6396
+9837.5s 990 macro_f1: 0.0379
+9837.5s 991 --------------------------- epoch 10 ---------------------------
+9837.5s 992 
+9837.8s 993 0%|          | 0/7 [00:00<?, ?it/s]
+9837.8s 994 14%|█▍        | 1/7 [00:00<00:02,  2.84it/s]
+9838.1s 995 57%|█████▋    | 4/7 [00:00<00:00,  9.60it/s]
+9838.1s 996 100%|██████████| 7/7 [00:00<00:00, 14.41it/s]
+9838.1s 997 100%|██████████| 7/7 [00:00<00:00, 10.81it/s]
+9838.1s 998 loss: 3.3296
+9838.1s 999 acc: 0.6585
+9838.1s 1000 micro_f1: 0.6585
+9838.1s 1001 macro_f1: 0.0381
+9838.1s 1002 --------------------------- epoch 11 ---------------------------
+9838.1s 1003 
+9838.5s 1004 0%|          | 0/7 [00:00<?, ?it/s]
+9838.5s 1005 14%|█▍        | 1/7 [00:00<00:02,  2.70it/s]
+9838.8s 1006 57%|█████▋    | 4/7 [00:00<00:00,  9.29it/s]
+9838.8s 1007 100%|██████████| 7/7 [00:00<00:00, 13.96it/s]
+9838.8s 1008 100%|██████████| 7/7 [00:00<00:00, 10.41it/s]
+9838.8s 1009 loss: 3.3254
+9838.8s 1010 acc: 0.6630
+9838.8s 1011 micro_f1: 0.6630
+9838.8s 1012 macro_f1: 0.0391
+9838.8s 1013 --------------------------- epoch 12 ---------------------------
+9838.8s 1014 
+9839.2s 1015 0%|          | 0/7 [00:00<?, ?it/s]
+9839.2s 1016 14%|█▍        | 1/7 [00:00<00:02,  2.37it/s]
+9839.5s 1017 57%|█████▋    | 4/7 [00:00<00:00,  8.57it/s]
+9839.5s 1018 100%|██████████| 7/7 [00:00<00:00, 13.29it/s]
+9839.5s 1019 100%|██████████| 7/7 [00:00<00:00,  9.75it/s]
+9839.5s 1020 loss: 3.3226
+9839.5s 1021 acc: 0.6645
+9839.5s 1022 micro_f1: 0.6645
+9839.5s 1023 macro_f1: 0.0395
+9839.5s 1024 --------------------------- epoch 13 ---------------------------
+9839.5s 1025 
+9839.9s 1026 0%|          | 0/7 [00:00<?, ?it/s]
+9839.9s 1027 14%|█▍        | 1/7 [00:00<00:02,  2.54it/s]
+9840.2s 1028 57%|█████▋    | 4/7 [00:00<00:00,  8.97it/s]
+9840.2s 1029 100%|██████████| 7/7 [00:00<00:00, 13.67it/s]
+9840.2s 1030 100%|██████████| 7/7 [00:00<00:00, 10.13it/s]
+9840.2s 1031 loss: 3.3201
+9840.2s 1032 acc: 0.6663
+9840.2s 1033 micro_f1: 0.6663
+9840.2s 1034 macro_f1: 0.0396
+9840.2s 1035 --------------------------- epoch 14 ---------------------------
+9840.2s 1036 
+9840.6s 1037 0%|          | 0/7 [00:00<?, ?it/s]
+9840.6s 1038 14%|█▍        | 1/7 [00:00<00:02,  2.90it/s]
+9840.8s 1039 57%|█████▋    | 4/7 [00:00<00:00,  9.69it/s]
+9840.8s 1040 100%|██████████| 7/7 [00:00<00:00, 14.47it/s]
+9840.8s 1041 100%|██████████| 7/7 [00:00<00:00, 10.85it/s]
+9840.8s 1042 loss: 3.3174
+9840.8s 1043 acc: 0.6693
+9840.8s 1044 micro_f1: 0.6693
+9840.8s 1045 macro_f1: 0.0394
+9840.8s 1046 --------------------------- epoch 15 ---------------------------
+9840.8s 1047 
+9841.3s 1048 0%|          | 0/7 [00:00<?, ?it/s]
+9841.3s 1049 14%|█▍        | 1/7 [00:00<00:02,  2.55it/s]
+9841.5s 1050 57%|█████▋    | 4/7 [00:00<00:00,  9.02it/s]
+9841.5s 1051 100%|██████████| 7/7 [00:00<00:00, 13.68it/s]
+9841.5s 1052 100%|██████████| 7/7 [00:00<00:00, 10.15it/s]
+9841.5s 1053 loss: 3.3166
+9841.5s 1054 acc: 0.6690
+9841.5s 1055 micro_f1: 0.6690
+9841.5s 1056 macro_f1: 0.0388
+9841.5s 1057 --------------------------- epoch 16 ---------------------------
+9841.5s 1058 
+9842.0s 1059 0%|          | 0/7 [00:00<?, ?it/s]
+9842.0s 1060 14%|█▍        | 1/7 [00:00<00:02,  2.49it/s]
+9842.2s 1061 57%|█████▋    | 4/7 [00:00<00:00,  8.84it/s]
+9842.2s 1062 100%|██████████| 7/7 [00:00<00:00, 13.56it/s]
+9842.2s 1063 100%|██████████| 7/7 [00:00<00:00, 10.00it/s]
+9842.2s 1064 loss: 3.3172
+9842.2s 1065 acc: 0.6687
+9842.2s 1066 micro_f1: 0.6687
+9842.2s 1067 macro_f1: 0.0398
+9842.2s 1068 --------------------------- epoch 17 ---------------------------
+9842.2s 1069 
+9842.6s 1070 0%|          | 0/7 [00:00<?, ?it/s]
+9842.6s 1071 14%|█▍        | 1/7 [00:00<00:02,  2.66it/s]
+9842.9s 1072 57%|█████▋    | 4/7 [00:00<00:00,  9.28it/s]
+9842.9s 1073 100%|██████████| 7/7 [00:00<00:00, 13.87it/s]
+9842.9s 1074 100%|██████████| 7/7 [00:00<00:00, 10.23it/s]
+9842.9s 1075 loss: 3.3190
+9842.9s 1076 acc: 0.6658
+9842.9s 1077 micro_f1: 0.6658
+9842.9s 1078 macro_f1: 0.0393
+9842.9s 1079 --------------------------- epoch 18 ---------------------------
+9842.9s 1080 
+9843.3s 1081 0%|          | 0/7 [00:00<?, ?it/s]
+9843.3s 1082 14%|█▍        | 1/7 [00:00<00:02,  2.89it/s]
+9843.6s 1083 57%|█████▋    | 4/7 [00:00<00:00,  9.64it/s]
+9843.6s 1084 100%|██████████| 7/7 [00:00<00:00, 14.47it/s]
+9843.6s 1085 100%|██████████| 7/7 [00:00<00:00, 10.85it/s]
+9843.6s 1086 loss: 3.3158
+9843.6s 1087 acc: 0.6696
+9843.6s 1088 micro_f1: 0.6696
+9843.6s 1089 macro_f1: 0.0406
+9843.6s 1090 --------------------------- epoch 19 ---------------------------
+9843.6s 1091 
+9844.0s 1092 0%|          | 0/7 [00:00<?, ?it/s]
+9844.0s 1093 14%|█▍        | 1/7 [00:00<00:02,  2.82it/s]
+9844.2s 1094 57%|█████▋    | 4/7 [00:00<00:00,  9.56it/s]
+9844.2s 1095 100%|██████████| 7/7 [00:00<00:00, 14.15it/s]
+9844.2s 1096 100%|██████████| 7/7 [00:00<00:00, 10.65it/s]
+9844.2s 1097 loss: 3.3141
+9844.2s 1098 acc: 0.6710
+9844.2s 1099 micro_f1: 0.6710
+9844.2s 1100 macro_f1: 0.0402
+9844.2s 1101 --------------------------- epoch 20 ---------------------------
+9844.2s 1102 
+9844.6s 1103 0%|          | 0/7 [00:00<?, ?it/s]
+9844.6s 1104 14%|█▍        | 1/7 [00:00<00:02,  2.58it/s]
+9844.9s 1105 57%|█████▋    | 4/7 [00:00<00:00,  9.14it/s]
+9844.9s 1106 100%|██████████| 7/7 [00:00<00:00, 13.68it/s]
+9844.9s 1107 100%|██████████| 7/7 [00:00<00:00, 10.18it/s]
+9844.9s 1108 loss: 3.3137
+9844.9s 1109 acc: 0.6713
+9844.9s 1110 micro_f1: 0.6713
+9844.9s 1111 macro_f1: 0.0395
+9844.9s 1112 --------------------------- epoch 21 ---------------------------
+9844.9s 1113 
+9845.3s 1114 0%|          | 0/7 [00:00<?, ?it/s]
+9845.3s 1115 14%|█▍        | 1/7 [00:00<00:02,  2.60it/s]
+9845.6s 1116 57%|█████▋    | 4/7 [00:00<00:00,  9.12it/s]
+9845.6s 1117 100%|██████████| 7/7 [00:00<00:00, 13.71it/s]
+9845.6s 1118 100%|██████████| 7/7 [00:00<00:00, 10.24it/s]
+9845.6s 1119 loss: 3.3115
+9845.6s 1120 acc: 0.6739
+9845.6s 1121 micro_f1: 0.6739
+9845.6s 1122 macro_f1: 0.0394
+9845.6s 1123 --------------------------- epoch 22 ---------------------------
+9845.6s 1124 
+9846.0s 1125 0%|          | 0/7 [00:00<?, ?it/s]
+9846.0s 1126 14%|█▍        | 1/7 [00:00<00:02,  2.75it/s]
+9846.3s 1127 57%|█████▋    | 4/7 [00:00<00:00,  9.43it/s]
+9846.3s 1128 100%|██████████| 7/7 [00:00<00:00, 14.01it/s]
+9846.3s 1129 100%|██████████| 7/7 [00:00<00:00, 10.55it/s]
+9846.3s 1130 loss: 3.3098
+9846.3s 1131 acc: 0.6756
+9846.3s 1132 micro_f1: 0.6756
+9846.3s 1133 macro_f1: 0.0394
+9846.3s 1134 --------------------------- epoch 23 ---------------------------
+9846.3s 1135 
+9846.6s 1136 0%|          | 0/7 [00:00<?, ?it/s]
+9846.6s 1137 14%|█▍        | 1/7 [00:00<00:01,  3.07it/s]
+9846.9s 1138 57%|█████▋    | 4/7 [00:00<00:00, 10.03it/s]
+9846.9s 1139 100%|██████████| 7/7 [00:00<00:00, 14.62it/s]
+9846.9s 1140 100%|██████████| 7/7 [00:00<00:00, 11.14it/s]
+9846.9s 1141 loss: 3.3143
+9846.9s 1142 acc: 0.6704
+9846.9s 1143 micro_f1: 0.6704
+9846.9s 1144 macro_f1: 0.0388
+9846.9s 1145 --------------------------- epoch 24 ---------------------------
+9846.9s 1146 
+9847.3s 1147 0%|          | 0/7 [00:00<?, ?it/s]
+9847.3s 1148 14%|█▍        | 1/7 [00:00<00:02,  2.92it/s]
+9847.5s 1149 57%|█████▋    | 4/7 [00:00<00:00,  9.82it/s]
+9847.5s 1150 100%|██████████| 7/7 [00:00<00:00, 14.52it/s]
+9847.5s 1151 100%|██████████| 7/7 [00:00<00:00, 10.93it/s]
+9847.5s 1152 loss: 3.3113
+9847.5s 1153 acc: 0.6731
+9847.5s 1154 micro_f1: 0.6731
+9847.5s 1155 macro_f1: 0.0407
+9847.5s 1156 --------------------------- epoch 25 ---------------------------
+9847.5s 1157 
+9847.9s 1158 0%|          | 0/7 [00:00<?, ?it/s]
+9847.9s 1159 14%|█▍        | 1/7 [00:00<00:02,  2.81it/s]
+9848.2s 1160 57%|█████▋    | 4/7 [00:00<00:00,  9.64it/s]
+9848.2s 1161 100%|██████████| 7/7 [00:00<00:00, 14.22it/s]
+9848.2s 1162 100%|██████████| 7/7 [00:00<00:00, 10.72it/s]
+9848.2s 1163 loss: 3.3128
+9848.2s 1164 acc: 0.6720
+9848.2s 1165 micro_f1: 0.6720
+9848.2s 1166 macro_f1: 0.0401
+9848.2s 1167 --------------------------- epoch 26 ---------------------------
+9848.2s 1168 
+9848.5s 1169 0%|          | 0/7 [00:00<?, ?it/s]
+9848.5s 1170 14%|█▍        | 1/7 [00:00<00:01,  3.11it/s]
+9848.8s 1171 57%|█████▋    | 4/7 [00:00<00:00, 10.06it/s]
+9848.8s 1172 100%|██████████| 7/7 [00:00<00:00, 14.69it/s]
+9848.8s 1173 100%|██████████| 7/7 [00:00<00:00, 11.19it/s]
+9848.8s 1174 loss: 3.3142
+9848.8s 1175 acc: 0.6702
+9848.8s 1176 micro_f1: 0.6702
+9848.8s 1177 macro_f1: 0.0411
+9848.8s 1178 --------------------------- epoch 27 ---------------------------
+9848.8s 1179 
+9849.2s 1180 0%|          | 0/7 [00:00<?, ?it/s]
+9849.2s 1181 14%|█▍        | 1/7 [00:00<00:02,  2.65it/s]
+9849.5s 1182 57%|█████▋    | 4/7 [00:00<00:00,  9.19it/s]
+9849.5s 1183 100%|██████████| 7/7 [00:00<00:00, 13.84it/s]
+9849.5s 1184 100%|██████████| 7/7 [00:00<00:00, 10.35it/s]
+9849.5s 1185 loss: 3.3118
+9849.5s 1186 acc: 0.6724
+9849.5s 1187 micro_f1: 0.6724
+9849.5s 1188 macro_f1: 0.0396
+9849.5s 1189 --------------------------- epoch 28 ---------------------------
+9849.5s 1190 
+9849.8s 1191 0%|          | 0/7 [00:00<?, ?it/s]
+9849.8s 1192 14%|█▍        | 1/7 [00:00<00:01,  3.37it/s]
+9850.1s 1193 43%|████▎     | 3/7 [00:00<00:00,  8.60it/s]
+9850.1s 1194 86%|████████▌ | 6/7 [00:00<00:00, 13.43it/s]
+9850.1s 1195 100%|██████████| 7/7 [00:00<00:00, 11.40it/s]
+9850.1s 1196 loss: 3.3153
+9850.1s 1197 acc: 0.6690
+9850.1s 1198 micro_f1: 0.6690
+9850.1s 1199 macro_f1: 0.0386
+9850.1s 1200 --------------------------- epoch 29 ---------------------------
+9850.1s 1201 
+9850.5s 1202 0%|          | 0/7 [00:00<?, ?it/s]
+9850.5s 1203 14%|█▍        | 1/7 [00:00<00:02,  2.81it/s]
+9850.8s 1204 57%|█████▋    | 4/7 [00:00<00:00,  9.50it/s]
+9850.8s 1205 100%|██████████| 7/7 [00:00<00:00, 14.14it/s]
+9850.8s 1206 100%|██████████| 7/7 [00:00<00:00, 10.62it/s]
+9850.8s 1207 loss: 3.3170
+9850.8s 1208 acc: 0.6676
+9850.8s 1209 micro_f1: 0.6676
+9850.8s 1210 macro_f1: 0.0398
+9850.8s 1211 --------------------------- epoch 30 ---------------------------
+9850.8s 1212 
+9851.1s 1213 0%|          | 0/7 [00:00<?, ?it/s]
+9851.1s 1214 14%|█▍        | 1/7 [00:00<00:01,  3.00it/s]
+9851.4s 1215 57%|█████▋    | 4/7 [00:00<00:00,  9.81it/s]
+9851.4s 1216 100%|██████████| 7/7 [00:00<00:00, 14.47it/s]
+9851.4s 1217 100%|██████████| 7/7 [00:00<00:00, 10.97it/s]
+9851.4s 1218 loss: 3.3114
+9851.4s 1219 acc: 0.6731
+9851.4s 1220 micro_f1: 0.6731
+9851.4s 1221 macro_f1: 0.0402
+9851.4s 1222 --------------------------- epoch 31 ---------------------------
+9851.4s 1223 
+9851.8s 1224 0%|          | 0/7 [00:00<?, ?it/s]
+9851.8s 1225 14%|█▍        | 1/7 [00:00<00:02,  2.98it/s]
+9852.0s 1226 57%|█████▋    | 4/7 [00:00<00:00,  9.82it/s]
+9852.0s 1227 100%|██████████| 7/7 [00:00<00:00, 14.36it/s]
+9852.0s 1228 100%|██████████| 7/7 [00:00<00:00, 10.90it/s]
+9852.0s 1229 loss: 3.3098
+9852.0s 1230 acc: 0.6742
+9852.0s 1231 micro_f1: 0.6742
+9852.0s 1232 macro_f1: 0.0391
+9852.0s 1233 --------------------------- epoch 32 ---------------------------
+9852.0s 1234 
+9852.5s 1235 0%|          | 0/7 [00:00<?, ?it/s]
+9852.5s 1236 14%|█▍        | 1/7 [00:00<00:02,  2.92it/s]
+9852.7s 1237 57%|█████▋    | 4/7 [00:00<00:00,  9.57it/s]
+9852.7s 1238 100%|██████████| 7/7 [00:00<00:00, 14.04it/s]
+9852.7s 1239 100%|██████████| 7/7 [00:00<00:00, 10.57it/s]
+9852.7s 1240 loss: 3.3091
+9852.7s 1241 acc: 0.6750
+9852.7s 1242 micro_f1: 0.6750
+9852.7s 1243 macro_f1: 0.0396
+9852.7s 1244 --------------------------- epoch 33 ---------------------------
+9852.7s 1245 
+9853.1s 1246 0%|          | 0/7 [00:00<?, ?it/s]
+9853.1s 1247 14%|█▍        | 1/7 [00:00<00:02,  2.56it/s]
+9853.4s 1248 57%|█████▋    | 4/7 [00:00<00:00,  8.96it/s]
+9853.4s 1249 100%|██████████| 7/7 [00:00<00:00, 13.47it/s]
+9853.4s 1250 100%|██████████| 7/7 [00:00<00:00, 10.01it/s]
+9853.4s 1251 loss: 3.3128
+9853.4s 1252 acc: 0.6715
+9853.4s 1253 micro_f1: 0.6715
+9853.4s 1254 macro_f1: 0.0425
+9853.4s 1255 --------------------------- epoch 34 ---------------------------
+9853.4s 1256 
+9853.8s 1257 0%|          | 0/7 [00:00<?, ?it/s]
+9853.8s 1258 14%|█▍        | 1/7 [00:00<00:01,  3.11it/s]
+9854.0s 1259 57%|█████▋    | 4/7 [00:00<00:00, 10.00it/s]
+9854.0s 1260 100%|██████████| 7/7 [00:00<00:00, 14.65it/s]
+9854.0s 1261 100%|██████████| 7/7 [00:00<00:00, 11.14it/s]
+9854.0s 1262 loss: 3.3022
+9854.0s 1263 acc: 0.6864
+9854.0s 1264 micro_f1: 0.6864
+9854.0s 1265 macro_f1: 0.0484
+9854.0s 1266 --------------------------- epoch 35 ---------------------------
+9854.0s 1267 
+9854.5s 1268 0%|          | 0/7 [00:00<?, ?it/s]
+9854.5s 1269 14%|█▍        | 1/7 [00:00<00:02,  2.65it/s]
+9854.7s 1270 57%|█████▋    | 4/7 [00:00<00:00,  9.15it/s]
+9854.7s 1271 86%|████████▌ | 6/7 [00:00<00:00, 11.95it/s]
+9854.7s 1272 100%|██████████| 7/7 [00:00<00:00, 10.04it/s]
+9854.7s 1273 loss: 3.2965
+9854.7s 1274 acc: 0.6915
+9854.7s 1275 micro_f1: 0.6915
+9854.7s 1276 macro_f1: 0.0501
+9854.7s 1277 --------------------------- epoch 36 ---------------------------
+9854.7s 1278 
+9855.1s 1279 0%|          | 0/7 [00:00<?, ?it/s]
+9855.1s 1280 14%|█▍        | 1/7 [00:00<00:01,  3.01it/s]
+9855.4s 1281 57%|█████▋    | 4/7 [00:00<00:00,  9.85it/s]
+9855.4s 1282 86%|████████▌ | 6/7 [00:00<00:00, 12.62it/s]
+9855.4s 1283 100%|██████████| 7/7 [00:00<00:00, 10.90it/s]
+9855.4s 1284 loss: 3.2883
+9855.4s 1285 acc: 0.6981
+9855.4s 1286 micro_f1: 0.6981
+9855.4s 1287 macro_f1: 0.0522
+9855.4s 1288 --------------------------- epoch 37 ---------------------------
+9855.4s 1289 
+9855.8s 1290 0%|          | 0/7 [00:00<?, ?it/s]
+9855.8s 1291 14%|█▍        | 1/7 [00:00<00:02,  2.68it/s]
+9856.1s 1292 57%|█████▋    | 4/7 [00:00<00:00,  9.11it/s]
+9856.1s 1293 100%|██████████| 7/7 [00:00<00:00, 13.60it/s]
+9856.1s 1294 100%|██████████| 7/7 [00:00<00:00, 10.25it/s]
+9856.1s 1295 loss: 3.2859
+9856.1s 1296 acc: 0.7004
+9856.1s 1297 micro_f1: 0.7004
+9856.1s 1298 macro_f1: 0.0513
+9856.1s 1299 --------------------------- epoch 38 ---------------------------
+9856.1s 1300 
+9856.5s 1301 0%|          | 0/7 [00:00<?, ?it/s]
+9856.5s 1302 14%|█▍        | 1/7 [00:00<00:02,  2.86it/s]
+9856.7s 1303 57%|█████▋    | 4/7 [00:00<00:00,  9.56it/s]
+9856.7s 1304 100%|██████████| 7/7 [00:00<00:00, 14.13it/s]
+9856.7s 1305 100%|██████████| 7/7 [00:00<00:00, 10.69it/s]
+9856.7s 1306 loss: 3.2837
+9856.7s 1307 acc: 0.7010
+9856.7s 1308 micro_f1: 0.7010
+9856.7s 1309 macro_f1: 0.0506
+9856.7s 1310 --------------------------- epoch 39 ---------------------------
+9856.7s 1311 
+9857.1s 1312 0%|          | 0/7 [00:00<?, ?it/s]
+9857.1s 1313 14%|█▍        | 1/7 [00:00<00:01,  3.12it/s]
+9857.4s 1314 57%|█████▋    | 4/7 [00:00<00:00,  9.99it/s]
+9857.4s 1315 100%|██████████| 7/7 [00:00<00:00, 14.55it/s]
+9857.4s 1316 100%|██████████| 7/7 [00:00<00:00, 11.10it/s]
+9857.4s 1317 loss: 3.2782
+9857.4s 1318 acc: 0.7073
+9857.4s 1319 micro_f1: 0.7073
+9857.4s 1320 macro_f1: 0.0514
+9857.4s 1321 --------------------------- epoch 40 ---------------------------
+9857.4s 1322 
+9857.7s 1323 0%|          | 0/7 [00:00<?, ?it/s]
+9857.7s 1324 14%|█▍        | 1/7 [00:00<00:01,  3.02it/s]
+9858.0s 1325 57%|█████▋    | 4/7 [00:00<00:00,  9.84it/s]
+9858.0s 1326 100%|██████████| 7/7 [00:00<00:00, 14.44it/s]
+9858.0s 1327 100%|██████████| 7/7 [00:00<00:00, 10.98it/s]
+9858.0s 1328 loss: 3.2761
+9858.0s 1329 acc: 0.7083
+9858.0s 1330 micro_f1: 0.7083
+9858.0s 1331 macro_f1: 0.0535
+9858.0s 1332 --------------------------- epoch 41 ---------------------------
+9858.0s 1333 
+9858.4s 1334 0%|          | 0/7 [00:00<?, ?it/s]
+9858.4s 1335 14%|█▍        | 1/7 [00:00<00:02,  2.92it/s]
+9858.7s 1336 57%|█████▋    | 4/7 [00:00<00:00,  9.64it/s]
+9858.7s 1337 100%|██████████| 7/7 [00:00<00:00, 14.12it/s]
+9858.7s 1338 100%|██████████| 7/7 [00:00<00:00, 10.69it/s]
+9858.7s 1339 loss: 3.2769
+9858.7s 1340 acc: 0.7079
+9858.7s 1341 micro_f1: 0.7079
+9858.7s 1342 macro_f1: 0.0523
+9858.7s 1343 --------------------------- epoch 42 ---------------------------
+9858.7s 1344 
+9859.0s 1345 0%|          | 0/7 [00:00<?, ?it/s]
+9859.0s 1346 14%|█▍        | 1/7 [00:00<00:02,  2.77it/s]
+9859.3s 1347 57%|█████▋    | 4/7 [00:00<00:00,  9.33it/s]
+9859.3s 1348 100%|██████████| 7/7 [00:00<00:00, 13.86it/s]
+9859.3s 1349 100%|██████████| 7/7 [00:00<00:00, 10.46it/s]
+9859.3s 1350 loss: 3.2717
+9859.3s 1351 acc: 0.7127
+9859.3s 1352 micro_f1: 0.7127
+9859.3s 1353 macro_f1: 0.0530
+9859.3s 1354 --------------------------- epoch 43 ---------------------------
+9859.3s 1355 
+9859.7s 1356 0%|          | 0/7 [00:00<?, ?it/s]
+9859.7s 1357 14%|█▍        | 1/7 [00:00<00:02,  2.64it/s]
+9860.0s 1358 57%|█████▋    | 4/7 [00:00<00:00,  8.99it/s]
+9860.0s 1359 86%|████████▌ | 6/7 [00:00<00:00, 11.76it/s]
+9860.0s 1360 100%|██████████| 7/7 [00:00<00:00, 10.10it/s]
+9860.0s 1361 loss: 3.2719
+9860.0s 1362 acc: 0.7130
+9860.0s 1363 micro_f1: 0.7130
+9860.0s 1364 macro_f1: 0.0518
+9860.0s 1365 --------------------------- epoch 44 ---------------------------
+9860.0s 1366 
+9860.4s 1367 0%|          | 0/7 [00:00<?, ?it/s]
+9860.4s 1368 14%|█▍        | 1/7 [00:00<00:02,  2.68it/s]
+9860.7s 1369 57%|█████▋    | 4/7 [00:00<00:00,  9.28it/s]
+9860.7s 1370 100%|██████████| 7/7 [00:00<00:00, 13.78it/s]
+9860.7s 1371 100%|██████████| 7/7 [00:00<00:00, 10.33it/s]
+9860.7s 1372 loss: 3.2695
+9860.7s 1373 acc: 0.7149
+9860.7s 1374 micro_f1: 0.7149
+9860.7s 1375 macro_f1: 0.0526
+9860.7s 1376 --------------------------- epoch 45 ---------------------------
+9860.7s 1377 
+9861.1s 1378 0%|          | 0/7 [00:00<?, ?it/s]
+9861.1s 1379 14%|█▍        | 1/7 [00:00<00:01,  3.07it/s]
+9861.3s 1380 43%|████▎     | 3/7 [00:00<00:00,  8.18it/s]
+9861.3s 1381 86%|████████▌ | 6/7 [00:00<00:00, 13.00it/s]
+9861.3s 1382 100%|██████████| 7/7 [00:00<00:00, 10.92it/s]
+9861.3s 1383 loss: 3.2756
+9861.3s 1384 acc: 0.7086
+9861.3s 1385 micro_f1: 0.7086
+9861.3s 1386 macro_f1: 0.0516
+9861.3s 1387 --------------------------- epoch 46 ---------------------------
+9861.3s 1388 
+9861.7s 1389 0%|          | 0/7 [00:00<?, ?it/s]
+9861.7s 1390 14%|█▍        | 1/7 [00:00<00:02,  2.87it/s]
+9862.0s 1391 57%|█████▋    | 4/7 [00:00<00:00,  9.50it/s]
+9862.0s 1392 86%|████████▌ | 6/7 [00:00<00:00, 12.27it/s]
+9862.0s 1393 100%|██████████| 7/7 [00:00<00:00, 10.57it/s]
+9862.0s 1394 loss: 3.2689
+9862.0s 1395 acc: 0.7173
+9862.0s 1396 micro_f1: 0.7173
+9862.0s 1397 macro_f1: 0.0583
+9862.0s 1398 --------------------------- epoch 47 ---------------------------
+9862.0s 1399 
+9862.4s 1400 0%|          | 0/7 [00:00<?, ?it/s]
+9862.4s 1401 14%|█▍        | 1/7 [00:00<00:02,  2.83it/s]
+9862.6s 1402 43%|████▎     | 3/7 [00:00<00:00,  7.74it/s]
+9862.6s 1403 86%|████████▌ | 6/7 [00:00<00:00, 12.52it/s]
+9862.6s 1404 100%|██████████| 7/7 [00:00<00:00, 10.47it/s]
+9862.6s 1405 loss: 3.2613
+9862.6s 1406 acc: 0.7272
+9862.6s 1407 micro_f1: 0.7272
+9862.6s 1408 macro_f1: 0.0617
+9862.6s 1409 --------------------------- epoch 48 ---------------------------
+9862.6s 1410 
+9863.1s 1411 0%|          | 0/7 [00:00<?, ?it/s]
+9863.1s 1412 14%|█▍        | 1/7 [00:00<00:02,  2.70it/s]
+9863.3s 1413 57%|█████▋    | 4/7 [00:00<00:00,  9.15it/s]
+9863.3s 1414 86%|████████▌ | 6/7 [00:00<00:00, 11.91it/s]
+9863.3s 1415 100%|██████████| 7/7 [00:00<00:00, 10.07it/s]
+9863.3s 1416 loss: 3.2610
+9863.3s 1417 acc: 0.7267
+9863.3s 1418 micro_f1: 0.7267
+9863.3s 1419 macro_f1: 0.0616
+9863.3s 1420 --------------------------- epoch 49 ---------------------------
+9863.3s 1421 
+9863.8s 1422 0%|          | 0/7 [00:00<?, ?it/s]
+9863.8s 1423 14%|█▍        | 1/7 [00:00<00:02,  2.56it/s]
+9864.0s 1424 57%|█████▋    | 4/7 [00:00<00:00,  8.89it/s]
+9864.0s 1425 86%|████████▌ | 6/7 [00:00<00:00, 11.64it/s]
+9864.0s 1426 100%|██████████| 7/7 [00:00<00:00,  9.93it/s]
+9864.0s 1427 loss: 3.2520
+9864.0s 1428 acc: 0.7372
+9864.0s 1429 micro_f1: 0.7372
+9864.0s 1430 macro_f1: 0.0650
+9864.0s 1431 
+9864.0s 1432 evaluate ...
+9864.0s 1433 
+9864.3s 1434 0%|          | 0/3 [00:00<?, ?it/s]
+9864.3s 1435 33%|███▎      | 1/3 [00:00<00:00,  4.18it/s]
+9864.3s 1436 100%|██████████| 3/3 [00:00<00:00,  9.96it/s]
+9864.3s 1437 avg loss: 3.2301
+9864.3s 1438 acc: 0.7430
+9864.3s 1439 micro_f1: 0.7430
+9864.3s 1440 macro_f1: 0.0504
+9864.7s 1441 TOTAL TRAIN+EVAL RUNTIME: 37.96 s
+9864.7s 1442 CHECKPOINT SAVED: /kaggle/working/LLMEmbed-ACL2024/kaggle_runs/r52_e50_s0.2_seed42/model_checkpoint.pt
+9867.4s 1443 COMPLETE r52_e50_s0.2_seed42
+9867.4s 1444 START r52_e100_s0.2_seed42
+9869.2s 1445 RUN r52_e100_s0.2_seed42 COMMIT 996c2c9d8425d4be7953c2c0257de0217a2edac7
+9871.8s 1446 training ...
+9871.8s 1447 --------------------------- epoch 0 ---------------------------
+9871.8s 1448 
+9872.7s 1449 0%|          | 0/7 [00:00<?, ?it/s]
+9872.7s 1450 14%|█▍        | 1/7 [00:00<00:05,  1.12it/s]
+9872.9s 1451 43%|████▎     | 3/7 [00:01<00:01,  3.61it/s]
+9872.9s 1452 71%|███████▏  | 5/7 [00:01<00:00,  6.05it/s]
+9872.9s 1453 100%|██████████| 7/7 [00:01<00:00,  5.60it/s]
+9872.9s 1454 loss: 3.8710
+9872.9s 1455 acc: 0.3071
+9872.9s 1456 micro_f1: 0.3071
+9872.9s 1457 macro_f1: 0.0216
+9872.9s 1458 --------------------------- epoch 1 ---------------------------
+9872.9s 1459 
+9873.4s 1460 0%|          | 0/7 [00:00<?, ?it/s]
+9873.4s 1461 14%|█▍        | 1/7 [00:00<00:02,  2.73it/s]
+9873.7s 1462 57%|█████▋    | 4/7 [00:00<00:00,  9.17it/s]
+9873.7s 1463 100%|██████████| 7/7 [00:00<00:00, 13.77it/s]
+9873.7s 1464 100%|██████████| 7/7 [00:00<00:00, 10.29it/s]
+9873.7s 1465 loss: 3.5840
+9873.7s 1466 acc: 0.4654
+9873.7s 1467 micro_f1: 0.4654
+9873.7s 1468 macro_f1: 0.0268
+9873.7s 1469 --------------------------- epoch 2 ---------------------------
+9873.7s 1470 
+9874.1s 1471 0%|          | 0/7 [00:00<?, ?it/s]
+9874.1s 1472 14%|█▍        | 1/7 [00:00<00:02,  2.50it/s]
+9874.4s 1473 57%|█████▋    | 4/7 [00:00<00:00,  8.78it/s]
+9874.4s 1474 100%|██████████| 7/7 [00:00<00:00, 13.42it/s]
+9874.4s 1475 100%|██████████| 7/7 [00:00<00:00,  9.93it/s]
+9874.4s 1476 loss: 3.4750
+9874.4s 1477 acc: 0.5144
+9874.4s 1478 micro_f1: 0.5144
+9874.4s 1479 macro_f1: 0.0274
+9874.4s 1480 --------------------------- epoch 3 ---------------------------
+9874.4s 1481 
+9874.7s 1482 0%|          | 0/7 [00:00<?, ?it/s]
+9874.7s 1483 14%|█▍        | 1/7 [00:00<00:01,  3.11it/s]
+9875.0s 1484 43%|████▎     | 3/7 [00:00<00:00,  7.34it/s]
+9875.0s 1485 86%|████████▌ | 6/7 [00:00<00:00, 12.17it/s]
+9875.0s 1486 100%|██████████| 7/7 [00:00<00:00, 10.35it/s]
+9875.0s 1487 loss: 3.4368
+9875.0s 1488 acc: 0.5523
+9875.0s 1489 micro_f1: 0.5523
+9875.0s 1490 macro_f1: 0.0314
+9875.0s 1491 --------------------------- epoch 4 ---------------------------
+9875.0s 1492 
+9875.5s 1493 0%|          | 0/7 [00:00<?, ?it/s]
+9875.5s 1494 14%|█▍        | 1/7 [00:00<00:02,  2.35it/s]
+9875.8s 1495 57%|█████▋    | 4/7 [00:00<00:00,  8.58it/s]
+9875.8s 1496 100%|██████████| 7/7 [00:00<00:00, 13.04it/s]
+9875.8s 1497 100%|██████████| 7/7 [00:00<00:00,  9.62it/s]
+9875.8s 1498 loss: 3.4193
+9875.8s 1499 acc: 0.5681
+9875.8s 1500 micro_f1: 0.5681
+9875.8s 1501 macro_f1: 0.0331
+9875.8s 1502 --------------------------- epoch 5 ---------------------------
+9875.8s 1503 
+9876.2s 1504 0%|          | 0/7 [00:00<?, ?it/s]
+9876.2s 1505 14%|█▍        | 1/7 [00:00<00:01,  3.04it/s]
+9876.4s 1506 43%|████▎     | 3/7 [00:00<00:00,  7.41it/s]
+9876.4s 1507 86%|████████▌ | 6/7 [00:00<00:00, 12.24it/s]
+9876.4s 1508 100%|██████████| 7/7 [00:00<00:00, 10.35it/s]
+9876.4s 1509 loss: 3.3964
+9876.4s 1510 acc: 0.5913
+9876.4s 1511 micro_f1: 0.5913
+9876.4s 1512 macro_f1: 0.0337
+9876.4s 1513 --------------------------- epoch 6 ---------------------------
+9876.4s 1514 
+9876.9s 1515 0%|          | 0/7 [00:00<?, ?it/s]
+9876.9s 1516 14%|█▍        | 1/7 [00:00<00:02,  2.88it/s]
+9877.1s 1517 57%|█████▋    | 4/7 [00:00<00:00,  9.63it/s]
+9877.1s 1518 86%|████████▌ | 6/7 [00:00<00:00, 12.38it/s]
+9877.1s 1519 100%|██████████| 7/7 [00:00<00:00, 10.64it/s]
+9877.1s 1520 loss: 3.3785
+9877.1s 1521 acc: 0.6097
+9877.1s 1522 micro_f1: 0.6097
+9877.1s 1523 macro_f1: 0.0360
+9877.1s 1524 --------------------------- epoch 7 ---------------------------
+9877.1s 1525 
+9877.5s 1526 0%|          | 0/7 [00:00<?, ?it/s]
+9877.5s 1527 14%|█▍        | 1/7 [00:00<00:02,  2.96it/s]
+9877.8s 1528 57%|█████▋    | 4/7 [00:00<00:00,  9.72it/s]
+9877.8s 1529 100%|██████████| 7/7 [00:00<00:00, 14.37it/s]
+9877.8s 1530 100%|██████████| 7/7 [00:00<00:00, 10.84it/s]
+9877.8s 1531 loss: 3.3672
+9877.8s 1532 acc: 0.6212
+9877.8s 1533 micro_f1: 0.6212
+9877.8s 1534 macro_f1: 0.0365
+9877.8s 1535 --------------------------- epoch 8 ---------------------------
+9877.8s 1536 
+9878.2s 1537 0%|          | 0/7 [00:00<?, ?it/s]
+9878.2s 1538 14%|█▍        | 1/7 [00:00<00:02,  2.80it/s]
+9878.4s 1539 57%|█████▋    | 4/7 [00:00<00:00,  9.51it/s]
+9878.4s 1540 100%|██████████| 7/7 [00:00<00:00, 14.08it/s]
+9878.4s 1541 100%|██████████| 7/7 [00:00<00:00, 10.58it/s]
+9878.4s 1542 loss: 3.3564
+9878.4s 1543 acc: 0.6298
+9878.4s 1544 micro_f1: 0.6298
+9878.4s 1545 macro_f1: 0.0364
+9878.4s 1546 --------------------------- epoch 9 ---------------------------
+9878.4s 1547 
+9878.8s 1548 0%|          | 0/7 [00:00<?, ?it/s]
+9878.8s 1549 14%|█▍        | 1/7 [00:00<00:01,  3.07it/s]
+9879.1s 1550 57%|█████▋    | 4/7 [00:00<00:00, 10.03it/s]
+9879.1s 1551 100%|██████████| 7/7 [00:00<00:00, 14.64it/s]
+9879.1s 1552 100%|██████████| 7/7 [00:00<00:00, 11.10it/s]
+9879.1s 1553 loss: 3.3471
+9879.1s 1554 acc: 0.6396
+9879.1s 1555 micro_f1: 0.6396
+9879.1s 1556 macro_f1: 0.0379
+9879.1s 1557 --------------------------- epoch 10 ---------------------------
+9879.1s 1558 
+9879.5s 1559 0%|          | 0/7 [00:00<?, ?it/s]
+9879.5s 1560 14%|█▍        | 1/7 [00:00<00:02,  2.91it/s]
+9879.7s 1561 57%|█████▋    | 4/7 [00:00<00:00,  9.69it/s]
+9879.7s 1562 100%|██████████| 7/7 [00:00<00:00, 14.40it/s]
+9879.7s 1563 100%|██████████| 7/7 [00:00<00:00, 10.80it/s]
+9879.7s 1564 loss: 3.3296
+9879.7s 1565 acc: 0.6585
+9879.7s 1566 micro_f1: 0.6585
+9879.7s 1567 macro_f1: 0.0381
+9879.7s 1568 --------------------------- epoch 11 ---------------------------
+9879.7s 1569 
+9880.1s 1570 0%|          | 0/7 [00:00<?, ?it/s]
+9880.1s 1571 14%|█▍        | 1/7 [00:00<00:02,  2.94it/s]
+9880.4s 1572 57%|█████▋    | 4/7 [00:00<00:00,  9.73it/s]
+9880.4s 1573 100%|██████████| 7/7 [00:00<00:00, 14.43it/s]
+9880.4s 1574 100%|██████████| 7/7 [00:00<00:00, 10.84it/s]
+9880.4s 1575 loss: 3.3254
+9880.4s 1576 acc: 0.6630
+9880.4s 1577 micro_f1: 0.6630
+9880.4s 1578 macro_f1: 0.0391
+9880.4s 1579 --------------------------- epoch 12 ---------------------------
+9880.4s 1580 
+9880.7s 1581 0%|          | 0/7 [00:00<?, ?it/s]
+9880.7s 1582 14%|█▍        | 1/7 [00:00<00:02,  2.91it/s]
+9881.0s 1583 57%|█████▋    | 4/7 [00:00<00:00,  9.78it/s]
+9881.0s 1584 100%|██████████| 7/7 [00:00<00:00, 14.46it/s]
+9881.0s 1585 100%|██████████| 7/7 [00:00<00:00, 10.86it/s]
+9881.0s 1586 loss: 3.3226
+9881.0s 1587 acc: 0.6645
+9881.0s 1588 micro_f1: 0.6645
+9881.0s 1589 macro_f1: 0.0395
+9881.0s 1590 --------------------------- epoch 13 ---------------------------
+9881.0s 1591 
+9881.4s 1592 0%|          | 0/7 [00:00<?, ?it/s]
+9881.4s 1593 14%|█▍        | 1/7 [00:00<00:02,  2.87it/s]
+9881.7s 1594 57%|█████▋    | 4/7 [00:00<00:00,  9.71it/s]
+9881.7s 1595 100%|██████████| 7/7 [00:00<00:00, 14.44it/s]
+9881.7s 1596 100%|██████████| 7/7 [00:00<00:00, 10.84it/s]
+9881.7s 1597 loss: 3.3201
+9881.7s 1598 acc: 0.6663
+9881.7s 1599 micro_f1: 0.6663
+9881.7s 1600 macro_f1: 0.0396
+9881.7s 1601 --------------------------- epoch 14 ---------------------------
+9881.7s 1602 
+9882.1s 1603 0%|          | 0/7 [00:00<?, ?it/s]
+9882.1s 1604 14%|█▍        | 1/7 [00:00<00:02,  2.74it/s]
+9882.3s 1605 57%|█████▋    | 4/7 [00:00<00:00,  9.47it/s]
+9882.3s 1606 100%|██████████| 7/7 [00:00<00:00, 14.08it/s]
+9882.3s 1607 100%|██████████| 7/7 [00:00<00:00, 10.51it/s]
+9882.3s 1608 loss: 3.3174
+9882.3s 1609 acc: 0.6693
+9882.3s 1610 micro_f1: 0.6693
+9882.3s 1611 macro_f1: 0.0394
+9882.3s 1612 --------------------------- epoch 15 ---------------------------
+9882.3s 1613 
+9882.8s 1614 0%|          | 0/7 [00:00<?, ?it/s]
+9882.8s 1615 14%|█▍        | 1/7 [00:00<00:02,  2.84it/s]
+9883.0s 1616 57%|█████▋    | 4/7 [00:00<00:00,  9.52it/s]
+9883.0s 1617 100%|██████████| 7/7 [00:00<00:00, 14.20it/s]
+9883.0s 1618 100%|██████████| 7/7 [00:00<00:00, 10.63it/s]
+9883.0s 1619 loss: 3.3166
+9883.0s 1620 acc: 0.6690
+9883.0s 1621 micro_f1: 0.6690
+9883.0s 1622 macro_f1: 0.0388
+9883.0s 1623 --------------------------- epoch 16 ---------------------------
+9883.0s 1624 
+9883.4s 1625 0%|          | 0/7 [00:00<?, ?it/s]
+9883.4s 1626 14%|█▍        | 1/7 [00:00<00:02,  2.91it/s]
+9883.6s 1627 57%|█████▋    | 4/7 [00:00<00:00,  9.72it/s]
+9883.6s 1628 100%|██████████| 7/7 [00:00<00:00, 14.37it/s]
+9883.6s 1629 100%|██████████| 7/7 [00:00<00:00, 10.86it/s]
+9883.6s 1630 loss: 3.3172
+9883.6s 1631 acc: 0.6687
+9883.6s 1632 micro_f1: 0.6687
+9883.6s 1633 macro_f1: 0.0398
+9883.6s 1634 --------------------------- epoch 17 ---------------------------
+9883.6s 1635 
+9884.0s 1636 0%|          | 0/7 [00:00<?, ?it/s]
+9884.0s 1637 14%|█▍        | 1/7 [00:00<00:02,  2.75it/s]
+9884.3s 1638 57%|█████▋    | 4/7 [00:00<00:00,  9.27it/s]
+9884.3s 1639 100%|██████████| 7/7 [00:00<00:00, 13.86it/s]
+9884.3s 1640 100%|██████████| 7/7 [00:00<00:00, 10.39it/s]
+9884.3s 1641 loss: 3.3190
+9884.3s 1642 acc: 0.6658
+9884.3s 1643 micro_f1: 0.6658
+9884.3s 1644 macro_f1: 0.0393
+9884.3s 1645 --------------------------- epoch 18 ---------------------------
+9884.3s 1646 
+9884.7s 1647 0%|          | 0/7 [00:00<?, ?it/s]
+9884.7s 1648 14%|█▍        | 1/7 [00:00<00:02,  2.90it/s]
+9885.0s 1649 57%|█████▋    | 4/7 [00:00<00:00,  9.71it/s]
+9885.0s 1650 100%|██████████| 7/7 [00:00<00:00, 14.33it/s]
+9885.0s 1651 100%|██████████| 7/7 [00:00<00:00, 10.79it/s]
+9885.0s 1652 loss: 3.3158
+9885.0s 1653 acc: 0.6696
+9885.0s 1654 micro_f1: 0.6696
+9885.0s 1655 macro_f1: 0.0406
+9885.0s 1656 --------------------------- epoch 19 ---------------------------
+9885.0s 1657 
+9885.4s 1658 0%|          | 0/7 [00:00<?, ?it/s]
+9885.4s 1659 14%|█▍        | 1/7 [00:00<00:02,  2.68it/s]
+9885.6s 1660 57%|█████▋    | 4/7 [00:00<00:00,  9.15it/s]
+9885.6s 1661 100%|██████████| 7/7 [00:00<00:00, 13.77it/s]
+9885.6s 1662 100%|██████████| 7/7 [00:00<00:00, 10.29it/s]
+9885.6s 1663 loss: 3.3141
+9885.6s 1664 acc: 0.6710
+9885.6s 1665 micro_f1: 0.6710
+9885.6s 1666 macro_f1: 0.0402
+9885.6s 1667 --------------------------- epoch 20 ---------------------------
+9885.6s 1668 
+9886.1s 1669 0%|          | 0/7 [00:00<?, ?it/s]
+9886.1s 1670 14%|█▍        | 1/7 [00:00<00:02,  2.58it/s]
+9886.3s 1671 57%|█████▋    | 4/7 [00:00<00:00,  9.05it/s]
+9886.3s 1672 100%|██████████| 7/7 [00:00<00:00, 13.62it/s]
+9886.3s 1673 100%|██████████| 7/7 [00:00<00:00, 10.16it/s]
+9886.3s 1674 loss: 3.3137
+9886.3s 1675 acc: 0.6713
+9886.3s 1676 micro_f1: 0.6713
+9886.3s 1677 macro_f1: 0.0395
+9886.3s 1678 --------------------------- epoch 21 ---------------------------
+9886.3s 1679 
+9886.7s 1680 0%|          | 0/7 [00:00<?, ?it/s]
+9886.7s 1681 14%|█▍        | 1/7 [00:00<00:02,  2.81it/s]
+9887.0s 1682 57%|█████▋    | 4/7 [00:00<00:00,  9.47it/s]
+9887.0s 1683 100%|██████████| 7/7 [00:00<00:00, 14.17it/s]
+9887.0s 1684 100%|██████████| 7/7 [00:00<00:00, 10.61it/s]
+9887.0s 1685 loss: 3.3115
+9887.0s 1686 acc: 0.6739
+9887.0s 1687 micro_f1: 0.6739
+9887.0s 1688 macro_f1: 0.0394
+9887.0s 1689 --------------------------- epoch 22 ---------------------------
+9887.0s 1690 
+9887.4s 1691 0%|          | 0/7 [00:00<?, ?it/s]
+9887.4s 1692 14%|█▍        | 1/7 [00:00<00:02,  2.67it/s]
+9887.7s 1693 57%|█████▋    | 4/7 [00:00<00:00,  9.31it/s]
+9887.7s 1694 100%|██████████| 7/7 [00:00<00:00, 13.89it/s]
+9887.7s 1695 100%|██████████| 7/7 [00:00<00:00, 10.41it/s]
+9887.7s 1696 loss: 3.3098
+9887.7s 1697 acc: 0.6756
+9887.7s 1698 micro_f1: 0.6756
+9887.7s 1699 macro_f1: 0.0394
+9887.7s 1700 --------------------------- epoch 23 ---------------------------
+9887.7s 1701 
+9888.1s 1702 0%|          | 0/7 [00:00<?, ?it/s]
+9888.1s 1703 14%|█▍        | 1/7 [00:00<00:02,  2.71it/s]
+9888.3s 1704 57%|█████▋    | 4/7 [00:00<00:00,  9.38it/s]
+9888.3s 1705 100%|██████████| 7/7 [00:00<00:00, 14.03it/s]
+9888.3s 1706 100%|██████████| 7/7 [00:00<00:00, 10.45it/s]
+9888.3s 1707 loss: 3.3143
+9888.3s 1708 acc: 0.6704
+9888.3s 1709 micro_f1: 0.6704
+9888.3s 1710 macro_f1: 0.0388
+9888.3s 1711 --------------------------- epoch 24 ---------------------------
+9888.3s 1712 
+9888.7s 1713 0%|          | 0/7 [00:00<?, ?it/s]
+9888.7s 1714 14%|█▍        | 1/7 [00:00<00:02,  2.75it/s]
+9889.0s 1715 57%|█████▋    | 4/7 [00:00<00:00,  9.41it/s]
+9889.0s 1716 100%|██████████| 7/7 [00:00<00:00, 14.03it/s]
+9889.0s 1717 100%|██████████| 7/7 [00:00<00:00, 10.54it/s]
+9889.0s 1718 loss: 3.3113
+9889.0s 1719 acc: 0.6731
+9889.0s 1720 micro_f1: 0.6731
+9889.0s 1721 macro_f1: 0.0407
+9889.0s 1722 --------------------------- epoch 25 ---------------------------
+9889.0s 1723 
+9889.4s 1724 0%|          | 0/7 [00:00<?, ?it/s]
+9889.4s 1725 14%|█▍        | 1/7 [00:00<00:01,  3.00it/s]
+9889.6s 1726 57%|█████▋    | 4/7 [00:00<00:00,  9.78it/s]
+9889.6s 1727 100%|██████████| 7/7 [00:00<00:00, 14.41it/s]
+9889.6s 1728 100%|██████████| 7/7 [00:00<00:00, 10.90it/s]
+9889.6s 1729 loss: 3.3128
+9889.6s 1730 acc: 0.6720
+9889.6s 1731 micro_f1: 0.6720
+9889.6s 1732 macro_f1: 0.0401
+9889.6s 1733 --------------------------- epoch 26 ---------------------------
+9889.6s 1734 
+9890.0s 1735 0%|          | 0/7 [00:00<?, ?it/s]
+9890.0s 1736 14%|█▍        | 1/7 [00:00<00:02,  2.73it/s]
+9890.3s 1737 57%|█████▋    | 4/7 [00:00<00:00,  9.37it/s]
+9890.3s 1738 100%|██████████| 7/7 [00:00<00:00, 13.92it/s]
+9890.3s 1739 100%|██████████| 7/7 [00:00<00:00, 10.45it/s]
+9890.3s 1740 loss: 3.3142
+9890.3s 1741 acc: 0.6702
+9890.3s 1742 micro_f1: 0.6702
+9890.3s 1743 macro_f1: 0.0411
+9890.3s 1744 --------------------------- epoch 27 ---------------------------
+9890.3s 1745 
+9890.7s 1746 0%|          | 0/7 [00:00<?, ?it/s]
+9890.7s 1747 14%|█▍        | 1/7 [00:00<00:02,  2.75it/s]
+9891.0s 1748 57%|█████▋    | 4/7 [00:00<00:00,  9.46it/s]
+9891.0s 1749 100%|██████████| 7/7 [00:00<00:00, 14.01it/s]
+9891.0s 1750 100%|██████████| 7/7 [00:00<00:00, 10.50it/s]
+9891.0s 1751 loss: 3.3118
+9891.0s 1752 acc: 0.6724
+9891.0s 1753 micro_f1: 0.6724
+9891.0s 1754 macro_f1: 0.0396
+9891.0s 1755 --------------------------- epoch 28 ---------------------------
+9891.0s 1756 
+9891.3s 1757 0%|          | 0/7 [00:00<?, ?it/s]
+9891.3s 1758 14%|█▍        | 1/7 [00:00<00:01,  3.05it/s]
+9891.6s 1759 57%|█████▋    | 4/7 [00:00<00:00,  9.99it/s]
+9891.6s 1760 100%|██████████| 7/7 [00:00<00:00, 14.72it/s]
+9891.6s 1761 100%|██████████| 7/7 [00:00<00:00, 11.08it/s]
+9891.6s 1762 loss: 3.3153
+9891.6s 1763 acc: 0.6690
+9891.6s 1764 micro_f1: 0.6690
+9891.6s 1765 macro_f1: 0.0386
+9891.6s 1766 --------------------------- epoch 29 ---------------------------
+9891.6s 1767 
+9892.0s 1768 0%|          | 0/7 [00:00<?, ?it/s]
+9892.0s 1769 14%|█▍        | 1/7 [00:00<00:02,  2.62it/s]
+9892.3s 1770 57%|█████▋    | 4/7 [00:00<00:00,  9.19it/s]
+9892.3s 1771 100%|██████████| 7/7 [00:00<00:00, 13.79it/s]
+9892.3s 1772 100%|██████████| 7/7 [00:00<00:00, 10.28it/s]
+9892.3s 1773 loss: 3.3170
+9892.3s 1774 acc: 0.6676
+9892.3s 1775 micro_f1: 0.6676
+9892.3s 1776 macro_f1: 0.0398
+9892.3s 1777 --------------------------- epoch 30 ---------------------------
+9892.3s 1778 
+9892.7s 1779 0%|          | 0/7 [00:00<?, ?it/s]
+9892.7s 1780 14%|█▍        | 1/7 [00:00<00:02,  2.47it/s]
+9893.0s 1781 57%|█████▋    | 4/7 [00:00<00:00,  8.78it/s]
+9893.0s 1782 100%|██████████| 7/7 [00:00<00:00, 13.33it/s]
+9893.0s 1783 100%|██████████| 7/7 [00:00<00:00,  9.88it/s]
+9893.0s 1784 loss: 3.3114
+9893.0s 1785 acc: 0.6731
+9893.0s 1786 micro_f1: 0.6731
+9893.0s 1787 macro_f1: 0.0402
+9893.0s 1788 --------------------------- epoch 31 ---------------------------
+9893.0s 1789 
+9893.4s 1790 0%|          | 0/7 [00:00<?, ?it/s]
+9893.4s 1791 14%|█▍        | 1/7 [00:00<00:02,  2.75it/s]
+9893.7s 1792 57%|█████▋    | 4/7 [00:00<00:00,  9.42it/s]
+9893.7s 1793 100%|██████████| 7/7 [00:00<00:00, 14.02it/s]
+9893.7s 1794 100%|██████████| 7/7 [00:00<00:00, 10.51it/s]
+9893.7s 1795 loss: 3.3098
+9893.7s 1796 acc: 0.6742
+9893.7s 1797 micro_f1: 0.6742
+9893.7s 1798 macro_f1: 0.0391
+9893.7s 1799 --------------------------- epoch 32 ---------------------------
+9893.7s 1800 
+9894.1s 1801 0%|          | 0/7 [00:00<?, ?it/s]
+9894.1s 1802 14%|█▍        | 1/7 [00:00<00:02,  2.67it/s]
+9894.4s 1803 57%|█████▋    | 4/7 [00:00<00:00,  9.21it/s]
+9894.4s 1804 100%|██████████| 7/7 [00:00<00:00, 13.82it/s]
+9894.4s 1805 100%|██████████| 7/7 [00:00<00:00, 10.34it/s]
+9894.4s 1806 loss: 3.3091
+9894.4s 1807 acc: 0.6750
+9894.4s 1808 micro_f1: 0.6750
+9894.4s 1809 macro_f1: 0.0396
+9894.4s 1810 --------------------------- epoch 33 ---------------------------
+9894.4s 1811 
+9894.8s 1812 0%|          | 0/7 [00:00<?, ?it/s]
+9894.8s 1813 14%|█▍        | 1/7 [00:00<00:02,  2.70it/s]
+9895.0s 1814 57%|█████▋    | 4/7 [00:00<00:00,  9.37it/s]
+9895.0s 1815 100%|██████████| 7/7 [00:00<00:00, 13.91it/s]
+9895.0s 1816 100%|██████████| 7/7 [00:00<00:00, 10.42it/s]
+9895.0s 1817 loss: 3.3128
+9895.0s 1818 acc: 0.6715
+9895.0s 1819 micro_f1: 0.6715
+9895.0s 1820 macro_f1: 0.0425
+9895.0s 1821 --------------------------- epoch 34 ---------------------------
+9895.0s 1822 
+9895.4s 1823 0%|          | 0/7 [00:00<?, ?it/s]
+9895.4s 1824 14%|█▍        | 1/7 [00:00<00:02,  2.69it/s]
+9895.7s 1825 43%|████▎     | 3/7 [00:00<00:00,  7.49it/s]
+9895.7s 1826 86%|████████▌ | 6/7 [00:00<00:00, 12.35it/s]
+9895.7s 1827 100%|██████████| 7/7 [00:00<00:00, 10.24it/s]
+9895.7s 1828 loss: 3.3022
+9895.7s 1829 acc: 0.6864
+9895.7s 1830 micro_f1: 0.6864
+9895.7s 1831 macro_f1: 0.0484
+9895.7s 1832 --------------------------- epoch 35 ---------------------------
+9895.7s 1833 
+9896.1s 1834 0%|          | 0/7 [00:00<?, ?it/s]
+9896.1s 1835 14%|█▍        | 1/7 [00:00<00:02,  2.86it/s]
+9896.4s 1836 57%|█████▋    | 4/7 [00:00<00:00,  9.66it/s]
+9896.4s 1837 100%|██████████| 7/7 [00:00<00:00, 14.33it/s]
+9896.4s 1838 100%|██████████| 7/7 [00:00<00:00, 10.75it/s]
+9896.4s 1839 loss: 3.2965
+9896.4s 1840 acc: 0.6915
+9896.4s 1841 micro_f1: 0.6915
+9896.4s 1842 macro_f1: 0.0501
+9896.4s 1843 --------------------------- epoch 36 ---------------------------
+9896.4s 1844 
+9896.8s 1845 0%|          | 0/7 [00:00<?, ?it/s]
+9896.8s 1846 14%|█▍        | 1/7 [00:00<00:02,  2.80it/s]
+9897.0s 1847 57%|█████▋    | 4/7 [00:00<00:00,  9.50it/s]
+9897.0s 1848 100%|██████████| 7/7 [00:00<00:00, 14.10it/s]
+9897.0s 1849 100%|██████████| 7/7 [00:00<00:00, 10.61it/s]
+9897.0s 1850 loss: 3.2883
+9897.0s 1851 acc: 0.6981
+9897.0s 1852 micro_f1: 0.6981
+9897.0s 1853 macro_f1: 0.0522
+9897.0s 1854 --------------------------- epoch 37 ---------------------------
+9897.0s 1855 
+9897.4s 1856 0%|          | 0/7 [00:00<?, ?it/s]
+9897.4s 1857 14%|█▍        | 1/7 [00:00<00:01,  3.06it/s]
+9897.7s 1858 57%|█████▋    | 4/7 [00:00<00:00, 10.01it/s]
+9897.7s 1859 100%|██████████| 7/7 [00:00<00:00, 14.65it/s]
+9897.7s 1860 100%|██████████| 7/7 [00:00<00:00, 11.06it/s]
+9897.7s 1861 loss: 3.2859
+9897.7s 1862 acc: 0.7004
+9897.7s 1863 micro_f1: 0.7004
+9897.7s 1864 macro_f1: 0.0513
+9897.7s 1865 --------------------------- epoch 38 ---------------------------
+9897.7s 1866 
+9898.0s 1867 0%|          | 0/7 [00:00<?, ?it/s]
+9898.0s 1868 14%|█▍        | 1/7 [00:00<00:01,  3.03it/s]
+9898.3s 1869 57%|█████▋    | 4/7 [00:00<00:00,  9.96it/s]
+9898.3s 1870 100%|██████████| 7/7 [00:00<00:00, 14.66it/s]
+9898.3s 1871 100%|██████████| 7/7 [00:00<00:00, 11.10it/s]
+9898.3s 1872 loss: 3.2837
+9898.3s 1873 acc: 0.7010
+9898.3s 1874 micro_f1: 0.7010
+9898.3s 1875 macro_f1: 0.0506
+9898.3s 1876 --------------------------- epoch 39 ---------------------------
+9898.3s 1877 
+9898.7s 1878 0%|          | 0/7 [00:00<?, ?it/s]
+9898.7s 1879 14%|█▍        | 1/7 [00:00<00:02,  2.72it/s]
+9899.0s 1880 57%|█████▋    | 4/7 [00:00<00:00,  9.29it/s]
+9899.0s 1881 100%|██████████| 7/7 [00:00<00:00, 13.88it/s]
+9899.0s 1882 100%|██████████| 7/7 [00:00<00:00, 10.43it/s]
+9899.0s 1883 loss: 3.2782
+9899.0s 1884 acc: 0.7073
+9899.0s 1885 micro_f1: 0.7073
+9899.0s 1886 macro_f1: 0.0514
+9899.0s 1887 --------------------------- epoch 40 ---------------------------
+9899.0s 1888 
+9899.3s 1889 0%|          | 0/7 [00:00<?, ?it/s]
+9899.3s 1890 14%|█▍        | 1/7 [00:00<00:01,  3.03it/s]
+9899.6s 1891 57%|█████▋    | 4/7 [00:00<00:00,  9.88it/s]
+9899.6s 1892 100%|██████████| 7/7 [00:00<00:00, 14.59it/s]
+9899.6s 1893 100%|██████████| 7/7 [00:00<00:00, 11.02it/s]
+9899.6s 1894 loss: 3.2761
+9899.6s 1895 acc: 0.7083
+9899.6s 1896 micro_f1: 0.7083
+9899.6s 1897 macro_f1: 0.0535
+9899.6s 1898 --------------------------- epoch 41 ---------------------------
+9899.6s 1899 
+9900.0s 1900 0%|          | 0/7 [00:00<?, ?it/s]
+9900.0s 1901 14%|█▍        | 1/7 [00:00<00:02,  2.89it/s]
+9900.3s 1902 57%|█████▋    | 4/7 [00:00<00:00,  9.51it/s]
+9900.3s 1903 100%|██████████| 7/7 [00:00<00:00, 14.16it/s]
+9900.3s 1904 100%|██████████| 7/7 [00:00<00:00, 10.66it/s]
+9900.3s 1905 loss: 3.2769
+9900.3s 1906 acc: 0.7079
+9900.3s 1907 micro_f1: 0.7079
+9900.3s 1908 macro_f1: 0.0523
+9900.3s 1909 --------------------------- epoch 42 ---------------------------
+9900.3s 1910 
+9900.7s 1911 0%|          | 0/7 [00:00<?, ?it/s]
+9900.7s 1912 14%|█▍        | 1/7 [00:00<00:02,  2.60it/s]
+9900.9s 1913 57%|█████▋    | 4/7 [00:00<00:00,  9.08it/s]
+9900.9s 1914 100%|██████████| 7/7 [00:00<00:00, 13.67it/s]
+9900.9s 1915 100%|██████████| 7/7 [00:00<00:00, 10.19it/s]
+9900.9s 1916 loss: 3.2717
+9900.9s 1917 acc: 0.7127
+9900.9s 1918 micro_f1: 0.7127
+9900.9s 1919 macro_f1: 0.0530
+9900.9s 1920 --------------------------- epoch 43 ---------------------------
+9900.9s 1921 
+9901.3s 1922 0%|          | 0/7 [00:00<?, ?it/s]
+9901.3s 1923 14%|█▍        | 1/7 [00:00<00:02,  2.99it/s]
+9901.6s 1924 57%|█████▋    | 4/7 [00:00<00:00,  9.77it/s]
+9901.6s 1925 100%|██████████| 7/7 [00:00<00:00, 14.46it/s]
+9901.6s 1926 100%|██████████| 7/7 [00:00<00:00, 10.92it/s]
+9901.6s 1927 loss: 3.2719
+9901.6s 1928 acc: 0.7130
+9901.6s 1929 micro_f1: 0.7130
+9901.6s 1930 macro_f1: 0.0518
+9901.6s 1931 --------------------------- epoch 44 ---------------------------
+9901.6s 1932 
+9902.0s 1933 0%|          | 0/7 [00:00<?, ?it/s]
+9902.0s 1934 14%|█▍        | 1/7 [00:00<00:02,  2.69it/s]
+9902.3s 1935 57%|█████▋    | 4/7 [00:00<00:00,  9.36it/s]
+9902.3s 1936 100%|██████████| 7/7 [00:00<00:00, 13.97it/s]
+9902.3s 1937 100%|██████████| 7/7 [00:00<00:00, 10.40it/s]
+9902.3s 1938 loss: 3.2695
+9902.3s 1939 acc: 0.7149
+9902.3s 1940 micro_f1: 0.7149
+9902.3s 1941 macro_f1: 0.0526
+9902.3s 1942 --------------------------- epoch 45 ---------------------------
+9902.3s 1943 
+9902.6s 1944 0%|          | 0/7 [00:00<?, ?it/s]
+9902.6s 1945 14%|█▍        | 1/7 [00:00<00:01,  3.01it/s]
+9902.9s 1946 57%|█████▋    | 4/7 [00:00<00:00,  9.86it/s]
+9902.9s 1947 100%|██████████| 7/7 [00:00<00:00, 14.66it/s]
+9902.9s 1948 100%|██████████| 7/7 [00:00<00:00, 10.93it/s]
+9902.9s 1949 loss: 3.2756
+9902.9s 1950 acc: 0.7086
+9902.9s 1951 micro_f1: 0.7086
+9902.9s 1952 macro_f1: 0.0516
+9902.9s 1953 --------------------------- epoch 46 ---------------------------
+9902.9s 1954 
+9903.3s 1955 0%|          | 0/7 [00:00<?, ?it/s]
+9903.3s 1956 14%|█▍        | 1/7 [00:00<00:02,  2.87it/s]
+9903.6s 1957 57%|█████▋    | 4/7 [00:00<00:00,  9.66it/s]
+9903.6s 1958 100%|██████████| 7/7 [00:00<00:00, 14.30it/s]
+9903.6s 1959 100%|██████████| 7/7 [00:00<00:00, 10.76it/s]
+9903.6s 1960 loss: 3.2689
+9903.6s 1961 acc: 0.7173
+9903.6s 1962 micro_f1: 0.7173
+9903.6s 1963 macro_f1: 0.0583
+9903.6s 1964 --------------------------- epoch 47 ---------------------------
+9903.6s 1965 
+9903.9s 1966 0%|          | 0/7 [00:00<?, ?it/s]
+9903.9s 1967 14%|█▍        | 1/7 [00:00<00:02,  2.98it/s]
+9904.2s 1968 57%|█████▋    | 4/7 [00:00<00:00,  9.78it/s]
+9904.2s 1969 100%|██████████| 7/7 [00:00<00:00, 14.45it/s]
+9904.2s 1970 100%|██████████| 7/7 [00:00<00:00, 10.96it/s]
+9904.2s 1971 loss: 3.2613
+9904.2s 1972 acc: 0.7272
+9904.2s 1973 micro_f1: 0.7272
+9904.2s 1974 macro_f1: 0.0617
+9904.2s 1975 --------------------------- epoch 48 ---------------------------
+9904.2s 1976 
+9904.6s 1977 0%|          | 0/7 [00:00<?, ?it/s]
+9904.6s 1978 14%|█▍        | 1/7 [00:00<00:02,  2.98it/s]
+9904.8s 1979 57%|█████▋    | 4/7 [00:00<00:00,  9.80it/s]
+9904.8s 1980 100%|██████████| 7/7 [00:00<00:00, 14.51it/s]
+9904.8s 1981 100%|██████████| 7/7 [00:00<00:00, 10.94it/s]
+9904.8s 1982 loss: 3.2610
+9904.8s 1983 acc: 0.7267
+9904.8s 1984 micro_f1: 0.7267
+9904.8s 1985 macro_f1: 0.0616
+9904.8s 1986 --------------------------- epoch 49 ---------------------------
+9904.8s 1987 
+9905.2s 1988 0%|          | 0/7 [00:00<?, ?it/s]
+9905.2s 1989 14%|█▍        | 1/7 [00:00<00:02,  2.73it/s]
+9905.5s 1990 43%|████▎     | 3/7 [00:00<00:00,  7.56it/s]
+9905.5s 1991 86%|████████▌ | 6/7 [00:00<00:00, 12.51it/s]
+9905.5s 1992 100%|██████████| 7/7 [00:00<00:00, 10.33it/s]
+9905.5s 1993 loss: 3.2520
+9905.5s 1994 acc: 0.7372
+9905.5s 1995 micro_f1: 0.7372
+9905.5s 1996 macro_f1: 0.0650
+9905.5s 1997 --------------------------- epoch 50 ---------------------------
+9905.5s 1998 
+9905.9s 1999 0%|          | 0/7 [00:00<?, ?it/s]
+9905.9s 2000 14%|█▍        | 1/7 [00:00<00:02,  2.86it/s]
+9906.2s 2001 57%|█████▋    | 4/7 [00:00<00:00,  9.73it/s]
+9906.2s 2002 100%|██████████| 7/7 [00:00<00:00, 14.38it/s]
+9906.2s 2003 100%|██████████| 7/7 [00:00<00:00, 10.83it/s]
+9906.2s 2004 loss: 3.2509
+9906.2s 2005 acc: 0.7364
+9906.2s 2006 micro_f1: 0.7364
+9906.2s 2007 macro_f1: 0.0652
+9906.2s 2008 --------------------------- epoch 51 ---------------------------
+9906.2s 2009 
+9906.6s 2010 0%|          | 0/7 [00:00<?, ?it/s]
+9906.6s 2011 14%|█▍        | 1/7 [00:00<00:02,  2.69it/s]
+9906.8s 2012 57%|█████▋    | 4/7 [00:00<00:00,  9.39it/s]
+9906.8s 2013 100%|██████████| 7/7 [00:00<00:00, 14.05it/s]
+9906.8s 2014 100%|██████████| 7/7 [00:00<00:00, 10.45it/s]
+9906.8s 2015 loss: 3.2451
+9906.8s 2016 acc: 0.7417
+9906.8s 2017 micro_f1: 0.7417
+9906.8s 2018 macro_f1: 0.0680
+9906.8s 2019 --------------------------- epoch 52 ---------------------------
+9906.8s 2020 
+9907.2s 2021 0%|          | 0/7 [00:00<?, ?it/s]
+9907.2s 2022 14%|█▍        | 1/7 [00:00<00:02,  2.83it/s]
+9907.5s 2023 57%|█████▋    | 4/7 [00:00<00:00,  9.54it/s]
+9907.5s 2024 100%|██████████| 7/7 [00:00<00:00, 14.24it/s]
+9907.5s 2025 100%|██████████| 7/7 [00:00<00:00, 10.66it/s]
+9907.5s 2026 loss: 3.2487
+9907.5s 2027 acc: 0.7375
+9907.5s 2028 micro_f1: 0.7375
+9907.5s 2029 macro_f1: 0.0653
+9907.5s 2030 --------------------------- epoch 53 ---------------------------
+9907.5s 2031 
+9907.9s 2032 0%|          | 0/7 [00:00<?, ?it/s]
+9907.9s 2033 14%|█▍        | 1/7 [00:00<00:02,  2.78it/s]
+9908.2s 2034 57%|█████▋    | 4/7 [00:00<00:00,  9.47it/s]
+9908.2s 2035 100%|██████████| 7/7 [00:00<00:00, 14.29it/s]
+9908.2s 2036 100%|██████████| 7/7 [00:00<00:00, 10.68it/s]
+9908.2s 2037 loss: 3.2446
+9908.2s 2038 acc: 0.7416
+9908.2s 2039 micro_f1: 0.7416
+9908.2s 2040 macro_f1: 0.0672
+9908.2s 2041 --------------------------- epoch 54 ---------------------------
+9908.2s 2042 
+9908.5s 2043 0%|          | 0/7 [00:00<?, ?it/s]
+9908.5s 2044 14%|█▍        | 1/7 [00:00<00:02,  2.96it/s]
+9908.8s 2045 57%|█████▋    | 4/7 [00:00<00:00,  9.87it/s]
+9908.8s 2046 100%|██████████| 7/7 [00:00<00:00, 14.48it/s]
+9908.8s 2047 100%|██████████| 7/7 [00:00<00:00, 10.97it/s]
+9908.8s 2048 loss: 3.2457
+9908.8s 2049 acc: 0.7397
+9908.8s 2050 micro_f1: 0.7397
+9908.8s 2051 macro_f1: 0.0651
+9908.8s 2052 --------------------------- epoch 55 ---------------------------
+9908.8s 2053 
+9909.2s 2054 0%|          | 0/7 [00:00<?, ?it/s]
+9909.2s 2055 14%|█▍        | 1/7 [00:00<00:02,  2.62it/s]
+9909.5s 2056 57%|█████▋    | 4/7 [00:00<00:00,  9.15it/s]
+9909.5s 2057 100%|██████████| 7/7 [00:00<00:00, 13.91it/s]
+9909.5s 2058 100%|██████████| 7/7 [00:00<00:00, 10.29it/s]
+9909.5s 2059 loss: 3.2478
+9909.5s 2060 acc: 0.7371
+9909.5s 2061 micro_f1: 0.7371
+9909.5s 2062 macro_f1: 0.0645
+9909.5s 2063 --------------------------- epoch 56 ---------------------------
+9909.5s 2064 
+9909.9s 2065 0%|          | 0/7 [00:00<?, ?it/s]
+9909.9s 2066 14%|█▍        | 1/7 [00:00<00:02,  2.89it/s]
+9910.1s 2067 57%|█████▋    | 4/7 [00:00<00:00,  9.71it/s]
+9910.1s 2068 100%|██████████| 7/7 [00:00<00:00, 14.50it/s]
+9910.1s 2069 100%|██████████| 7/7 [00:00<00:00, 10.82it/s]
+9910.1s 2070 loss: 3.2448
+9910.1s 2071 acc: 0.7408
+9910.1s 2072 micro_f1: 0.7408
+9910.1s 2073 macro_f1: 0.0666
+9910.1s 2074 --------------------------- epoch 57 ---------------------------
+9910.1s 2075 
+9910.5s 2076 0%|          | 0/7 [00:00<?, ?it/s]
+9910.5s 2077 14%|█▍        | 1/7 [00:00<00:02,  2.88it/s]
+9910.8s 2078 57%|█████▋    | 4/7 [00:00<00:00,  9.63it/s]
+9910.8s 2079 100%|██████████| 7/7 [00:00<00:00, 14.22it/s]
+9910.8s 2080 100%|██████████| 7/7 [00:00<00:00, 10.71it/s]
+9910.8s 2081 loss: 3.2442
+9910.8s 2082 acc: 0.7409
+9910.8s 2083 micro_f1: 0.7409
+9910.8s 2084 macro_f1: 0.0687
+9910.8s 2085 --------------------------- epoch 58 ---------------------------
+9910.8s 2086 
+9911.2s 2087 0%|          | 0/7 [00:00<?, ?it/s]
+9911.2s 2088 14%|█▍        | 1/7 [00:00<00:02,  2.87it/s]
+9911.4s 2089 57%|█████▋    | 4/7 [00:00<00:00,  9.67it/s]
+9911.4s 2090 100%|██████████| 7/7 [00:00<00:00, 14.39it/s]
+9911.4s 2091 100%|██████████| 7/7 [00:00<00:00, 10.82it/s]
+9911.4s 2092 loss: 3.2438
+9911.4s 2093 acc: 0.7401
+9911.4s 2094 micro_f1: 0.7401
+9911.4s 2095 macro_f1: 0.0644
+9911.4s 2096 --------------------------- epoch 59 ---------------------------
+9911.4s 2097 
+9911.8s 2098 0%|          | 0/7 [00:00<?, ?it/s]
+9911.8s 2099 14%|█▍        | 1/7 [00:00<00:02,  2.69it/s]
+9912.1s 2100 57%|█████▋    | 4/7 [00:00<00:00,  9.40it/s]
+9912.1s 2101 100%|██████████| 7/7 [00:00<00:00, 14.11it/s]
+9912.1s 2102 100%|██████████| 7/7 [00:00<00:00, 10.51it/s]
+9912.1s 2103 loss: 3.2424
+9912.1s 2104 acc: 0.7424
+9912.1s 2105 micro_f1: 0.7424
+9912.1s 2106 macro_f1: 0.0678
+9912.1s 2107 --------------------------- epoch 60 ---------------------------
+9912.1s 2108 
+9912.5s 2109 0%|          | 0/7 [00:00<?, ?it/s]
+9912.5s 2110 14%|█▍        | 1/7 [00:00<00:02,  2.62it/s]
+9912.9s 2111 57%|█████▋    | 4/7 [00:00<00:00,  9.17it/s]
+9912.9s 2112 100%|██████████| 7/7 [00:00<00:00, 13.82it/s]
+9912.9s 2113 100%|██████████| 7/7 [00:00<00:00, 10.27it/s]
+9912.9s 2114 loss: 3.2430
+9912.9s 2115 acc: 0.7412
+9912.9s 2116 micro_f1: 0.7412
+9912.9s 2117 macro_f1: 0.0670
+9912.9s 2118 --------------------------- epoch 61 ---------------------------
+9912.9s 2119 
+9913.2s 2120 0%|          | 0/7 [00:00<?, ?it/s]
+9913.2s 2121 14%|█▍        | 1/7 [00:00<00:02,  2.59it/s]
+9913.5s 2122 57%|█████▋    | 4/7 [00:00<00:00,  8.99it/s]
+9913.5s 2123 100%|██████████| 7/7 [00:00<00:00, 13.61it/s]
+9913.5s 2124 100%|██████████| 7/7 [00:00<00:00, 10.11it/s]
+9913.5s 2125 loss: 3.2418
+9913.5s 2126 acc: 0.7421
+9913.5s 2127 micro_f1: 0.7421
+9913.5s 2128 macro_f1: 0.0660
+9913.5s 2129 --------------------------- epoch 62 ---------------------------
+9913.5s 2130 
+9913.8s 2131 0%|          | 0/7 [00:00<?, ?it/s]
+9913.8s 2132 14%|█▍        | 1/7 [00:00<00:02,  2.97it/s]
+9914.1s 2133 57%|█████▋    | 4/7 [00:00<00:00,  9.83it/s]
+9914.1s 2134 100%|██████████| 7/7 [00:00<00:00, 14.48it/s]
+9914.1s 2135 100%|██████████| 7/7 [00:00<00:00, 10.77it/s]
+9914.1s 2136 loss: 3.2414
+9914.1s 2137 acc: 0.7416
+9914.1s 2138 micro_f1: 0.7416
+9914.1s 2139 macro_f1: 0.0692
+9914.1s 2140 --------------------------- epoch 63 ---------------------------
+9914.1s 2141 
+9914.5s 2142 0%|          | 0/7 [00:00<?, ?it/s]
+9914.5s 2143 14%|█▍        | 1/7 [00:00<00:01,  3.12it/s]
+9914.7s 2144 57%|█████▋    | 4/7 [00:00<00:00, 10.04it/s]
+9914.7s 2145 100%|██████████| 7/7 [00:00<00:00, 14.82it/s]
+9914.7s 2146 100%|██████████| 7/7 [00:00<00:00, 11.09it/s]
+9914.7s 2147 loss: 3.2323
+9914.7s 2148 acc: 0.7589
+9914.7s 2149 micro_f1: 0.7589
+9914.7s 2150 macro_f1: 0.0825
+9914.7s 2151 --------------------------- epoch 64 ---------------------------
+9914.7s 2152 
+9915.2s 2153 0%|          | 0/7 [00:00<?, ?it/s]
+9915.2s 2154 14%|█▍        | 1/7 [00:00<00:02,  2.67it/s]
+9915.4s 2155 57%|█████▋    | 4/7 [00:00<00:00,  9.30it/s]
+9915.4s 2156 100%|██████████| 7/7 [00:00<00:00, 13.92it/s]
+9915.4s 2157 100%|██████████| 7/7 [00:00<00:00, 10.34it/s]
+9915.4s 2158 loss: 3.2229
+9915.4s 2159 acc: 0.7673
+9915.4s 2160 micro_f1: 0.7673
+9915.4s 2161 macro_f1: 0.0861
+9915.4s 2162 --------------------------- epoch 65 ---------------------------
+9915.4s 2163 
+9915.8s 2164 0%|          | 0/7 [00:00<?, ?it/s]
+9915.8s 2165 14%|█▍        | 1/7 [00:00<00:02,  2.64it/s]
+9916.1s 2166 57%|█████▋    | 4/7 [00:00<00:00,  9.20it/s]
+9916.1s 2167 100%|██████████| 7/7 [00:00<00:00, 13.78it/s]
+9916.1s 2168 100%|██████████| 7/7 [00:00<00:00, 10.26it/s]
+9916.1s 2169 loss: 3.2160
+9916.1s 2170 acc: 0.7745
+9916.1s 2171 micro_f1: 0.7745
+9916.1s 2172 macro_f1: 0.0913
+9916.1s 2173 --------------------------- epoch 66 ---------------------------
+9916.1s 2174 
+9916.5s 2175 0%|          | 0/7 [00:00<?, ?it/s]
+9916.5s 2176 14%|█▍        | 1/7 [00:00<00:02,  2.62it/s]
+9916.8s 2177 57%|█████▋    | 4/7 [00:00<00:00,  9.13it/s]
+9916.8s 2178 100%|██████████| 7/7 [00:00<00:00, 13.71it/s]
+9916.8s 2179 100%|██████████| 7/7 [00:00<00:00, 10.19it/s]
+9916.8s 2180 loss: 3.2136
+9916.8s 2181 acc: 0.7786
+9916.8s 2182 micro_f1: 0.7786
+9916.8s 2183 macro_f1: 0.0928
+9916.8s 2184 --------------------------- epoch 67 ---------------------------
+9916.8s 2185 
+9917.2s 2186 0%|          | 0/7 [00:00<?, ?it/s]
+9917.2s 2187 14%|█▍        | 1/7 [00:00<00:02,  2.56it/s]
+9917.5s 2188 57%|█████▋    | 4/7 [00:00<00:00,  9.05it/s]
+9917.5s 2189 100%|██████████| 7/7 [00:00<00:00, 13.69it/s]
+9917.5s 2190 100%|██████████| 7/7 [00:00<00:00, 10.12it/s]
+9917.5s 2191 loss: 3.2032
+9917.5s 2192 acc: 0.7885
+9917.5s 2193 micro_f1: 0.7885
+9917.5s 2194 macro_f1: 0.1009
+9917.5s 2195 --------------------------- epoch 68 ---------------------------
+9917.5s 2196 
+9917.9s 2197 0%|          | 0/7 [00:00<?, ?it/s]
+9917.9s 2198 14%|█▍        | 1/7 [00:00<00:02,  2.69it/s]
+9918.2s 2199 57%|█████▋    | 4/7 [00:00<00:00,  9.29it/s]
+9918.2s 2200 100%|██████████| 7/7 [00:00<00:00, 13.93it/s]
+9918.2s 2201 100%|██████████| 7/7 [00:00<00:00, 10.37it/s]
+9918.2s 2202 loss: 3.1960
+9918.2s 2203 acc: 0.7958
+9918.2s 2204 micro_f1: 0.7958
+9918.2s 2205 macro_f1: 0.1030
+9918.2s 2206 --------------------------- epoch 69 ---------------------------
+9918.2s 2207 
+9918.6s 2208 0%|          | 0/7 [00:00<?, ?it/s]
+9918.6s 2209 14%|█▍        | 1/7 [00:00<00:02,  2.82it/s]
+9918.8s 2210 43%|████▎     | 3/7 [00:00<00:00,  7.74it/s]
+9918.8s 2211 86%|████████▌ | 6/7 [00:00<00:00, 12.68it/s]
+9918.8s 2212 100%|██████████| 7/7 [00:00<00:00, 10.51it/s]
+9918.8s 2213 loss: 3.1934
+9918.8s 2214 acc: 0.7960
+9918.8s 2215 micro_f1: 0.7960
+9918.8s 2216 macro_f1: 0.1035
+9918.8s 2217 --------------------------- epoch 70 ---------------------------
+9918.8s 2218 
+9919.2s 2219 0%|          | 0/7 [00:00<?, ?it/s]
+9919.2s 2220 14%|█▍        | 1/7 [00:00<00:01,  3.11it/s]
+9919.5s 2221 57%|█████▋    | 4/7 [00:00<00:00, 10.15it/s]
+9919.5s 2222 100%|██████████| 7/7 [00:00<00:00, 14.82it/s]
+9919.5s 2223 100%|██████████| 7/7 [00:00<00:00, 11.24it/s]
+9919.5s 2224 loss: 3.1877
+9919.5s 2225 acc: 0.8013
+9919.5s 2226 micro_f1: 0.8013
+9919.5s 2227 macro_f1: 0.1058
+9919.5s 2228 --------------------------- epoch 71 ---------------------------
+9919.5s 2229 
+9919.9s 2230 0%|          | 0/7 [00:00<?, ?it/s]
+9919.9s 2231 14%|█▍        | 1/7 [00:00<00:02,  2.82it/s]
+9920.1s 2232 57%|█████▋    | 4/7 [00:00<00:00,  9.56it/s]
+9920.1s 2233 100%|██████████| 7/7 [00:00<00:00, 14.35it/s]
+9920.1s 2234 100%|██████████| 7/7 [00:00<00:00, 10.73it/s]
+9920.1s 2235 loss: 3.1902
+9920.1s 2236 acc: 0.7972
+9920.1s 2237 micro_f1: 0.7972
+9920.1s 2238 macro_f1: 0.1034
+9920.1s 2239 --------------------------- epoch 72 ---------------------------
+9920.1s 2240 
+9920.5s 2241 0%|          | 0/7 [00:00<?, ?it/s]
+9920.5s 2242 14%|█▍        | 1/7 [00:00<00:01,  3.02it/s]
+9920.7s 2243 57%|█████▋    | 4/7 [00:00<00:00,  9.91it/s]
+9920.7s 2244 100%|██████████| 7/7 [00:00<00:00, 14.67it/s]
+9920.7s 2245 100%|██████████| 7/7 [00:00<00:00, 11.00it/s]
+9920.7s 2246 loss: 3.1887
+9920.7s 2247 acc: 0.7981
+9920.7s 2248 micro_f1: 0.7981
+9920.7s 2249 macro_f1: 0.1055
+9920.7s 2250 --------------------------- epoch 73 ---------------------------
+9920.7s 2251 
+9921.2s 2252 0%|          | 0/7 [00:00<?, ?it/s]
+9921.2s 2253 14%|█▍        | 1/7 [00:00<00:02,  2.80it/s]
+9921.4s 2254 57%|█████▋    | 4/7 [00:00<00:00,  9.31it/s]
+9921.4s 2255 100%|██████████| 7/7 [00:00<00:00, 14.06it/s]
+9921.4s 2256 100%|██████████| 7/7 [00:00<00:00, 10.53it/s]
+9921.4s 2257 loss: 3.1890
+9921.4s 2258 acc: 0.7982
+9921.4s 2259 micro_f1: 0.7982
+9921.4s 2260 macro_f1: 0.1056
+9921.4s 2261 --------------------------- epoch 74 ---------------------------
+9921.4s 2262 
+9921.8s 2263 0%|          | 0/7 [00:00<?, ?it/s]
+9921.8s 2264 14%|█▍        | 1/7 [00:00<00:02,  2.74it/s]
+9922.1s 2265 57%|█████▋    | 4/7 [00:00<00:00,  9.37it/s]
+9922.1s 2266 100%|██████████| 7/7 [00:00<00:00, 14.14it/s]
+9922.1s 2267 100%|██████████| 7/7 [00:00<00:00, 10.54it/s]
+9922.1s 2268 loss: 3.1825
+9922.1s 2269 acc: 0.8051
+9922.1s 2270 micro_f1: 0.8051
+9922.1s 2271 macro_f1: 0.1076
+9922.1s 2272 --------------------------- epoch 75 ---------------------------
+9922.1s 2273 
+9922.5s 2274 0%|          | 0/7 [00:00<?, ?it/s]
+9922.5s 2275 14%|█▍        | 1/7 [00:00<00:02,  2.96it/s]
+9922.7s 2276 57%|█████▋    | 4/7 [00:00<00:00,  9.98it/s]
+9922.7s 2277 100%|██████████| 7/7 [00:00<00:00, 14.58it/s]
+9922.7s 2278 100%|██████████| 7/7 [00:00<00:00, 10.99it/s]
+9922.7s 2279 loss: 3.1807
+9922.7s 2280 acc: 0.8065
+9922.7s 2281 micro_f1: 0.8065
+9922.7s 2282 macro_f1: 0.1074
+9922.7s 2283 --------------------------- epoch 76 ---------------------------
+9922.7s 2284 
+9923.1s 2285 0%|          | 0/7 [00:00<?, ?it/s]
+9923.1s 2286 14%|█▍        | 1/7 [00:00<00:02,  2.66it/s]
+9923.4s 2287 57%|█████▋    | 4/7 [00:00<00:00,  9.15it/s]
+9923.4s 2288 100%|██████████| 7/7 [00:00<00:00, 13.84it/s]
+9923.4s 2289 100%|██████████| 7/7 [00:00<00:00, 10.19it/s]
+9923.4s 2290 loss: 3.1795
+9923.4s 2291 acc: 0.8074
+9923.4s 2292 micro_f1: 0.8074
+9923.4s 2293 macro_f1: 0.1089
+9923.4s 2294 --------------------------- epoch 77 ---------------------------
+9923.4s 2295 
+9923.8s 2296 0%|          | 0/7 [00:00<?, ?it/s]
+9923.8s 2297 14%|█▍        | 1/7 [00:00<00:02,  2.86it/s]
+9924.1s 2298 57%|█████▋    | 4/7 [00:00<00:00,  9.53it/s]
+9924.1s 2299 100%|██████████| 7/7 [00:00<00:00, 14.31it/s]
+9924.1s 2300 100%|██████████| 7/7 [00:00<00:00, 10.55it/s]
+9924.1s 2301 loss: 3.1795
+9924.1s 2302 acc: 0.8070
+9924.1s 2303 micro_f1: 0.8070
+9924.1s 2304 macro_f1: 0.1062
+9924.1s 2305 --------------------------- epoch 78 ---------------------------
+9924.1s 2306 
+9924.5s 2307 0%|          | 0/7 [00:00<?, ?it/s]
+9924.5s 2308 14%|█▍        | 1/7 [00:00<00:02,  2.83it/s]
+9924.7s 2309 57%|█████▋    | 4/7 [00:00<00:00,  9.61it/s]
+9924.7s 2310 100%|██████████| 7/7 [00:00<00:00, 14.28it/s]
+9924.7s 2311 100%|██████████| 7/7 [00:00<00:00, 10.66it/s]
+9924.7s 2312 loss: 3.1817
+9924.7s 2313 acc: 0.8034
+9924.7s 2314 micro_f1: 0.8034
+9924.7s 2315 macro_f1: 0.1042
+9924.7s 2316 --------------------------- epoch 79 ---------------------------
+9924.7s 2317 
+9925.1s 2318 0%|          | 0/7 [00:00<?, ?it/s]
+9925.1s 2319 14%|█▍        | 1/7 [00:00<00:02,  2.75it/s]
+9925.4s 2320 57%|█████▋    | 4/7 [00:00<00:00,  9.47it/s]
+9925.4s 2321 100%|██████████| 7/7 [00:00<00:00, 14.14it/s]
+9925.4s 2322 100%|██████████| 7/7 [00:00<00:00, 10.57it/s]
+9925.4s 2323 loss: 3.1785
+9925.4s 2324 acc: 0.8081
+9925.4s 2325 micro_f1: 0.8081
+9925.4s 2326 macro_f1: 0.1115
+9925.4s 2327 --------------------------- epoch 80 ---------------------------
+9925.4s 2328 
+9925.8s 2329 0%|          | 0/7 [00:00<?, ?it/s]
+9925.8s 2330 14%|█▍        | 1/7 [00:00<00:02,  2.62it/s]
+9926.1s 2331 57%|█████▋    | 4/7 [00:00<00:00,  9.24it/s]
+9926.1s 2332 100%|██████████| 7/7 [00:00<00:00, 13.87it/s]
+9926.1s 2333 100%|██████████| 7/7 [00:00<00:00, 10.32it/s]
+9926.1s 2334 loss: 3.1833
+9926.1s 2335 acc: 0.8027
+9926.1s 2336 micro_f1: 0.8027
+9926.1s 2337 macro_f1: 0.1059
+9926.1s 2338 --------------------------- epoch 81 ---------------------------
+9926.1s 2339 
+9926.5s 2340 0%|          | 0/7 [00:00<?, ?it/s]
+9926.5s 2341 14%|█▍        | 1/7 [00:00<00:02,  2.67it/s]
+9926.7s 2342 57%|█████▋    | 4/7 [00:00<00:00,  9.35it/s]
+9926.7s 2343 100%|██████████| 7/7 [00:00<00:00, 14.08it/s]
+9926.7s 2344 100%|██████████| 7/7 [00:00<00:00, 10.42it/s]
+9926.7s 2345 loss: 3.1775
+9926.7s 2346 acc: 0.8090
+9926.7s 2347 micro_f1: 0.8090
+9926.7s 2348 macro_f1: 0.1063
+9926.7s 2349 --------------------------- epoch 82 ---------------------------
+9926.7s 2350 
+9927.1s 2351 0%|          | 0/7 [00:00<?, ?it/s]
+9927.1s 2352 14%|█▍        | 1/7 [00:00<00:02,  2.84it/s]
+9927.4s 2353 57%|█████▋    | 4/7 [00:00<00:00,  9.49it/s]
+9927.4s 2354 100%|██████████| 7/7 [00:00<00:00, 14.05it/s]
+9927.4s 2355 100%|██████████| 7/7 [00:00<00:00, 10.58it/s]
+9927.4s 2356 loss: 3.1806
+9927.4s 2357 acc: 0.8061
+9927.4s 2358 micro_f1: 0.8061
+9927.4s 2359 macro_f1: 0.1096
+9927.4s 2360 --------------------------- epoch 83 ---------------------------
+9927.4s 2361 
+9927.8s 2362 0%|          | 0/7 [00:00<?, ?it/s]
+9927.8s 2363 14%|█▍        | 1/7 [00:00<00:01,  3.06it/s]
+9928.0s 2364 57%|█████▋    | 4/7 [00:00<00:00,  9.97it/s]
+9928.0s 2365 100%|██████████| 7/7 [00:00<00:00, 14.74it/s]
+9928.0s 2366 100%|██████████| 7/7 [00:00<00:00, 11.00it/s]
+9928.0s 2367 loss: 3.1785
+9928.0s 2368 acc: 0.8077
+9928.0s 2369 micro_f1: 0.8077
+9928.0s 2370 macro_f1: 0.1098
+9928.0s 2371 --------------------------- epoch 84 ---------------------------
+9928.0s 2372 
+9928.5s 2373 0%|          | 0/7 [00:00<?, ?it/s]
+9928.5s 2374 14%|█▍        | 1/7 [00:00<00:02,  2.67it/s]
+9928.7s 2375 57%|█████▋    | 4/7 [00:00<00:00,  9.35it/s]
+9928.7s 2376 100%|██████████| 7/7 [00:00<00:00, 13.96it/s]
+9928.7s 2377 100%|██████████| 7/7 [00:00<00:00, 10.39it/s]
+9928.7s 2378 loss: 3.1796
+9928.7s 2379 acc: 0.8054
+9928.7s 2380 micro_f1: 0.8054
+9928.7s 2381 macro_f1: 0.1060
+9928.7s 2382 --------------------------- epoch 85 ---------------------------
+9928.7s 2383 
+9929.1s 2384 0%|          | 0/7 [00:00<?, ?it/s]
+9929.1s 2385 14%|█▍        | 1/7 [00:00<00:02,  2.64it/s]
+9929.4s 2386 57%|█████▋    | 4/7 [00:00<00:00,  9.17it/s]
+9929.4s 2387 100%|██████████| 7/7 [00:00<00:00, 13.94it/s]
+9929.4s 2388 100%|██████████| 7/7 [00:00<00:00, 10.31it/s]
+9929.4s 2389 loss: 3.1798
+9929.4s 2390 acc: 0.8062
+9929.4s 2391 micro_f1: 0.8062
+9929.4s 2392 macro_f1: 0.1065
+9929.4s 2393 --------------------------- epoch 86 ---------------------------
+9929.4s 2394 
+9929.8s 2395 0%|          | 0/7 [00:00<?, ?it/s]
+9929.8s 2396 14%|█▍        | 1/7 [00:00<00:02,  2.70it/s]
+9930.1s 2397 57%|█████▋    | 4/7 [00:00<00:00,  9.32it/s]
+9930.1s 2398 100%|██████████| 7/7 [00:00<00:00, 13.92it/s]
+9930.1s 2399 100%|██████████| 7/7 [00:00<00:00, 10.42it/s]
+9930.1s 2400 loss: 3.1772
+9930.1s 2401 acc: 0.8081
+9930.1s 2402 micro_f1: 0.8081
+9930.1s 2403 macro_f1: 0.1093
+9930.1s 2404 --------------------------- epoch 87 ---------------------------
+9930.1s 2405 
+9930.4s 2406 0%|          | 0/7 [00:00<?, ?it/s]
+9930.4s 2407 14%|█▍        | 1/7 [00:00<00:01,  3.09it/s]
+9930.7s 2408 57%|█████▋    | 4/7 [00:00<00:00, 10.14it/s]
+9930.7s 2409 100%|██████████| 7/7 [00:00<00:00, 14.72it/s]
+9930.7s 2410 100%|██████████| 7/7 [00:00<00:00, 11.16it/s]
+9930.7s 2411 loss: 3.1822
+9930.7s 2412 acc: 0.8043
+9930.7s 2413 micro_f1: 0.8043
+9930.7s 2414 macro_f1: 0.1066
+9930.7s 2415 --------------------------- epoch 88 ---------------------------
+9930.7s 2416 
+9931.1s 2417 0%|          | 0/7 [00:00<?, ?it/s]
+9931.1s 2418 14%|█▍        | 1/7 [00:00<00:02,  2.59it/s]
+9931.4s 2419 57%|█████▋    | 4/7 [00:00<00:00,  9.13it/s]
+9931.4s 2420 100%|██████████| 7/7 [00:00<00:00, 13.69it/s]
+9931.4s 2421 100%|██████████| 7/7 [00:00<00:00, 10.18it/s]
+9931.4s 2422 loss: 3.1814
+9931.4s 2423 acc: 0.8031
+9931.4s 2424 micro_f1: 0.8031
+9931.4s 2425 macro_f1: 0.1089
+9931.4s 2426 --------------------------- epoch 89 ---------------------------
+9931.4s 2427 
+9931.8s 2428 0%|          | 0/7 [00:00<?, ?it/s]
+9931.8s 2429 14%|█▍        | 1/7 [00:00<00:02,  2.63it/s]
+9932.1s 2430 57%|█████▋    | 4/7 [00:00<00:00,  9.17it/s]
+9932.1s 2431 100%|██████████| 7/7 [00:00<00:00, 13.87it/s]
+9932.1s 2432 100%|██████████| 7/7 [00:00<00:00, 10.29it/s]
+9932.1s 2433 loss: 3.1790
+9932.1s 2434 acc: 0.8069
+9932.1s 2435 micro_f1: 0.8069
+9932.1s 2436 macro_f1: 0.1059
+9932.1s 2437 --------------------------- epoch 90 ---------------------------
+9932.1s 2438 
+9932.5s 2439 0%|          | 0/7 [00:00<?, ?it/s]
+9932.5s 2440 14%|█▍        | 1/7 [00:00<00:02,  2.75it/s]
+9932.7s 2441 57%|█████▋    | 4/7 [00:00<00:00,  9.40it/s]
+9932.7s 2442 100%|██████████| 7/7 [00:00<00:00, 14.06it/s]
+9932.7s 2443 100%|██████████| 7/7 [00:00<00:00, 10.46it/s]
+9932.7s 2444 loss: 3.1764
+9932.7s 2445 acc: 0.8093
+9932.7s 2446 micro_f1: 0.8093
+9932.7s 2447 macro_f1: 0.1106
+9932.7s 2448 --------------------------- epoch 91 ---------------------------
+9932.7s 2449 
+9933.2s 2450 0%|          | 0/7 [00:00<?, ?it/s]
+9933.2s 2451 14%|█▍        | 1/7 [00:00<00:02,  2.66it/s]
+9933.4s 2452 57%|█████▋    | 4/7 [00:00<00:00,  9.27it/s]
+9933.4s 2453 100%|██████████| 7/7 [00:00<00:00, 13.89it/s]
+9933.4s 2454 100%|██████████| 7/7 [00:00<00:00, 10.23it/s]
+9933.4s 2455 loss: 3.1763
+9933.4s 2456 acc: 0.8092
+9933.4s 2457 micro_f1: 0.8092
+9933.4s 2458 macro_f1: 0.1087
+9933.4s 2459 --------------------------- epoch 92 ---------------------------
+9933.4s 2460 
+9933.8s 2461 0%|          | 0/7 [00:00<?, ?it/s]
+9933.8s 2462 14%|█▍        | 1/7 [00:00<00:02,  2.93it/s]
+9934.1s 2463 57%|█████▋    | 4/7 [00:00<00:00,  9.73it/s]
+9934.1s 2464 100%|██████████| 7/7 [00:00<00:00, 14.34it/s]
+9934.1s 2465 100%|██████████| 7/7 [00:00<00:00, 10.80it/s]
+9934.1s 2466 loss: 3.1778
+9934.1s 2467 acc: 0.8066
+9934.1s 2468 micro_f1: 0.8066
+9934.1s 2469 macro_f1: 0.1078
+9934.1s 2470 --------------------------- epoch 93 ---------------------------
+9934.1s 2471 
+9934.5s 2472 0%|          | 0/7 [00:00<?, ?it/s]
+9934.5s 2473 14%|█▍        | 1/7 [00:00<00:02,  2.64it/s]
+9934.8s 2474 57%|█████▋    | 4/7 [00:00<00:00,  9.18it/s]
+9934.8s 2475 100%|██████████| 7/7 [00:00<00:00, 13.97it/s]
+9934.8s 2476 100%|██████████| 7/7 [00:00<00:00, 10.20it/s]
+9934.8s 2477 loss: 3.1734
+9934.8s 2478 acc: 0.8122
+9934.8s 2479 micro_f1: 0.8122
+9934.8s 2480 macro_f1: 0.1113
+9934.8s 2481 --------------------------- epoch 94 ---------------------------
+9934.8s 2482 
+9935.2s 2483 0%|          | 0/7 [00:00<?, ?it/s]
+9935.2s 2484 14%|█▍        | 1/7 [00:00<00:02,  2.86it/s]
+9935.4s 2485 57%|█████▋    | 4/7 [00:00<00:00,  9.62it/s]
+9935.4s 2486 100%|██████████| 7/7 [00:00<00:00, 14.36it/s]
+9935.4s 2487 100%|██████████| 7/7 [00:00<00:00, 10.52it/s]
+9935.4s 2488 loss: 3.1783
+9935.4s 2489 acc: 0.8061
+9935.4s 2490 micro_f1: 0.8061
+9935.4s 2491 macro_f1: 0.1042
+9935.4s 2492 --------------------------- epoch 95 ---------------------------
+9935.4s 2493 
+9935.8s 2494 0%|          | 0/7 [00:00<?, ?it/s]
+9935.8s 2495 14%|█▍        | 1/7 [00:00<00:01,  3.16it/s]
+9936.1s 2496 57%|█████▋    | 4/7 [00:00<00:00, 10.15it/s]
+9936.1s 2497 100%|██████████| 7/7 [00:00<00:00, 14.81it/s]
+9936.1s 2498 100%|██████████| 7/7 [00:00<00:00, 11.26it/s]
+9936.1s 2499 loss: 3.1770
+9936.1s 2500 acc: 0.8084
+9936.1s 2501 micro_f1: 0.8084
+9936.1s 2502 macro_f1: 0.1106
+9936.1s 2503 --------------------------- epoch 96 ---------------------------
+9936.1s 2504 
+9936.4s 2505 0%|          | 0/7 [00:00<?, ?it/s]
+9936.4s 2506 14%|█▍        | 1/7 [00:00<00:01,  3.07it/s]
+9936.7s 2507 57%|█████▋    | 4/7 [00:00<00:00, 10.01it/s]
+9936.7s 2508 100%|██████████| 7/7 [00:00<00:00, 14.63it/s]
+9936.7s 2509 100%|██████████| 7/7 [00:00<00:00, 11.08it/s]
+9936.7s 2510 loss: 3.1757
+9936.7s 2511 acc: 0.8095
+9936.7s 2512 micro_f1: 0.8095
+9936.7s 2513 macro_f1: 0.1079
+9936.7s 2514 --------------------------- epoch 97 ---------------------------
+9936.7s 2515 
+9937.1s 2516 0%|          | 0/7 [00:00<?, ?it/s]
+9937.1s 2517 14%|█▍        | 1/7 [00:00<00:02,  2.85it/s]
+9937.4s 2518 57%|█████▋    | 4/7 [00:00<00:00,  9.50it/s]
+9937.4s 2519 100%|██████████| 7/7 [00:00<00:00, 14.32it/s]
+9937.4s 2520 100%|██████████| 7/7 [00:00<00:00, 10.75it/s]
+9937.4s 2521 loss: 3.1762
+9937.4s 2522 acc: 0.8093
+9937.4s 2523 micro_f1: 0.8093
+9937.4s 2524 macro_f1: 0.1091
+9937.4s 2525 --------------------------- epoch 98 ---------------------------
+9937.4s 2526 
+9937.7s 2527 0%|          | 0/7 [00:00<?, ?it/s]
+9937.7s 2528 14%|█▍        | 1/7 [00:00<00:02,  2.89it/s]
+9938.0s 2529 57%|█████▋    | 4/7 [00:00<00:00,  9.61it/s]
+9938.0s 2530 100%|██████████| 7/7 [00:00<00:00, 14.43it/s]
+9938.0s 2531 100%|██████████| 7/7 [00:00<00:00, 10.79it/s]
+9938.0s 2532 loss: 3.1760
+9938.0s 2533 acc: 0.8076
+9938.0s 2534 micro_f1: 0.8076
+9938.0s 2535 macro_f1: 0.1065
+9938.0s 2536 --------------------------- epoch 99 ---------------------------
+9938.0s 2537 
+9938.4s 2538 0%|          | 0/7 [00:00<?, ?it/s]
+9938.4s 2539 14%|█▍        | 1/7 [00:00<00:02,  2.97it/s]
+9938.6s 2540 57%|█████▋    | 4/7 [00:00<00:00,  9.86it/s]
+9938.6s 2541 100%|██████████| 7/7 [00:00<00:00, 14.47it/s]
+9938.6s 2542 100%|██████████| 7/7 [00:00<00:00, 10.92it/s]
+9938.6s 2543 loss: 3.1757
+9938.6s 2544 acc: 0.8089
+9938.6s 2545 micro_f1: 0.8089
+9938.6s 2546 macro_f1: 0.1063
+9938.6s 2547 
+9938.6s 2548 evaluate ...
+9938.6s 2549 
+9938.9s 2550 0%|          | 0/3 [00:00<?, ?it/s]
+9938.9s 2551 33%|███▎      | 1/3 [00:00<00:00,  4.30it/s]
+9938.9s 2552 100%|██████████| 3/3 [00:00<00:00, 10.14it/s]
+9938.9s 2553 avg loss: 3.1493
+9938.9s 2554 acc: 0.8178
+9938.9s 2555 micro_f1: 0.8178
+9938.9s 2556 macro_f1: 0.0847
+9939.3s 2557 TOTAL TRAIN+EVAL RUNTIME: 69.6 s
+9939.3s 2558 CHECKPOINT SAVED: /kaggle/working/LLMEmbed-ACL2024/kaggle_runs/r52_e100_s0.2_seed42/model_checkpoint.pt
+9940.1s 2559 COMPLETE r52_e100_s0.2_seed42
+9945.5s 2560 BACKUP: /kaggle/working/LLMEmbed_R52_TRAIN_CP_backup.zip 1463.86 MiB
+9945.6s 2561 r52_e50_s0.2_seed42 checkpoint: True log: True
+9945.6s 2562 r52_e100_s0.2_seed42 checkpoint: True log: True
+9945.6s 2563 Source 996c2c9d8425d4be7953c2c0257de0217a2edac7
+9945.6s 2564 Done: TRAIN notebook preparation. No training occurs unless DO_TRAIN=True.
+9950.3s 2565 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+9950.3s 2566 cells[i][c] = re.sub('\\\\\|', '|', cell)
+9950.5s 2567 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+9950.5s 2568 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+9951.2s 2569 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+9951.4s 2570 [NbConvertApp] Writing 301269 bytes to __notebook__.ipynb
+9953.8s 2571 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+9954.5s 2572 [NbConvertApp] Writing 615739 bytes to __results__.html

@@ -1,0 +1,47 @@
+{
+  "checkpoint": "CP2B",
+  "status": "COMPLETE",
+  "dataset": "R8",
+  "models": {
+    "bert": {
+      "train": {
+        "shape": [
+          5485,
+          1024
+        ],
+        "chunks": 43,
+        "extraction_seconds": 531.58,
+        "labels_verified": true
+      },
+      "test": {
+        "shape": [
+          2189,
+          1024
+        ],
+        "chunks": 18,
+        "extraction_seconds": 218.53,
+        "labels_verified": true
+      }
+    },
+    "roberta": {
+      "train": {
+        "shape": [
+          5485,
+          1024
+        ],
+        "chunks": 43,
+        "extraction_seconds": 455.97,
+        "labels_verified": true
+      },
+      "test": {
+        "shape": [
+          2189,
+          1024
+        ],
+        "chunks": 18,
+        "extraction_seconds": 182.68,
+        "labels_verified": true
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "dataset": "sst2",
+  "epochs": 100,
+  "sigma": 0.2,
+  "seed": 42,
+  "batch_size": 1024,
+  "learning_rate": 0.0001,
+  "elapsed_seconds": 414.55666220200146,
+  "gpu": "Tesla T4",
+  "runtime_scope": "main.py load cached embeddings + train + final eval"
+}

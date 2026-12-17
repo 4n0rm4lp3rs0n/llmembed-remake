@@ -1,0 +1,17 @@
+{
+  "sst2": {
+    "log": "log-trainer/sst2/llmembed-trainer.log",
+    "sha256": "18776aceb0301725f1527b72f08033c2c8049a4c050c80a82ff6816fbddea598",
+    "duplicate_identical": true
+  },
+  "r8": {
+    "log": "log-trainer/r8/llmembed-trainer.log",
+    "sha256": "7a21f9a7e2c73985025c758573249aa3e7cf1c96c7e2c605fb90f3b5990e30a7",
+    "duplicate_identical": true
+  },
+  "r52": {
+    "log": "log-trainer/r52/llmembed-trainer.log",
+    "sha256": "84cd758aa393dee017986c074054a4895d1deab8030d0c6360f49c5998f5991f",
+    "duplicate_identical": true
+  }
+}

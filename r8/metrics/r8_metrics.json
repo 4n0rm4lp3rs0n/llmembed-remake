@@ -1,0 +1,28 @@
+[
+  {
+    "dataset":"r8",
+    "epochs":50,
+    "paper_accuracy":0.9822,
+    "accuracy":0.9593421654,
+    "macro_f1":0.6962136088,
+    "weighted_f1":0.951048805,
+    "train_eval_seconds":36.520494985,
+    "delta_pp":-2.2857834628,
+    "status":"Đã đánh giá",
+    "f1_score_log":null,
+    "nguon_chi_so":"chạy lại checkpoint + test embeddings"
+  },
+  {
+    "dataset":"r8",
+    "epochs":100,
+    "paper_accuracy":0.9822,
+    "accuracy":0.9730470534,
+    "macro_f1":0.8048710991,
+    "weighted_f1":0.9708514349,
+    "train_eval_seconds":69.399823503,
+    "delta_pp":-0.9152946551,
+    "status":"Đã đánh giá",
+    "f1_score_log":null,
+    "nguon_chi_so":"chạy lại checkpoint + test embeddings"
+  }
+]

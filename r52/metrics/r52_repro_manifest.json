@@ -1,0 +1,27 @@
+{
+  "dataset": "r52",
+  "commit": "996c2c9d8425d4be7953c2c0257de0217a2edac7",
+  "dataset_sha256": {
+    "train": "3354b21b3086777741e58dbd9ea65b09bb33208bcebfa5f62eb7a6535aba5da0",
+    "test": "2df9ffc11e6d6c9f7374b41ab4e18b5a1c216f580274fe9e9d839020e73e2fb7"
+  },
+  "seed": 42,
+  "sigma": 0.2,
+  "epochs": [
+    50,
+    100
+  ],
+  "evidence_by_run": [
+    {
+      "epochs": 50,
+      "nguon_chi_so": "chạy lại checkpoint + test embeddings",
+      "status": "Đã đánh giá"
+    },
+    {
+      "epochs": 100,
+      "nguon_chi_so": "chạy lại checkpoint + test embeddings",
+      "status": "Đã đánh giá"
+    }
+  ],
+  "note": "CARP chỉ tham chiếu paper, không chạy tại Kaggle"
+}
